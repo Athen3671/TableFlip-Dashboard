@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "9c6ab5c",
-    lastUpdated: "2026-12-05 19:45",
+    lastUpdated: "2026-12-05 21:25",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "TASK-4C",
+      id: "TASK-4C1",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Task #4C-1（模块 C 核心）：4 节点一幕闭环 + 奇遇 + 营地构筑 + 税务总署 Boss 战",
+      summary: "已通过 /grill-me 拍板定案：4 节点直通（第1战→3选1路途奇遇1d20检定→营地短休/3选1抓牌含4张稀有整活牌/删基础卡→《地精黑心税务总署：“铁爪”克拉格》3路线Boss战），跨节点继承血量/阵亡/道具/DM情绪，含整幕无头压测。",
+      deliverable: "data/campaign.json + 4张稀有牌 + Boss战 + 整幕无头压测",
+      updated: "2026-12-05",
+      nextStep: "施工指令已起草就绪，直接发给 Godot 工程执行 AI 开工。"
+    },
+    {
+      id: "TASK-4C2",
       session: "godot_core",
       priority: "P0",
       status: "todo",
-      title: "模块 C：完整一幕 3 节点迷你跑团闭环 + 导出试玩包",
-      summary: "将单场遭遇战串成「第 1 战 → 营地休整/抓牌/奇遇检定 → 第 1 幕 Boss 战」，补齐标题页、结算复盘与 Windows .exe 导出，作为门禁 2 盲测正式版。",
-      deliverable: "src/ 路线状态机 + Boss 遭遇战 + .exe 试玩包",
+      title: "Task #4C-2（模块 C 包装）：手账标题页 + 完整晒图战报 + 正式 Boss 立牌 + 导出 .exe",
+      summary: "接入独立生图会话画好的 Boss/精算师/税犬立牌与商用音效，补齐望月手账风标题页、一幕结算战报（通关路线/DM最高血压/仰卧起坐统计/一键复制）与 Windows .exe 试玩包导出。",
+      deliverable: "可发朋友盲测的完整 Windows .exe 试玩包",
       updated: "2026-12-05",
-      nextStep: "确认是否直接派发施工单，或先试玩 2 局 9c6ab5c 攒手感痛点一起改。"
+      nextStep: "等 #4C-1 审计通过 + Boss 立牌画好后启动。"
     },
     {
       id: "TASK-4B2",
@@ -151,12 +162,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "ART-04",
       session: "art_2d",
       priority: "P1",
-      status: "todo",
-      title: "第 1 幕怪物 / Boss 立牌与核心卡牌卡面插画补齐",
-      summary: "复用已封版 Krea2-Anime V3 配方 V（望月けい低饱和暖莫兰迪平涂），批量补齐核心卡牌插画、第 1 幕新怪物与 Boss 立牌及标题页主视觉。",
-      deliverable: "配方 V 统一风格 2D 资产包",
+      status: "in_progress",
+      title: "第 1 幕 Boss 战 3 枚新怪物立牌（配方 V）+ 核心卡牌插画",
+      summary: "使用已封版 Krea2-Anime V3 配方 V（望月けい低饱和暖莫兰迪平涂）并行绘制：暴躁监工“铁爪”克拉格（Boss）、地精精算师、凶暴税犬 3 枚立牌，供 #4C-2 直接换装。",
+      deliverable: "3 枚 Boss 战正式白边纸片立牌 PNG",
       updated: "2026-12-05",
-      nextStep: "配合模块 C 确定的第 1 幕怪物与 Boss 清单后开工。"
+      nextStep: "生图指令已就绪，直接发给独立生图会话并行出图。"
     },
     {
       id: "ART-03",
@@ -345,6 +356,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-05 21:25",
+      session: "commander",
+      commit: "架构定案",
+      title: "/grill-me 拍板模块 C 完整一幕设计方案并拆分为 #4C-1 / #4C-2",
+      detail: "敲定 4 节点直通结构（第1战→路途奇遇1d20检定→营地短休/3选1抓牌含4张稀有整活牌/删基础卡→《地精黑心税务总署：“铁爪”克拉格》3路线Boss战）；同步下发 #4C-1 工程指令、Boss 立牌生图指令与商用音频检索清单。"
+    },
     {
       date: "2026-12-05 19:36",
       session: "godot_core",
