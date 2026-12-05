@@ -1,0 +1,525 @@
+window.TABLEFLIP_DASHBOARD = {
+  meta: {
+    projectName: "《周末跑团大作战》Project: TableFlip",
+    subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
+    stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
+    branch: "reboot/v1-clean-start",
+    latestCommit: "9c6ab5c",
+    lastUpdated: "2026-12-05 19:45",
+    repoUrl: "https://github.com/Athen3671/TableFlip"
+  },
+
+  kpis: [
+    {
+      label: "工程硬门禁",
+      value: "6/6 · 50/50",
+      sub: "check_repo 全绿 · Godot 无头 0 失败",
+      tone: "sage"
+    },
+    {
+      label: "代码红线监控",
+      value: "393 / 400 行",
+      sub: "40 个 .gd 全部守线（vfx_juice.gd 最高）",
+      tone: "slate"
+    },
+    {
+      label: "门禁 2 真人盲测",
+      value: "0 / 5 局",
+      sub: "进入阶段 3 的唯一硬门槛（PLAYTEST_LOG）",
+      tone: "terracotta"
+    },
+    {
+      label: "3D 金丝雀外包排期",
+      value: "12.25 开工",
+      sub: "nikome 已敲定（940 元 · 林知夏都市态）",
+      tone: "ochre",
+      countdownDate: "2026-12-25"
+    },
+    {
+      label: "3D 资产与改模账本",
+      value: "¥1,441",
+      sub: "已花 ¥266（2 素体）+ 待付 ¥1,175（林知夏）",
+      tone: "plum"
+    }
+  ],
+
+  sessions: [
+    {
+      id: "godot_core",
+      name: "Godot 工程执行会话",
+      icon: "🎲",
+      color: "#3E5C76",
+      desc: "负责 src/ 纯数据核心、2.5D 立体书桌板、望月手账 UI、无头断言与压测（严守单文件 ≤400 行）。"
+    },
+    {
+      id: "art_2d",
+      name: "角色设计与 2D 美术会话",
+      icon: "🎨",
+      color: "#A44A3F",
+      desc: "负责主角团双形态定稿、三视图、Krea2-Anime V3 配方 V 画风封版、怪物立牌与卡牌插画。"
+    },
+    {
+      id: "writing_audio",
+      name: "文案台词与音效会话",
+      icon: "✍️",
+      color: "#8A6534",
+      desc: "负责 data/banter.json 跑团吐槽词库、事件/Boss 剧情文案以及商用合规桌游音效与 BGM。"
+    },
+    {
+      id: "lab_3d",
+      name: "3D TA 实验室与外包线",
+      icon: "🧊",
+      color: "#4B6B5B",
+      desc: "独立于主仓（D:\\AI\\TableFlip_3D_Lab），负责商用合规底模/服装采购、外包改模验收与 Godot NPR 物理调试。"
+    },
+    {
+      id: "personal_playtest",
+      name: "个人推进 · 盲测与 3D 自学",
+      icon: "🧭",
+      color: "#6C567B",
+      desc: "由开发者本人主导的真人盲测组织、台词手写润色、BOOTH 采购发货与 Blender 4.x 体系化自学。"
+    },
+    {
+      id: "commander",
+      name: "总指挥 · 规划与独立审计",
+      icon: "🛡️",
+      color: "#3D3532",
+      desc: "只读独立审计每次交付（check_repo + Godot 无头 + 目视抽检）、拆解施工单与维护本全局看板。"
+    }
+  ],
+
+  tasks: [
+    // --- Godot 工程会话 ---
+    {
+      id: "TASK-4C",
+      session: "godot_core",
+      priority: "P0",
+      status: "todo",
+      title: "模块 C：完整一幕 3 节点迷你跑团闭环 + 导出试玩包",
+      summary: "将单场遭遇战串成「第 1 战 → 营地休整/抓牌/奇遇检定 → 第 1 幕 Boss 战」，补齐标题页、结算复盘与 Windows .exe 导出，作为门禁 2 盲测正式版。",
+      deliverable: "src/ 路线状态机 + Boss 遭遇战 + .exe 试玩包",
+      updated: "2026-12-05",
+      nextStep: "确认是否直接派发施工单，或先试玩 2 局 9c6ab5c 攒手感痛点一起改。"
+    },
+    {
+      id: "TASK-4B2",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Task #4B-2：全按钮悬停 Tooltip + D&D 5e 死亡豁免与复活",
+      summary: "落地全界面手账风悬停说明（含不可用原因动态提示），实装 alive/dying/stabilized/dead 四态、0AP 反应卡救命、红温补刀铁律、急救/复活卷轴/职业复活/PUB_10《双胞胎兄弟顶班》。",
+      deliverable: "commit 9c6ab5c · 50/50 PASS · 最大 393 行",
+      updated: "2026-12-05",
+      nextStep: "总指挥已独立审计通过。"
+    },
+    {
+      id: "TASK-4B",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Task #4B：全员 7 主角实装 + 战前 7 选 3 车卡组队",
+      summary: "补齐苏茸/姜炽/周凛/沈鸦立牌、都市头像、4 套 12 张合规起始牌组与奇幻/都市技能，通过 7 选 3 混搭 100 局压测。",
+      deliverable: "commit 4df7d52 & 0ba2e24 · 46/46 PASS",
+      updated: "2026-12-04",
+      nextStep: "已完成并合入主线。"
+    },
+    {
+      id: "TASK-4A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Task #4A：D&D 精准反应、都市技能、DM 导演与台词气泡",
+      summary: "实装通用借机攻击与职业反应（共享 1/1 反应令牌）、都市被动/主动技能、DM 顾哲回合预告与防重叠漫画气泡。",
+      deliverable: "commit 26ad9d5 · 35/35 PASS",
+      updated: "2026-12-04",
+      nextStep: "已完成。"
+    },
+    {
+      id: "TASK-3C",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Task #3A ~ #3C-3：纯核心、2.5D 立体书桌板与望月手账换肤",
+      summary: "完成纯 RefCounted 确定性核心、莫兰迪墨线 Toon 棋盘与立牌、D&D 1 级职业包、三段 3D D20 滚骰演出与响应式缩放。",
+      deliverable: "commit 9f76800 · 27/27 PASS",
+      updated: "2026-12-03",
+      nextStep: "已完成。"
+    },
+
+    // --- 角色设计与 2D 美术会话 ---
+    {
+      id: "ART-04",
+      session: "art_2d",
+      priority: "P1",
+      status: "todo",
+      title: "第 1 幕怪物 / Boss 立牌与核心卡牌卡面插画补齐",
+      summary: "复用已封版 Krea2-Anime V3 配方 V（望月けい低饱和暖莫兰迪平涂），批量补齐核心卡牌插画、第 1 幕新怪物与 Boss 立牌及标题页主视觉。",
+      deliverable: "配方 V 统一风格 2D 资产包",
+      updated: "2026-12-05",
+      nextStep: "配合模块 C 确定的第 1 幕怪物与 Boss 清单后开工。"
+    },
+    {
+      id: "ART-03",
+      session: "art_2d",
+      priority: "P1",
+      status: "done",
+      title: "28 套画风配方全景图鉴 + 独立约稿生图会话模板",
+      summary: "整理 #01–#28 测试配方全图鉴与高清原图浏览册，输出 L4 → T4 防爆显存独立生图启动规范。",
+      deliverable: "commit 4eee584 & debd41e",
+      updated: "2026-12-04",
+      nextStep: "随时可直接开新会话复产。"
+    },
+    {
+      id: "ART-02",
+      session: "art_2d",
+      priority: "P0",
+      status: "done",
+      title: "P1 林知夏（都市态）3D A-Pose 三视图 + 独立大衣正背",
+      summary: "产出方案 A 内搭正/侧/背三视图 + 独立浮空大衣正/背与红线校准图（最大对齐误差 1.08%），已直接用于外包改模需求单。",
+      deliverable: "commit 4248ec3 · turnaround_check_grid.png",
+      updated: "2026-12-04",
+      nextStep: "已完成并投入外包。"
+    },
+    {
+      id: "ART-01",
+      session: "art_2d",
+      priority: "P0",
+      status: "done",
+      title: "全员 7 主角 + DM 顾哲双形态立绘封版（含周凛重绘）",
+      summary: "7 位主角都市/奇幻双形态 + DM 顾哲立绘全员定稿；周凛历经 4 轮返修锁定 21 岁阳光金发蓝围巾学长形象并同步进工程。",
+      deliverable: "commit ac96432 & 0ba2e24",
+      updated: "2026-12-04",
+      nextStep: "全员封版。"
+    },
+
+    // --- 文案与台词会话 ---
+    {
+      id: "TXT-02",
+      session: "writing_audio",
+      priority: "P1",
+      status: "in_progress",
+      title: "手写精修跑团吐槽词库（data/banter.json）",
+      summary: "现有 21 事件 / 159 条主台词 + 60 组互怼回复作为占位，利用 20 天排期由你逐步替换成更有记忆点的熟人跑团梗与角色互呛。",
+      deliverable: "data/banter.json 人工精修版",
+      updated: "2026-12-05",
+      nextStep: "边玩 9c6ab5c 边记下觉得生硬的台词逐条替换。"
+    },
+    {
+      id: "TXT-03",
+      session: "writing_audio",
+      priority: "P1",
+      status: "todo",
+      title: "商用合规桌面音效包 + 轻快桌游 BGM 升级",
+      summary: "替换占位音效，搜集 100% 商用合规的木棋落桌、皮盘滚骰、纸牌洗牌/翻牌、DM 拍桌喝茶、掀桌巨响与爵士/桌游轻音乐。",
+      deliverable: "商用授权音效/BGM 清单与音频文件",
+      updated: "2026-12-05",
+      nextStep: "可随时开启专项检索并接入 Godot。"
+    },
+    {
+      id: "TXT-01",
+      session: "writing_audio",
+      priority: "P1",
+      status: "done",
+      title: "初版全员吐槽台词池搭建（21 事件 / 219 句）",
+      summary: "完成 7 主角 + DM 顾哲覆盖战斗、大失败、嘴炮、掀桌、复活等 21 类触发点的占位台词库并通过巡检。",
+      deliverable: "commit a8d6e8e & c1393ff",
+      updated: "2026-12-04",
+      nextStep: "已就位，转入人工精修。"
+    },
+
+    // --- 3D TA 实验室与外包线 ---
+    {
+      id: "3D-04",
+      session: "lab_3d",
+      priority: "P1",
+      status: "waiting",
+      title: "林知夏（都市态）3D 改模外包：nikome 排单施工",
+      summary: "已与 6 年 100% 好评改模师 nikome 敲定方案与报价（940 元），排期 12.25 开工；头部 UV 已实测白底独立拆分，无需照 AI 图重绘眼妆。",
+      deliverable: "带 165 表情 + 物理骨链的 .vrm / .glb + 贴图源文件",
+      updated: "2026-12-05",
+      nextStep: "拍单锁 12.25 档期，买齐 BOOTH 6 件配件发网盘。"
+    },
+    {
+      id: "3D-05",
+      session: "lab_3d",
+      priority: "P1",
+      status: "waiting",
+      title: "林知夏 3D 成品进 Godot 4.7.2 实验室实机验收",
+      summary: "待 12.25 后交付，立即由 3D TA 会话加载进 TableFlip_3D_Lab 验证 165 表情、SpringBone 物理飘动、无鼻影 NPR 着色与穿模情况，验完再付尾款。",
+      deliverable: "实验室多角度实机截图 + 验收报告",
+      updated: "2026-12-05",
+      nextStep: "等待 nikome 交付。"
+    },
+    {
+      id: "3D-06",
+      session: "lab_3d",
+      priority: "P2",
+      status: "todo",
+      title: "后续角色 3D 规划（女性复用 Inori/Vivi + 男主 Watarino Noa）",
+      summary: "林知夏金丝雀跑通后，决定其余 6 位主角是继续外包改模还是由你自学 Blender 自行换装；男主候选首选 Watarino Noa（¥4,500，Fanbox 条款明许 Steam 商用）。",
+      deliverable: "其余 6 主角 + DM 顾哲 3D 复产方案",
+      updated: "2026-12-05",
+      nextStep: "等林知夏验收通过后再拍板。"
+    },
+    {
+      id: "3D-01",
+      session: "lab_3d",
+      priority: "P0",
+      status: "done",
+      title: "#3D-01：Godot 4.7.2 NPR 渲染 + 165 表情 + SpringBone 实验室",
+      summary: "在仓库外搭建 TableFlip_3D_Lab 预览器，验证 .vrm 改后缀 .glb 免插件直通 Godot，落地无鼻影莫兰迪 Toon Shader 与原生 29/14 条物理骨链。",
+      deliverable: "D:\\AI\\TableFlip_3D_Lab\\godot_3d_preview\\",
+      updated: "2026-12-04",
+      nextStep: "已验收通过，随时可承接林知夏成品。"
+    },
+    {
+      id: "3D-02",
+      session: "lab_3d",
+      priority: "P0",
+      status: "done",
+      title: "商用合法女性底模采购 + 林知夏全套 BOOTH 配件版权核验",
+      summary: "购入 RoloArt Inori + Vivi（Fab.com 商用许可），逐条核实 sashimaru 大衣/长裙、.noir 短靴、鴉屋さん 瞳孔、Terai 发型、#ikshop 腕表均 100% 允许商用游戏，并生成改模长图。",
+      deliverable: "改模需求单_长图.jpg + 商用许可台账",
+      updated: "2026-12-05",
+      nextStep: "全部验证绿灯。"
+    },
+
+    // --- 个人推进 & 盲测 & 自学 ---
+    {
+      id: "ME-01",
+      session: "personal_playtest",
+      priority: "P0",
+      status: "todo",
+      title: "门禁 2 真人盲测冲刺（当前 0 / 5 局）",
+      summary: "邀请朋友共屏或发试玩包完成累计 ≥ 5 局盲测，记录至 docs/PLAYTEST_LOG.md，检验笑点密度、节奏与 3 条破局路线体验。",
+      deliverable: "docs/PLAYTEST_LOG.md ≥ 5 条有效记录",
+      updated: "2026-12-05",
+      nextStep: "可先自己测 1–2 局 9c6ab5c，模块 C 完工后集中拉朋友打满 5 局。"
+    },
+    {
+      id: "ME-02",
+      session: "personal_playtest",
+      priority: "P1",
+      status: "todo",
+      title: "BOOTH 拍齐林知夏 6 件商用配件并打包发 nikome",
+      summary: "购入 sashimaru 大衣与长裙、.noir 短靴、鴉屋さん 彼岸花瞳孔、Terai Country 发型、#ikshop 腕表（合计 ¥4,950 ≈ 235 元），与 Inori 原包一起传网盘。",
+      deliverable: "林知夏改模完整素材网盘包",
+      updated: "2026-12-05",
+      nextStep: "先确认拍单锁住 12.25 档期，再下单采购配件。"
+    },
+    {
+      id: "ME-03",
+      session: "personal_playtest",
+      priority: "LONG",
+      status: "in_progress",
+      title: "Blender 4.x 二次元角色建模与改模体系化自学",
+      summary: "使用独立学习导师会话按三阶段推进：阶 1（改模/换装/导 Godot）→ 阶 2（头发/服装/小道具）→ 阶 3（独立造二次元角色与表情键），用实战小作业 + 线框验收驱动。",
+      deliverable: "长期能力积累，逐步降低后续角色 3D 外包成本",
+      updated: "2026-12-05",
+      nextStep: "用刚才的导师初始化提示词开启学习会话并完成摸底。"
+    },
+
+    // --- 总指挥审计与纪律 ---
+    {
+      id: "CMD-01",
+      session: "commander",
+      priority: "P2",
+      status: "todo",
+      title: "清理仓库内未跟踪的 Booth 调研目录",
+      summary: "docs/research/20261205_Booth服装调研/ 目前缺少 summary.md 且为未跟踪状态，建议移出仓库到 TableFlip_3D_Lab 或补齐 summary.md 保持 git status 绝对干净。",
+      deliverable: "git status 零杂项未跟踪文件",
+      updated: "2026-12-05",
+      nextStep: "下次执行会话提交前顺手清理。"
+    },
+    {
+      id: "CMD-02",
+      session: "commander",
+      priority: "P1",
+      status: "done",
+      title: "上线网页版全景看板并接入每次交接更新机制",
+      summary: "独立建站于 D:\\AI\\TableFlip_Dashboard\\（不污染主仓白名单），支持本地双击与 GitHub Pages 在线访问，每次回传交接单由总指挥同步更新 data.js。",
+      deliverable: "D:\\AI\\TableFlip_Dashboard\\index.html + data.js",
+      updated: "2026-12-05",
+      nextStep: "如需公网随时查看，推到 GitHub 新建 TableFlip-Dashboard 仓库开启 Pages 即可。"
+    }
+  ],
+
+  history: [
+    {
+      date: "2026-12-05 19:36",
+      session: "godot_core",
+      commit: "9c6ab5c",
+      title: "Task #4B-2 独立审计 PASS（全按钮 Tooltip + D&D 5e 死亡豁免与复活）",
+      detail: "新增 death_saves.gd / tooltip_helper.gd / PUB_10《双胞胎兄弟顶班》/ 复活卷轴；check_repo 6/6 PASS，Godot 无头 50/50 PASS（A 7.0% / B 34.0% / C 79.0%，7 选 3 混搭 36.0%），最大源码 393 行。"
+    },
+    {
+      date: "2026-12-05 19:05",
+      session: "lab_3d",
+      commit: "外包里程碑",
+      title: "林知夏 3D 改模敲定 nikome（940 元 · 12.25 开工）+ 头部 UV 实测过关",
+      detail: "拆包核验 Inori 头部贴图确认睫毛/眉毛/瞳孔/脸皮全为白底独立 UV 色块，消除照 AI 图手绘眼妆顾虑；6 件 BOOTH 部件全部确认商业游戏许可（约 235 元），定版需求单长图交付。"
+    },
+    {
+      date: "2026-12-04 23:10",
+      session: "godot_core",
+      commit: "4df7d52 / 0ba2e24",
+      title: "Task #4B 完工：全员 7 主角实装 + 战前 7 选 3 车卡组队",
+      detail: "补齐苏茸/姜炽/周凛/沈鸦完整战斗与都市技能、12 张合规起始牌组与选人页；46/46 PASS，7 选 3 混搭 100 局 0 崩溃 0 死循环；随后同步新版金发蓝围巾周凛头像。"
+    },
+    {
+      date: "2026-12-04 20:40",
+      session: "lab_3d",
+      commit: "#3D-01",
+      title: "Godot 4.7.2 3D 实验室原型验收通过（Inori + Vivi）",
+      detail: "突破 Fab .glb 空壳陷阱，证实 .vrm 改 .glb 原生直通 Godot 4.7.2；实现无鼻影莫兰迪 Toon Shader、165/164 表情滑条实时驱动与原生 SpringBoneSimulator3D（29/14 条骨链）。"
+    },
+    {
+      date: "2026-12-04 17:20",
+      session: "art_2d",
+      commit: "ac96432",
+      title: "P6 周凛（都市态）4 轮返修定稿封版",
+      detail: "彻底告别通用运动男/阴郁/幼态/大叔偏差，定版 21 岁阳光金发微卷、米白针织开衫配皇家蓝围巾与臂夹头盔的校园帅哥立绘。"
+    },
+    {
+      date: "2026-12-04 15:15",
+      session: "writing_audio",
+      commit: "a8d6e8e / c1393ff",
+      title: "跑团吐槽台词池（data/banter.json）初版落地",
+      detail: "涵盖 21 个触发事件、159 条主台词（219 句）与 60 组互怼回复，改写为更自然的日常口语占位，待后续由开发者手写精修。"
+    },
+    {
+      date: "2026-12-04 13:00",
+      session: "art_2d",
+      commit: "4248ec3 / debd41e",
+      title: "林知夏 3D 三视图金丝雀 + 28 套画风配方全景图鉴封版",
+      detail: "输出内搭正侧背 + 独立浮空大衣正背（最大红线对齐误差 1.08%），并汇编 #01–#28 Krea2-Anime V3 全画风浏览册与复用规范。"
+    },
+    {
+      date: "2026-12-04 10:30",
+      session: "godot_core",
+      commit: "26ad9d5",
+      title: "Task #4A 完工：D&D 精准反应、都市技、DM 导演与台词气泡",
+      detail: "落地借机攻击/怒火扛伤/邪术护盾/直觉闪避（共享 1/1 反应令牌）、都市主被动技能、DM 回合预告与防重叠气泡，35/35 PASS。"
+    },
+    {
+      date: "2026-12-03 22:00",
+      session: "godot_core",
+      commit: "9f76800",
+      title: "Task #3A ~ #3C-3 完工：一平米商业样板间底座成型",
+      detail: "建成纯 GDScript 确定性核心、2.5D 立体书桌板、莫兰迪墨线 Toon 渲染、望月手账 UI、三段拟物 3D D20 滚骰与响应式窗口缩放，27/27 PASS。"
+    }
+  ],
+
+  revisions: [
+    {
+      id: "REV-06",
+      date: "2026-12-05",
+      session: "lab_3d",
+      severity: "关键沟通纠偏",
+      title: "nikome 误解“照 AI 图手绘眼妆” & 需求单面部/体型颗粒度不足",
+      problem: "初版需求单对脸型体型仅写了一句“微调”，且改模师看到 AI 立绘后担心需要照平图纯手绘复杂眼妆，提出需去 BOOTH 另买 makeup。",
+      process: "① 补全 7.2–7.5 头身比、胸围肩线、165 表情拓扑红线、杏眼与压淡腮红细则并转为长图；② 拆包实测 Inori 的 Tex_Inori_Head.png，证实眉毛/粉眼线/下睫毛/瞳孔/脸皮全为白底独立 UV 色块；③ 明确只需原形状改色+套彼岸花圆形瞳孔，无需重画。",
+      outcome: "解除改模师顾虑，顺利敲定 940 元报价与 12.25 排期；同时沉淀出“外包前必查原包贴图 UV 结构”的经验。"
+    },
+    {
+      id: "REV-05",
+      date: "2026-12-05",
+      session: "godot_core",
+      severity: "数值平衡回调",
+      title: "Task #4B-2 死亡豁免 Nat20 仰卧起坐导致老手胜率上飘 ~7%",
+      problem: "引入 D&D 5e 死亡豁免后，英雄 0HP 不再直接出局且有 Nat20 回 1HP 仰卧起坐，使 C 组老手胜率抬升偏离目标带。",
+      process: "在 data/encounter.json 中将哥布林头目攻击加值与伤害微调 +1（attackBonus: 10, damageDice: 1d10+6），并用 400 局压测复验。",
+      outcome: "C 组稳定回到 79.0%（目标 55–80%），A 组 7.0% / B 组 34.0% / 7 选 3 混搭 36.0%，清场/滚木/嘴炮三路线占比高度均衡。"
+    },
+    {
+      id: "REV-04",
+      date: "2026-12-05",
+      session: "lab_3d",
+      severity: "版权与外包避坑",
+      title: "BOOTH 商用游戏许可 [R] 排查 + 外包店铺筛选排雷",
+      problem: "BOOTH 绝大多数热门服装仅允许个人直播/VRC（[A]），禁止打包进商业独立游戏（[R]）；同时闲鱼部分“定制 3D”实为 AI/Tripo 盲盒 Q 版或仅会硬表面武器的接单方。",
+      process: "逐条人工核对 VN3 PDF 与作者日文条款，淘汰无 [R] 授权衣物与不匹配外包（如硬表面武器师、0 单 Q 版店），锁定全员绿灯的 6 件配件与 6 年 100% 好评的 nikome。",
+      outcome: "建立 100% 商用合规的林知夏配件包（约 235 元）与安全外包合作方，彻底规避 Steam 上架版权雷区。"
+    },
+    {
+      id: "REV-03",
+      date: "2026-12-04",
+      session: "lab_3d",
+      severity: "管线重大突破",
+      title: "Fab.com 自动转换 .glb 空壳陷阱 → .vrm 改后缀直通 Godot",
+      problem: "购入的 RoloArt Inori/Vivi 包内 Fab 自动生成的 .glb 竟是 0 贴图、0 表情、厘米缩放的空壳文件。",
+      process: "拆包排查发现包内自带标准 UniVRM 0.x 的 .vrm 文件本质就是 glTF 2.0 二进制，直接将 .vrm 重命名为 .glb 拖入 Godot 4.7.2 测试，并补上 ambient_light_disabled 与切人 spring_sim.reset() 修复过曝和物理炸飞。",
+      outcome: "零插件保留 100% 贴图、165/164 表情键、54 根人形骨骼与全部物理骨链，打通商业级二次元 3D 进 Godot 最低成本路径。"
+    },
+    {
+      id: "REV-02",
+      date: "2026-12-04",
+      session: "art_2d",
+      severity: "4 轮美术返修",
+      title: "P6 周凛（都市态）角色气质 4 轮迭代定稿",
+      problem: "初版偏通用运动男，后续几轮依次偏阴郁、偏幼态正太、偏成熟大叔，始终未能贴合“21 岁阳光爽朗学长”设定。",
+      process: "拆解年龄锚点（下颌线条、眼神明度、服饰质感），将造型收敛为微卷金发 + 米白针织开衫 + 皇家蓝围巾 + 臂夹机车头盔的校园暖光构图。",
+      outcome: "最终版 youth_sun_campus.png 一次过审封版（commit ac96432），已同步替换进 Godot 战前选人与局内头像。"
+    },
+    {
+      id: "REV-01",
+      date: "2026-12-04",
+      session: "writing_audio",
+      severity: "风格校准",
+      title: "跑团吐槽台词 AI 腔过重 → 口语化改写与后续人工精修决策",
+      problem: "第一版 banter.json 虽然结构完整，但部分句子偏书面与套路化，缺乏真实跑团桌边互相拆台的鲜活感。",
+      process: "先由文案会话做一轮口语化润色（c1393ff）跑通系统与防重复逻辑，同时决定保留为开发占位，后续由开发者亲自手写打磨核心笑点。",
+      outcome: "台词架构零返工，内容灵魂留给人类把控。"
+    }
+  ],
+
+  gates: [
+    {
+      name: "无头核心断言与 400 局压测（0 崩溃 / 0 死循环）",
+      status: "pass",
+      progress: 100,
+      note: "50/50 PASSED，check_repo.py 6/6 PASS"
+    },
+    {
+      name: "一平米样板间体验完整（2.5D 桌板 / 手牌 / 反应 / DM / 死亡豁免）",
+      status: "pass",
+      progress: 92,
+      note: "单场体验已完备，建议补模块 C 一幕 3 节点闭环后更完整"
+    },
+    {
+      name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
+      status: "pass",
+      progress: 100,
+      note: "40 个 .gd 最大 393 行，严格守线"
+    },
+    {
+      name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
+      status: "pending",
+      progress: 0,
+      note: "当前 0 / 5 局 — 进入阶段 3 的最后一道门禁"
+    }
+  ],
+
+  balance: {
+    groups: [
+      { label: "A 组（禁牌纯棋盘）", rate: 7.0, target: "3–15%", color: "#8E847C" },
+      { label: "B 组（普通玩家）", rate: 34.0, target: "30–55%", color: "#3E5C76" },
+      { label: "C 组（老手策略）", rate: 79.0, target: "55–80%", color: "#3E6B4F" },
+      { label: "7 选 3 随机混搭（100 局）", rate: 36.0, target: "稳健无崩溃", color: "#B8862D" }
+    ],
+    cRoutes: [
+      { label: "硬打清场", count: 22, color: "#A44A3F" },
+      { label: "滚木机关", count: 30, color: "#B8862D" },
+      { label: "嘴炮劝降", count: 27, color: "#3E6B4F" },
+      { label: "团灭翻车", count: 21, color: "#6E6560" }
+    ]
+  },
+
+  budget: [
+    { item: "RoloArt「Inori」商用底模（Fab.com · 供林知夏/姜炽/沈鸦复用）", cost: 133.15, status: "paid", note: "已购入库" },
+    { item: "RoloArt「Vivi」商用底模（Fab.com · 供苏茸/陆砚舟复用）", cost: 133.0, status: "paid", note: "已购入库" },
+    { item: "林知夏 BOOTH 全套 6 件商用配件（大衣/长裙/短靴/瞳孔/发型/腕表）", cost: 235.0, status: "planned", note: "¥4,950 约 235 元 · 12.25 前拍齐" },
+    { item: "nikome 林知夏 3D 跨素体改模定制（含贴图/刘海/VRM）", cost: 940.0, status: "planned", note: "已敲定 · 12.25 排期开工" },
+    { item: "未来备选：Watarino「Noa」男主商用底模（供周凛/顾哲/陈默复用）", cost: 215.0, status: "future", note: "¥4,500 · 等林知夏验收后再定" }
+  ]
+};

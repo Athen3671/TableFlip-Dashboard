@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>《周末跑团大作战》全景协作看板</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div>
+        <h1 id="proj-title">《周末跑团大作战》Project: TableFlip</h1>
+        <div class="sub" id="proj-sub">多 AI 会话协作全景看板</div>
+        <div class="meta-pills" id="meta-pills"></div>
+      </div>
+      <div class="masthead-right">
+        <a id="repo-link" class="repo-link" href="#" target="_blank" rel="noopener">↗ 主游戏 GitHub 仓库</a>
+        <div id="last-updated"></div>
+      </div>
+    </header>
+
+    <section class="kpi-grid" id="kpi-grid"></section>
+
+    <nav class="nav-bar">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="board">📋 会话看板</button>
+        <button class="tab-btn" data-tab="history">🕒 历史轨迹</button>
+        <button class="tab-btn" data-tab="revisions">🔧 返修与避坑</button>
+        <button class="tab-btn" data-tab="metrics">📊 门禁与预算</button>
+      </div>
+      <div class="view-toggle" id="view-toggle">
+        <button class="mini-btn active" data-mode="session">按会话泳道</button>
+        <button class="mini-btn" data-mode="status">按状态分列</button>
+      </div>
+    </nav>
+
+    <section class="filter-bar" id="filter-bar"></section>
+
+    <main id="main-content"></main>
+  </div>
+
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h3 id="modal-title" style="font-size:18px;margin-bottom:8px;"></h3>
+          <div class="badges" id="modal-badges"></div>
+        </div>
+        <button class="close-btn" id="modal-close" title="关闭">×</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
