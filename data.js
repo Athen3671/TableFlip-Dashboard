@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "9c6ab5c",
-    lastUpdated: "2026-12-05 21:25",
+    latestCommit: "3f1bd6e",
+    lastUpdated: "2026-12-05 22:58",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 50/50",
+      value: "6/6 · 56/56",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
-      value: "393 / 400 行",
-      sub: "40 个 .gd 全部守线（vfx_juice.gd 最高）",
+      value: "394 / 400 行",
+      sub: "46 个 .gd 全部守线（tabletop/vfx 最高）",
       tone: "slate"
     },
     {
@@ -91,17 +91,6 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "TASK-4C1",
-      session: "godot_core",
-      priority: "P0",
-      status: "in_progress",
-      title: "Task #4C-1（模块 C 核心）：4 节点一幕闭环 + 奇遇 + 营地构筑 + 税务总署 Boss 战",
-      summary: "已通过 /grill-me 拍板定案：4 节点直通（第1战→3选1路途奇遇1d20检定→营地短休/3选1抓牌含4张稀有整活牌/删基础卡→《地精黑心税务总署：“铁爪”克拉格》3路线Boss战），跨节点继承血量/阵亡/道具/DM情绪，含整幕无头压测。",
-      deliverable: "data/campaign.json + 4张稀有牌 + Boss战 + 整幕无头压测",
-      updated: "2026-12-05",
-      nextStep: "施工指令已起草就绪，直接发给 Godot 工程执行 AI 开工。"
-    },
-    {
       id: "TASK-4C2",
       session: "godot_core",
       priority: "P0",
@@ -110,7 +99,18 @@ window.TABLEFLIP_DASHBOARD = {
       summary: "接入独立生图会话画好的 Boss/精算师/税犬立牌与商用音效，补齐望月手账风标题页、一幕结算战报（通关路线/DM最高血压/仰卧起坐统计/一键复制）与 Windows .exe 试玩包导出。",
       deliverable: "可发朋友盲测的完整 Windows .exe 试玩包",
       updated: "2026-12-05",
-      nextStep: "等 #4C-1 审计通过 + Boss 立牌画好后启动。"
+      nextStep: "待 Boss 3 枚立牌出图或直接先打包（注意 tabletop_controller/vfx_juice 已 394 行，须独立建脚本）。"
+    },
+    {
+      id: "TASK-4C1",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Task #4C-1（模块 C 核心）：4 节点一幕闭环 + 奇遇 + 营地构筑 + 税务总署 Boss 战",
+      summary: "落地 4 节点直通迷你一幕（第1战→路途奇遇1d20检定与卖惨换优势→营地50%短休/双胞胎拉起/3选1抓牌含4张稀有整活牌/删基础牌→《地精税务总署：“铁爪”克拉格》3路线Boss战），全员状态跨节点继承。",
+      deliverable: "commit 3f1bd6e · 56/56 PASS · 整幕通关率 62.0% · 最大 394 行",
+      updated: "2026-12-05",
+      nextStep: "总指挥已独立审计通过。"
     },
     {
       id: "TASK-4B2",
@@ -357,6 +357,13 @@ window.TABLEFLIP_DASHBOARD = {
 
   history: [
     {
+      date: "2026-12-05 22:57",
+      session: "godot_core",
+      commit: "3f1bd6e",
+      title: "Task #4C-1 独立审计 PASS（4 节点迷你一幕 + 4 张稀有牌 + 税务总署 Boss 战）",
+      detail: "新增 data/campaign.json 与 6 个模块化脚本；check_repo 6/6 PASS，Godot 无头 56/56 PASS（既有 50/50 零回归；100 局整幕压测老手通关率 62.0%，Boss 三路线清场 26.0% / 吊灯 37.7% / 仲裁 16.9%），46 个 .gd 最大 394 行。"
+    },
+    {
       date: "2026-12-05 21:25",
       session: "commander",
       commit: "架构定案",
@@ -493,22 +500,22 @@ window.TABLEFLIP_DASHBOARD = {
 
   gates: [
     {
-      name: "无头核心断言与 400 局压测（0 崩溃 / 0 死循环）",
+      name: "无头核心断言与 500 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "50/50 PASSED，check_repo.py 6/6 PASS"
+      note: "56/56 PASSED（含 100 局完整第 1 幕压测 62% 通关），check_repo.py 6/6 PASS"
     },
     {
-      name: "一平米样板间体验完整（2.5D 桌板 / 手牌 / 反应 / DM / 死亡豁免）",
+      name: "一平米样板间与完整一幕闭环（4 节点 / 奇遇 / 营地 / Boss）",
       status: "pass",
-      progress: 92,
-      note: "单场体验已完备，建议补模块 C 一幕 3 节点闭环后更完整"
+      progress: 96,
+      note: "4 节点完整闭环已通关验收，仅余 #4C-2 标题页、正式 Boss 立牌与 .exe 导出"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "40 个 .gd 最大 393 行，严格守线"
+      note: "46 个 .gd 最大 394 行，严格守线"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
@@ -522,8 +529,9 @@ window.TABLEFLIP_DASHBOARD = {
     groups: [
       { label: "A 组（禁牌纯棋盘）", rate: 7.0, target: "3–15%", color: "#8E847C" },
       { label: "B 组（普通玩家）", rate: 34.0, target: "30–55%", color: "#3E5C76" },
-      { label: "C 组（老手策略）", rate: 79.0, target: "55–80%", color: "#3E6B4F" },
-      { label: "7 选 3 随机混搭（100 局）", rate: 36.0, target: "稳健无崩溃", color: "#B8862D" }
+      { label: "C 组（老手单场策略）", rate: 79.0, target: "55–80%", color: "#3E6B4F" },
+      { label: "7 选 3 随机混搭（100 局）", rate: 36.0, target: "稳健无崩溃", color: "#B8862D" },
+      { label: "完整第 1 幕 4 节点（100 局老手）", rate: 62.0, target: "45–75%", color: "#644A7E" }
     ],
     cRoutes: [
       { label: "硬打清场", count: 22, color: "#A44A3F" },

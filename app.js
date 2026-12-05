@@ -47,7 +47,8 @@
     $("repo-link").href = DATA.meta.repoUrl;
     $("rail-branch").textContent = `分支：${DATA.meta.branch}`;
     $("rail-updated").textContent = `更新：${DATA.meta.lastUpdated}`;
-    $("commit-badge").textContent = `HEAD ${DATA.meta.latestCommit} · 50/50 PASS`;
+    const testScore = (DATA.kpis[0] && DATA.kpis[0].value.split("·")[1]) ? DATA.kpis[0].value.split("·")[1].trim() : "PASS";
+    $("commit-badge").textContent = `HEAD ${DATA.meta.latestCommit} · ${testScore} PASS`;
 
     const activeTasks = DATA.tasks.filter(t => t.status !== "done").length;
     const views = [
@@ -111,8 +112,8 @@
       <section class="kpi-strip">
         <div class="kpi">
           <div class="kpi-head"><span>工程硬门禁</span><span class="tag st-done">全绿通过</span></div>
-          <div class="kpi-val">50 / 50</div>
-          <div class="kpi-sub">check_repo 6/6 · 最大源码 393/400 行</div>
+          <div class="kpi-val">${esc((DATA.kpis[0]?.value.split("·")[1] || "PASS").trim())}</div>
+          <div class="kpi-sub">check_repo 6/6 · 最大源码 ${esc(DATA.kpis[1]?.value || "≤400 行")}</div>
           <div class="kpi-bar"><div class="kpi-bar-fill" style="width:100%;background:#2B6A4A"></div></div>
         </div>
         <div class="kpi">
@@ -435,7 +436,7 @@
         </div>
 
         <div class="card-panel">
-          <h3>400 局无头平衡压测（9c6ab5c 实测）</h3>
+          <h3>500 局无头平衡压测（${esc(DATA.meta.latestCommit)} 实测）</h3>
           ${DATA.balance.groups.map(b => `
             <div class="gate-item">
               <div class="gate-line">
