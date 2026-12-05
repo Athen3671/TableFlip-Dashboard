@@ -3,53 +3,73 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>《周末跑团大作战》全景协作看板</title>
+  <title>TableFlip Studio · 项目指挥台</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header class="masthead">
+  <div class="app-shell">
+    <aside class="rail">
+      <div class="brand">
+        <div class="brand-row">
+          <div class="brand-mark">TF</div>
+          <div>
+            <div class="brand-title">周末跑团大作战</div>
+            <div class="brand-sub">Project: TableFlip</div>
+          </div>
+        </div>
+        <div class="stage-pill">
+          <span class="pulse-dot"></span>
+          <span id="rail-stage">阶段 2 · 商业样板间</span>
+        </div>
+      </div>
+
       <div>
-        <h1 id="proj-title">《周末跑团大作战》Project: TableFlip</h1>
-        <div class="sub" id="proj-sub">多 AI 会话协作全景看板</div>
-        <div class="meta-pills" id="meta-pills"></div>
+        <div class="rail-section-label">视图</div>
+        <nav class="rail-nav" id="primary-nav"></nav>
       </div>
-      <div class="masthead-right">
-        <a id="repo-link" class="repo-link" href="#" target="_blank" rel="noopener">↗ 主游戏 GitHub 仓库</a>
-        <div id="last-updated"></div>
+
+      <div>
+        <div class="rail-section-label">按 AI 会话聚焦</div>
+        <nav class="rail-nav" id="session-nav"></nav>
       </div>
-    </header>
 
-    <section class="kpi-grid" id="kpi-grid"></section>
-
-    <nav class="nav-bar">
-      <div class="tabs">
-        <button class="tab-btn active" data-tab="board">📋 会话看板</button>
-        <button class="tab-btn" data-tab="history">🕒 历史轨迹</button>
-        <button class="tab-btn" data-tab="revisions">🔧 返修与避坑</button>
-        <button class="tab-btn" data-tab="metrics">📊 门禁与预算</button>
+      <div class="rail-foot">
+        <a id="repo-link" class="rail-link" href="#" target="_blank" rel="noopener">↗ 主游戏 GitHub 仓库</a>
+        <div id="rail-branch"></div>
+        <div id="rail-updated"></div>
       </div>
-      <div class="view-toggle" id="view-toggle">
-        <button class="mini-btn active" data-mode="session">按会话泳道</button>
-        <button class="mini-btn" data-mode="status">按状态分列</button>
-      </div>
-    </nav>
+    </aside>
 
-    <section class="filter-bar" id="filter-bar"></section>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 class="page-title" id="page-title">总览与当前焦点</h1>
+          <p class="page-desc" id="page-desc"></p>
+        </div>
+        <div class="topbar-right">
+          <span class="commit-badge" id="commit-badge"></span>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input class="search-input" id="search-input" type="search" placeholder="搜索任务、提交号或关键词" />
+          </div>
+        </div>
+      </header>
 
-    <main id="main-content"></main>
+      <div id="view-root"></div>
+    </main>
   </div>
 
-  <div class="modal-backdrop" id="modal-backdrop">
-    <div class="modal">
-      <div class="modal-head">
+  <div class="drawer-backdrop" id="drawer-backdrop">
+    <div class="drawer">
+      <div class="drawer-top">
         <div>
-          <h3 id="modal-title" style="font-size:18px;margin-bottom:8px;"></h3>
-          <div class="badges" id="modal-badges"></div>
+          <div id="drawer-id" style="font-size:12px;font-family:Consolas,monospace;color:#857E78;margin-bottom:4px;"></div>
+          <h2 id="drawer-title" style="font-size:18px;font-weight:750;line-height:1.35;"></h2>
         </div>
-        <button class="close-btn" id="modal-close" title="关闭">×</button>
+        <button class="drawer-close" id="drawer-close" title="关闭">×</button>
       </div>
-      <div id="modal-body"></div>
+      <div id="drawer-tags" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+      <div id="drawer-body" style="display:flex;flex-direction:column;gap:12px;"></div>
     </div>
   </div>
 
