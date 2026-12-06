@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-06 13:32",
+    lastUpdated: "2026-12-06 14:02",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,26 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "PLAN-W1A",
-      session: "godot_core",
-      priority: "P0",
-      status: "in_progress",
-      title: "Wave 1A 设计重构：卡牌×棋盘融合核心 (#12) + 解谜战损难度哲学 (#11)",
-      summary: "总阀门级专题讨论：重新审视卡牌系统存在感与边界（避免与D&D叠加臃肿），确立“纯棋盘能过但高战损、用牌减损/解谜破局”的新核心玩法定位。",
-      deliverable: "定稿《核心玩法融合与关卡解谜设计案》",
-      updated: "2026-12-06",
-      nextStep: "与开发者逐项深谈定案后再改代码，杜绝二次返工。"
-    },
-    {
       id: "PLAN-W1B",
       session: "godot_core",
       priority: "P0",
-      status: "todo",
-      title: "Wave 1B 系统底座：装备武器系统 (#1) + 全局道具 (#2) + 博德风背包属性页 (#7)",
-      summary: "借鉴 D&D 5e (2024) 武器词条/熟练项/武器精通（击退/绊倒/破势/顺劈等）让攻击跟装备走；道具改全局消耗品+无限复用工具；新增角色属性与背包总览页。",
-      deliverable: "武器/道具/背包数据Schema + 角色总览面板",
+      status: "in_progress",
+      title: "Wave 1B 系统底座：装备武器造牌 (#1) + 全局道具 (#2) + 博德风背包属性页 (#7)",
+      summary: "承接 Wave 1A 定案：细化 D&D 5e (2024) 武器熟练项/武器精通如何映射成“1张常驻保底卡 + 武器战技牌”，敲定全局有限消耗品/无限复用工具与博德风角色背包属性总览页。",
+      deliverable: "定稿《武器造牌、全局道具与角色面板设计案》",
       updated: "2026-12-06",
-      nextStep: "等 Wave 1A 定锚后立刻进入 #1/#2/#7 取舍讨论。"
+      nextStep: "准备开启 /grill-me Wave 1B 逐项拍板。"
+    },
+    {
+      id: "PLAN-W1A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Wave 1A 设计重构：卡牌×棋盘融合核心 (#12) + 解谜战损难度哲学 (#11)",
+      summary: "已锁版：暗夜之子式「装备造牌驱动战棋」+ 每幕可变尺寸立体方格舞台 + 逐人先攻(1移+3AP) + 左侧1张武器保底卡/右侧4张混合手牌/每轮1次换牌 + 常规怪明牌意图与精英Boss弱点双层解谜。",
+      deliverable: "game_evolution_master_plan.md 第四节（Wave 1A 锁版）",
+      updated: "2026-12-06",
+      nextStep: "设计已定锚，流转至 Wave 1B。"
     },
     {
       id: "PLAN-W2",
@@ -422,6 +422,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 14:02",
+      session: "commander",
+      commit: "Wave 1A 锁版",
+      title: "/grill-me Wave 1A 完结：确立「装备造牌驱动战棋 + 可变尺寸立体方格舞台」新核心",
+      detail: "锁版 5 大底层支柱：① 暗夜之子式装备造牌驱动战棋；② 每幕可变尺寸立体方格沙盘（含高低差/隔断）；③ 严格逐人先攻轮动（1移+3AP）；④ 左侧常驻1张当前武器保底卡 + 右侧4张混合抽牌 + 每轮1次免费换牌；⑤ 常规怪明牌意图 + Boss/精英模组弱点双层解谜。"
+    },
     {
       date: "2026-12-06 13:32",
       session: "commander",
