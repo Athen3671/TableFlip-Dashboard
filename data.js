@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-06 14:30",
+    lastUpdated: "2026-12-06 14:42",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,6 +91,50 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
+      id: "SPRINT-R1",
+      session: "godot_core",
+      priority: "P0",
+      status: "todo",
+      title: "Sprint R1 工程落地：装备造牌核心 + 可变立体方格 + 全局背包腰带与 4 维博德总览页",
+      summary: "将已锁版的 Wave 1A + 1B 正式落地进 Godot 4.7.2：新增武器/道具数据表、可变尺寸高低差方格、1主+1备切换与左侧保底卡/混合牌库/换牌、2024武器精通与熟练规则、全局背包+3格腰带、Tab/I角色总览页及无头压测。",
+      deliverable: "R1 纯核心 + 博德角色总览页 + 全绿无头测试",
+      updated: "2026-12-06",
+      nextStep: "准备随时起草 Sprint R1 施工指令发给 Godot 工程执行 AI。"
+    },
+    {
+      id: "SPRINT-R2",
+      session: "godot_core",
+      priority: "P0",
+      status: "todo",
+      title: "Sprint R2 工程落地：极简 <15% HUD + 点牌动态双色范围/命中预览 + 分级 3D 掷骰仪式",
+      summary: "将已锁版的 Wave 2 落地：重构极简 HUD、点牌/拖牌双色射程与击退轨迹预测(设置切拖拽/点击)、分级中央 3D D20 检定仪式台、头顶死亡豁免圆点条、折叠战报抽屉与按 T 嵌套词条浮窗。",
+      deliverable: "R2 博德级交互与极简 HUD",
+      updated: "2026-12-06",
+      nextStep: "待 Sprint R1 审计通过后启动。"
+    },
+    {
+      id: "SPRINT-R3",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint R3 工程落地：三面纸雕微缩舞台 + 4 套灯光运镜模板 + 桌边席位锚点",
+      summary: "将已锁版的 Wave 3A 落地：3级物理高低差沙盘与三面纸雕半墙隔断、双焦段智能构图、暗场细聚光/推镜头像字幕框/红温警示灯、桌面小物件与 Seat_DM/P1~P3 都市立牌过渡锚点。",
+      deliverable: "R3 舞台化 3D 桌板与导演运镜系统",
+      updated: "2026-12-06",
+      nextStep: "待 Sprint R2 审计通过后启动。"
+    },
+    {
+      id: "SPRINT-R4",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint R4 工程落地：首章 7–8 节点模组 + 《巫光》随机线索池 + 桌边双频道台词 + .exe",
+      summary: "将已锁版的 Wave 3B 落地：可串联长战役的首章模组、开局随机3大变量与自动线索本(含休闲开关)、Flag条件隐藏节点与3~4结局、桌边席位1+1漫画气泡，并打包 Windows .exe 进门禁2盲测。",
+      deliverable: "R4 完整第一章可分发试玩包 (.exe)",
+      updated: "2026-12-06",
+      nextStep: "待 Sprint R3 审计通过后启动。"
+    },
+    {
       id: "PLAN-W2",
       session: "godot_core",
       priority: "P0",
@@ -127,12 +171,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "PLAN-W3B",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Wave 3B 模组剧本与灵魂台词：条件分支 + 《巫光》式随机线索/弱点池 (#10) + 跑团台词系统 (#9)",
-      summary: "设计完整模组结构、关键道具/小Boss条件结局分支、开局随机生成的物品位置/Boss弱点/NPC隐形说服偏好(前置线索)，以及朋友感台词显示位置、触发池与规模。",
-      deliverable: "定稿《模组随机线索架构与跑团台词系统设计案》",
+      summary: "已锁版：7–8节点可串联第一章模组；开局随机3变量(信物/弱点/NPC隐形偏好)配默认不剧透线索本(设置可开高亮)；Flag条件汇流树(1隐藏节点+3~4结局)；底部字幕框与桌边席位1+1气泡双频道分离；3层250–300句口语台词池。",
+      deliverable: "game_evolution_master_plan.md 第八节（Wave 3B 锁版）",
       updated: "2026-12-06",
-      nextStep: "准备开启 /grill-me Wave 3B 逐项拍板。"
+      nextStep: "全部核心设计波次（Wave 1A–3B）已 100% 锁版，进入 R1–R4 工程落地。"
     },
     {
       id: "PLAN-W3A",
@@ -422,6 +466,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 14:42",
+      session: "commander",
+      commit: "全设计蓝图锁版",
+      title: "/grill-me Wave 3B 完结（Wave 1A–3B 全部定稿），拆解为 Sprint R1–R4 工程路线",
+      detail: "锁版 Wave 3B 全部 5 项决策（7–8节点可串联首章、巫光式3随机变量+默认不剧透线索本、Flag条件汇流树、底部字幕与桌边席位1+1气泡双频道、3层250–300句口语台词池）；至此 16 项系统重构需求全部分解完毕，正式拆成 R1→R4 四个可独立验收的工程 Sprint。"
+    },
     {
       date: "2026-12-06 14:30",
       session: "commander",
