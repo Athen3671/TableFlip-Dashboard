@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-06 14:07",
+    lastUpdated: "2026-12-06 14:24",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "PLAN-W2",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Wave 2 博德级手感与信息减负：精简UI (#6) + 指向交互/范围/命中率 (#15) + 掷骰仪式 (#3)",
-      summary: "承接 Wave 1A/1B 定案：彻底精简桌面常驻UI，细化拖拽出牌、双色移动/攻击范围、指向选怪实时命中率与期望扣血预览、头顶死亡豁免条与屏幕中央3D掷骰检定仪式。",
-      deliverable: "定稿《极简 HUD、拖拽指向手感与掷骰仪式设计案》",
+      summary: "已锁版：常驻HUD<15%让位舞台；点棋子只显移动格、点/拖牌才显双色范围(无移动力不画外圈)+命中/期望伤/击退预览+设置切拖拽/点击；分级3D掷骰仪式台；头顶死亡豁免圆点条；折叠战报抽屉+按T嵌套词条。",
+      deliverable: "game_evolution_master_plan.md 第六节（Wave 2 锁版）",
       updated: "2026-12-06",
-      nextStep: "准备开启 /grill-me Wave 2 逐项拍板。"
+      nextStep: "已锁版，流转至 Wave 3A 舞台视角与打光运镜设计。"
     },
     {
       id: "PLAN-W1B",
@@ -126,13 +126,13 @@ window.TABLEFLIP_DASHBOARD = {
     {
       id: "PLAN-W3A",
       session: "godot_core",
-      priority: "P1",
-      status: "todo",
+      priority: "P0",
+      status: "in_progress",
       title: "Wave 3A 舞台化桌面与演出：桌边全景席位 (#4) + 高低差舞台/隔断/打光运镜 (#5)",
       summary: "中心棋盘+四周桌面小物件+角落玩家与上方居中DM预留席位；每幕独立舞台隔断、高低差地形、暗场聚光与运镜聚焦怪物字幕框演出。",
-      deliverable: "舞台化3D桌板场景 + 灯光/镜头脚本系统",
+      deliverable: "定稿《桌边全景视角、舞台隔断与灯光运镜设计案》",
       updated: "2026-12-06",
-      nextStep: "待 Wave 2 交互与棋盘尺度敲定后启动。"
+      nextStep: "准备开启 /grill-me Wave 3（含 3A 舞台演出 + 3B 巫光式模组与台词）。"
     },
     {
       id: "PLAN-W3B",
@@ -422,6 +422,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 14:24",
+      session: "commander",
+      commit: "Wave 2 锁版",
+      title: "/grill-me Wave 2 完结：锁定极简 <15% HUD、点牌动态双色范围与博德式分级掷骰仪式",
+      detail: "锁版 Wave 2 全部 5 项决策：① 常驻HUD<15%留85%空间给舞台与桌边角色；② 仅点/拖牌才亮按牌射程的双色范围(已移动不画外圈)+命中/伤/击退预览+设置切拖拽/点击；③ 分级3D掷骰仪式台；④ 头顶死亡豁免3绿/3红圆点条与极简浮标；⑤ 折叠战报抽屉+按T嵌套词条。"
+    },
     {
       date: "2026-12-06 14:07",
       session: "commander",
