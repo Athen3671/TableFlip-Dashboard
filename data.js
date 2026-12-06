@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "e74a6bd",
-    lastUpdated: "2026-12-06 20:33",
+    latestCommit: "b4d511d",
+    lastUpdated: "2026-12-06 20:55",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 88/88",
+      value: "6/6 · 90/90",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "86 个 .gd 全部守线（P4 博德背包已通）",
+      sub: "90 个 .gd 全部守线（P6 17件GLB与28 SVG已通）",
       tone: "slate"
     },
     {
@@ -91,26 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-P6",
-      session: "godot_core",
-      priority: "P0",
-      status: "in_progress",
-      title: "Sprint P6 全场景去毛坯精装：接入 17 件 Blender 手绘 .glb + 真比例木桌放大立牌 + 定制 SVG 图标 (#7/#10/#12)",
-      summary: "即将下发施工指令：① 将 Blender Batch 1+2 全部 17 件带贴图 .glb 正式导入 src/assets/models/storybook/，保留原生烘焙贴图全面替换纯色毛坯桌/树/栅栏/马车/金库砖墙/书架/吊灯/7件桌边道具与3D D20；② 桌边 4 席位都市立牌按真桌比例放大并配精致底座；③ 棋盘地面方格升格手绘纹理；④ 全 HUD/装备/行动条统一换装定制手账矢量 SVG 图标告别粗糙 Emoji。",
-      deliverable: "17 件手绘 3D .glb 全面换装 + 纹理方格 + 放大桌边立牌 + 手账矢量 SVG 图标集",
-      updated: "2026-12-06",
-      nextStep: "17 件资产已全部就位，施工指令已就绪可直接发给 Godot 执行 AI！"
-    },
-    {
       id: "SPRINT-P6B",
       session: "godot_core",
       priority: "P0",
-      status: "todo",
+      status: "in_progress",
       title: "Sprint P6B 全道中 3D 微缩实景舞台：酒馆 / 护送马车过场 / 驿站 / 卡口 / 篝火营地 / 暗账密室",
-      summary: "接入 Blender Batch 3（11 件道中微缩套件），让每一处非战斗节点都在同一张胡桃木桌的立体书上真实弹出专属 3D 场景与氛围光（酒馆吧台热点击活、完好马车护送动画、营地篝火夜光、密室铁箱账桌），彻底告别纯文字判定弹窗。",
-      deliverable: "6 大道中节点真实 3D 立体书微缩实景 + 3D 热点气泡交互",
+      summary: "即将下发施工指令：导入 Blender Batch 3（11 件道中微缩 .glb，累计 28/28 全实装），让 N1 酒馆(吧台/酒桌/酒桶 + 3D 悬停热点气泡)、完好香料篷车护送动画、N3 驿站木亭、N4 卡口红白闸杆、N5 篝火营地夜光、N6 烛光暗账密室全部在同一胡桃木桌立体书上真实弹出，彻底告别大黑幕纯文字判定框！顺手接入滚木堆机关与黄铜立牌底座。",
+      deliverable: "6 大道中节点真实 3D 立体书实景舞台 + 28/28 GLB 全装满",
       updated: "2026-12-06",
-      nextStep: "待 P6 与 Blender Batch 3 双双交卷后立即启动。"
+      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI！"
+    },
+    {
+      id: "SPRINT-P6",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P6 全场景去毛坯精装：接入 17 件 Blender 手绘 .glb + 真比例木桌放大立牌 + 定制 SVG 图标 (#7/#10/#12)",
+      summary: "已审计通过：17 件带内嵌 PBR 贴图 .glb 与 hero_d20_faces.json 无损入库，替换实木餐桌/7件桌边道具/放大1.82-2.05m 4席位立牌/两幕微缩舞台/手绘笔触地砖/真3D陶瓷烫金D20与 28 枚莫兰迪矢量 SVG 图标；5 个红线警戒文件 0 改动，90/90 全通。",
+      deliverable: "commit b4d511d · 90/90 PASS · 4 张实机全景终审通过",
+      updated: "2026-12-06",
+      nextStep: "总指挥已独立审计通过，立即衔接 Sprint P6B 全道中 3D 实景舞台！"
     },
     {
       id: "SPRINT-P4",
@@ -452,12 +452,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "3D-PROPS-03",
       session: "lab_3d",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Blender 5.2 MCP 场景资产工坊 Batch 3（全道中 3D 微缩场景 11 件套）",
-      summary: "为道中每个非战斗节点打造专属 3D 微缩立体书道具：酒馆(吧台/酒桌/橡木桶)、护送过场与机关(完好香料篷车/滚木堆)、林间驿站木亭、稽查卡口木栏岗亭、营地(篝火汤锅/帆布帐篷)、暗账密室铁箱账桌与雕花木立牌底座。",
-      deliverable: "11 件带内嵌贴图 .glb（累计 28 件全章微缩资产）",
+      summary: "已审计通过：11 件道中微缩实景 .glb（酒馆吧台/酒桌/橡木桶、完好香料篷车、滚木机关、林间驿站木亭、稽查卡口闸杆岗亭、篝火铜锅/帆布帐篷、密室烛光红木账桌、通用黄铜立牌底座）全部落盘并合景目检通过！累计 28/28 件全章微缩 3D 资产大满贯！",
+      deliverable: "11 件带贴图 .glb（总计 28/28 全章 3D 资产大满贯）",
       updated: "2026-12-06",
-      nextStep: "Batch 3 指令已下发给 Blender 场景资产会话趁热建模。"
+      nextStep: "全部 28 件资产已交付 Godot Sprint P6B 接入。"
     },
     {
       id: "3D-PROPS-02",
@@ -598,6 +598,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 20:55",
+      session: "godot_core",
+      commit: "b4d511d",
+      title: "🎉 Sprint P6 独立审计 PASS + Blender Batch 3（全章 28/28 件微缩 .glb 大满贯）双线交付！",
+      detail: "Godot 主仓：无损接入 17 件 Blender 手绘 PBR .glb（胡桃木餐桌、7 件桌边道具、放大 1.82-2.05m 4 席位立牌、两幕沙盘舞台、真 3D 陶釉烫金 D20），新增手绘笔触地砖与 28 枚莫兰迪矢量 SVG 图标，5 个红线文件 0 改动，check_repo 6/6 PASS，Godot 90/90 PASS。同步验收 Blender Batch 3 全部 11 件道中微缩场景（酒馆/完好马车/滚木/驿站/卡口/篝火帐篷/暗账密室/立牌底座），累计 28 件资产齐备，立即启动 Sprint P6B 全道中 3D 实景舞台！"
+    },
     {
       date: "2026-12-06 20:33",
       session: "godot_core",
