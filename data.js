@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "ee0f90a",
-    lastUpdated: "2026-12-06 15:40",
+    lastUpdated: "2026-12-06 15:46",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-R1B",
       session: "godot_core",
       priority: "P0",
-      status: "todo",
+      status: "in_progress",
       title: "Sprint R1B 工程落地：每幕可变尺寸立体方格核心（3 级高低差 / 掩体 / 击退碰撞 / 常规怪意图）",
-      summary: "在极简清爽的新界面之上，将 4 节点升级为可变尺寸方格沙盘核心（宽×高、0/1/2 高低差、高地优势、武器击退撞墙/坠落伤、普通怪明牌意图）。",
-      deliverable: "grid_board_state.gd + 立体方格核心与全套压测",
+      summary: "已下发施工指令：新增 data/boards.json（第1战 7×5 / Boss战 9×6 动态尺寸）、grid_board_state.gd（BFS移动、高地优势、武器push击退撞墙+3/坠落+4倒地）、enemy_intent_service.gd（普通怪头顶明牌意图）与 3D 物理高低差方格砖块渲染，并前置瘦身 tabletop_controller.gd。",
+      deliverable: "data/boards.json + 立体方格核心与 3D 砖块棋盘 + 头顶意图 + 全绿无头测试",
       updated: "2026-12-06",
-      nextStep: "R2A 已过审，请用户先实机感受新 HUD，满意后立刻发 R1B 施工指令。"
+      nextStep: "施工指令已就绪，直接发给 Godot 工程执行 AI 开工。"
     },
     {
       id: "SPRINT-R2B",
