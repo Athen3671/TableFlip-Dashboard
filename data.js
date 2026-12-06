@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "b99219d",
-    lastUpdated: "2026-12-06 16:02",
+    latestCommit: "ea44502",
+    lastUpdated: "2026-12-06 16:36",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 70/70",
+      value: "6/6 · 74/74",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "62 个 .gd 全部守线（tabletop 已瘦至 306 行）",
+      sub: "65 个 .gd 全部守线（tabletop 327 行）",
       tone: "slate"
     },
     {
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-R2B",
+      id: "SPRINT-R3",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "Sprint R2B 交互收口：直接拖/点牌指怪（取消选目标弹窗）+ 动态双色格范围 + 命中率/期望伤/击退预览",
-      summary: "施工指令已就绪：彻底移除出牌/攻击时弹出的目标选择弹窗，改为直接在3D棋盘上按设置切换拖拽出牌或两段点击指怪/队友；仅点/拖牌时按该牌射程动态亮双色格(有移动力才画外圈)+实时瞄准曲线/击退虚线+命中率%与期望扣血浮签。",
-      deliverable: "直接指向3D目标瞄准系统 + 动态双色格范围 + 实时命中/期望伤/击退预览",
+      title: "Sprint R3 工程落地：三面纸雕微缩舞台 + 4 套灯光运镜伪动画 + 桌边全景席位锚点",
+      summary: "已下发施工指令：落地三面纸雕/半墙隔断与换景升降、双焦段智能构图(锁边界微缩放平移)、4套JSON驱动灯光运镜模板(埋伏暗场英雄细聚光/登场推镜+底部带头像字幕框/DM红温染边/精简开关)及桌边小物件+Seat_DM/Seat_P1~P3都市立牌过渡锚点。",
+      deliverable: "R3 舞台化 3D 桌板、灯光运镜导演系统与桌边全景席位",
       updated: "2026-12-06",
-      nextStep: "直接把 Sprint R2B 施工指令发给 Godot 工程执行 AI 开工。"
+      nextStep: "施工指令已就绪，直接发给 Godot 工程执行 AI 开工。"
+    },
+    {
+      id: "SPRINT-R2B",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint R2B 交互收口：直接拖/点牌指怪（取消选目标弹窗）+ 动态双色格范围 + 命中率/期望伤/击退预览",
+      summary: "已审计通过：彻底消灭文字选目标弹窗，落地拖拽/两段点击/双兼容3模式直指目标、仅点/拖牌动态亮暖红+淡琥珀双色格(已移动外圈清零)、精确命中率%/期望伤/精通标签浮签与3D发光虚线击退轨迹；74/74 全通。",
+      deliverable: "commit ea44502 · 74/74 PASS · 最大 396 行",
+      updated: "2026-12-06",
+      nextStep: "总指挥已独立审计通过，无缝进入 Sprint R3。"
     },
     {
       id: "SPRINT-R1B",
@@ -133,17 +144,6 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "commit 7a33627 · 64/64 PASS · 最大 395 行",
       updated: "2026-12-06",
       nextStep: "底层引擎已稳，下一步解决旧战斗 UI 冗余与立体方格。"
-    },
-    {
-      id: "SPRINT-R3",
-      session: "godot_core",
-      priority: "P1",
-      status: "todo",
-      title: "Sprint R3 工程落地：三面纸雕微缩舞台 + 4 套灯光运镜模板 + 桌边席位锚点",
-      summary: "将已锁版的 Wave 3A 落地：3级物理高低差沙盘与三面纸雕半墙隔断、双焦段智能构图、暗场细聚光/推镜头像字幕框/红温警示灯、桌面小物件与 Seat_DM/P1~P3 都市立牌过渡锚点。",
-      deliverable: "R3 舞台化 3D 桌板与导演运镜系统",
-      updated: "2026-12-06",
-      nextStep: "待 Sprint R2 审计通过后启动。"
     },
     {
       id: "SPRINT-R4",
@@ -488,6 +488,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 16:36",
+      session: "godot_core",
+      commit: "ea44502",
+      title: "Sprint R2B 独立审计 PASS（直指3D目标告别弹窗 + 动态双色射程 + 精确命中/击退预演）",
+      detail: "新增 targeting_preview_service.gd(323行) 与 card_targeting_overlay.gd(347行)，支持拖拽/两段点击/双兼容直指目标、未移动双色与已移动外圈清零、真实d20命中率%/期望伤/精通标签浮签与3D虚线击退轨迹；check_repo 6/6 PASS，Godot 74/74 PASS，65个 .gd 最大 396 行。"
+    },
     {
       date: "2026-12-06 16:02",
       session: "godot_core",
