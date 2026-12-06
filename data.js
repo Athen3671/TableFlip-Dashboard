@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "a58782b",
-    lastUpdated: "2026-12-06 19:36",
+    latestCommit: "c134b14",
+    lastUpdated: "2026-12-06 20:02",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 81/81",
+      value: "6/6 · 83/83",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "77 个 .gd 全部守线（P1 紧急修护已通）",
+      sub: "79 个 .gd 全部守线（P2 指向与双骰已通）",
       tone: "slate"
     },
     {
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-P2",
+      id: "SPRINT-P3",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "Sprint P2 交互与检定重做：卡牌严格指向分流 (#8) + 博德风紧凑检定台与静态双骰滚动 (#3/#4)",
-      summary: "已下发施工指令：① 全 70 张牌与腰带道具严格按 targetType（enemy / ally / dead_ally / none_global）分流指向（非指向牌不乱亮敌方双色射程、拖到桌面空白区或单击直接打出）；② 重做判定界面为博德之门式紧凑精致悬浮台；③ 实现居中 1~2 颗(优劣势)静态 3D 二十面骰 → 滚动定格出点 → 加值飞入叠算 → 自动展示结果并关闭。",
-      deliverable: "卡牌严格指向分流重构 + 博德风紧凑双骰 3D 检定仪式台",
+      title: "Sprint P3 叙事与 DM 存在感：中底逐字头像字幕区 (#2) + 酒馆探索/马车过渡/DM 全程解说 (#5)",
+      summary: "即将下发施工指令：① 升级中偏底实时字幕区（头像+角色专属色+合理流速逐字显示+随时点击快进），将所有 DM 与角色对白彻底从检定弹窗剥离；② 打造「前情提要 → 橡木酒馆自由探索（酒保/暗袋/醉地精/发车马车可自由点选互动，到关键点才进检定/回合）→ 护送马车过场与 DM 全程解说 → 丝滑切入商道伏击战斗」。",
+      deliverable: "中底逐字头像字幕系统 + 轻量检定选择条 + 酒馆自由探索/过场剧情流 + DM 全程解说",
       updated: "2026-12-06",
-      nextStep: "施工指令已就绪，发给 Godot 工程执行 AI 同步推进，同时等你试玩 N2–N7 的更多反馈。"
+      nextStep: "施工指令已起草，可直接发给 Godot 执行 AI 施工。"
+    },
+    {
+      id: "SPRINT-P2",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P2 交互与检定重做：卡牌严格指向分流 (#8) + 博德风紧凑检定台与静态双骰滚动 (#3/#4)",
+      summary: "已审计通过：全 70 张牌 + 9 道具 100% 分流 enemy/ally/dead_ally/self_or_global/reaction_only（非敌方零红格、无指向中央暖金释放光圈）；新建 bg3_dice_stage.gd 真 3D 单/双正二十面体（静态蓄力→滚动弹跳定格→保留骰金环/淘汰骰变灰）与 442×318 紧凑博德风检定台（1.35s 自动收起）；83/83 全通。",
+      deliverable: "commit c134b14 · 83/83 PASS · 最大 396 行",
+      updated: "2026-12-06",
+      nextStep: "总指挥已独立审计通过，随时可开游戏验双骰与精准指向！"
     },
     {
       id: "SPRINT-P1",
@@ -111,17 +122,6 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "commit a58782b · 81/81 PASS · 最大 396 行",
       updated: "2026-12-06",
       nextStep: "总指挥已独立审计通过，可直接按 F9 验 N1–N7。"
-    },
-    {
-      id: "SPRINT-P3",
-      session: "godot_core",
-      priority: "P0",
-      status: "todo",
-      title: "Sprint P3 叙事与 DM 存在感：中底逐字头像字幕区 (#2) + 酒馆探索/马车过渡/DM 全程解说 (#5)",
-      summary: "DM 与角色对话实时走屏幕中偏底专属字幕区（带头像/专属字色/逐字显示），剥离判定弹窗文案；补齐前情提要 → 酒馆自由探索（关键点切回合制）→ 马车过渡与 DM 全程解说。",
-      deliverable: "实时中底逐字字幕系统 + 探索/过场剧情流 + DM 解说框架",
-      updated: "2026-12-06",
-      nextStep: "待 P2 完工后设计细节并施工。"
     },
     {
       id: "SPRINT-P4",
@@ -438,6 +438,17 @@ window.TABLEFLIP_DASHBOARD = {
 
     // --- 3D TA 实验室与外包线 ---
     {
+      id: "3D-PROPS-01",
+      session: "lab_3d",
+      priority: "P0",
+      status: "in_progress",
+      title: "Blender 5.2 MCP 并行场景资产工坊（温润手绘微缩绘本风 .glb Batch 1）",
+      summary: "独立于主仓（输出至 D:\\AI\\TableFlip_3D_Lab\\blender_props\\）并行建模与烘焙贴图：已完成首件样件 hero_d20_die.glb（陶釉绘本红+羊皮纸凹框+3D烫金1-20及朝向表），独立 Blender 会话正同步推进胡桃木长桌+绒布垫与林地松树/岩石/栅栏/马车套件，待 Sprint P6 统一接入。",
+      deliverable: "hero_d20_die.glb（已完成）+ table_walnut_dining.glb + 林地微缩套件",
+      updated: "2026-12-06",
+      nextStep: "Blender 场景资产会话并行出模与 look 验收，完成后入库 P6。"
+    },
+    {
       id: "3D-04",
       session: "lab_3d",
       priority: "P1",
@@ -554,6 +565,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 20:02",
+      session: "godot_core",
+      commit: "c134b14",
+      title: "Sprint P2 独立审计 PASS（全 70 牌+9 道具 5 类严格指向 + 博德风紧凑双 3D D20 检定台）",
+      detail: "targeting_preview_service.gd 与 card_targeting_overlay.gd 实现 enemy/ally/dead_ally/self_or_global/reaction_only 100% 严格分流（非敌方零红格、无指向中央暖金释放光圈）；新建 bg3_dice_stage.gd 真 3D 单/双正二十面体静态→滚动定格动画与 442×318 紧凑自动收起检定台；check_repo 6/6 PASS，Godot 83/83 PASS，79 个 .gd 最大 396 行。同步启动独立 Blender MCP 场景道具工坊并产出首件 hero_d20_die.glb。"
+    },
     {
       date: "2026-12-06 19:36",
       session: "godot_core",
