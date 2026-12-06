@@ -4,8 +4,8 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "9e9c337",
-    lastUpdated: "2026-12-06 19:22",
+    latestCommit: "a58782b",
+    lastUpdated: "2026-12-06 19:36",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -19,7 +19,7 @@ window.TABLEFLIP_DASHBOARD = {
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "75 个 .gd 全部守线（全 6 轮 Sprint 合龙）",
+      sub: "77 个 .gd 全部守线（P1 紧急修护已通）",
       tone: "slate"
     },
     {
@@ -91,26 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-P1",
-      session: "godot_core",
-      priority: "P0",
-      status: "in_progress",
-      title: "Sprint P1 紧急修护：开发者跳转模式 (F9) + 停 BGM + 先选人后开局 + 清顶栏修情绪条",
-      summary: "基于首次深度实机体检立刻插队：① 新增 F9 开发者浮条（秒跳 N1~N7/结局、秒赢、发铜印、调情绪/濒死）；② 彻底停掉粗糙合成 BGM；③ 修复选人前弹破局界面的时序 Bug；④ 移除顶部剧透关卡进度条并修复 DM 情绪条超出边框。",
-      deliverable: "dev_tools_ui.gd + P1 四项立竿见影修复（便于立刻检验 N1–N7）",
-      updated: "2026-12-06",
-      nextStep: "施工指令已就绪，立刻发给 Godot 工程执行 AI！"
-    },
-    {
       id: "SPRINT-P2",
       session: "godot_core",
       priority: "P0",
-      status: "todo",
+      status: "in_progress",
       title: "Sprint P2 交互与检定重做：卡牌严格指向分流 (#8) + 博德风紧凑检定台与静态双骰滚动 (#3/#4)",
-      summary: "按 targetType 严格区分单敌/单友/格子/无需指向直接打出；彻底重做丑且过大的判定界面，参考《博德之门 3》实现居中静态 1~2 颗(优劣势) 3D 骰子滚动出点 → 自动展示结果并关闭。",
-      deliverable: "卡牌指向分流重构 + 博德风精致检定双骰 UI",
+      summary: "已下发施工指令：① 全 70 张牌与腰带道具严格按 targetType（enemy / ally / dead_ally / none_global）分流指向（非指向牌不乱亮敌方双色射程、拖到桌面空白区或单击直接打出）；② 重做判定界面为博德之门式紧凑精致悬浮台；③ 实现居中 1~2 颗(优劣势)静态 3D 二十面骰 → 滚动定格出点 → 加值飞入叠算 → 自动展示结果并关闭。",
+      deliverable: "卡牌严格指向分流重构 + 博德风紧凑双骰 3D 检定仪式台",
       updated: "2026-12-06",
-      nextStep: "待 P1 完工并收集完 N2–N7 实机问题后启动。"
+      nextStep: "施工指令已就绪，发给 Godot 工程执行 AI 同步推进，同时等你试玩 N2–N7 的更多反馈。"
+    },
+    {
+      id: "SPRINT-P1",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P1 紧急修护：开发者跳转模式 (F9) + 停 BGM + 先选人后开局 + 清顶栏修情绪条",
+      summary: "已审计通过：新增 F9 开发者调试条（秒跳 N1~N7/结局、秒赢、发铜印+全线索、濒死、调4档DM情绪）、彻底停用粗糙BGM、修复先选7选3再进N1启动时序、移除顶栏7节点剧透进度并根治DM情绪条溢出；81/81全通。",
+      deliverable: "commit a58782b · 81/81 PASS · 最大 396 行",
+      updated: "2026-12-06",
+      nextStep: "总指挥已独立审计通过，可直接按 F9 验 N1–N7。"
     },
     {
       id: "SPRINT-P3",
@@ -554,6 +554,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 19:36",
+      session: "godot_core",
+      commit: "a58782b",
+      title: "Sprint P1 独立审计 PASS（F9 开发者跳转 + 停 BGM + 先选人后开局 + 清顶栏修情绪条）",
+      detail: "新增 dev_tools_ui.gd(166行) 与 dev_jump_helper.gd(175行)，停用粗糙合成BGM，修复先7选3再进N1流程，移除顶栏进度剧透并用 clip_contents 根治 DM 情绪条溢出；check_repo 6/6 PASS，Godot 81/81 PASS，77个 .gd 最大 396 行。"
+    },
     {
       date: "2026-12-06 19:22",
       session: "commander",
