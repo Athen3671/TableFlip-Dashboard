@@ -150,11 +150,11 @@ window.TABLEFLIP_DASHBOARD = {
       session: "godot_core",
       priority: "P1",
       status: "todo",
-      title: "Sprint R4 工程落地：首章 7–8 节点模组 + 《巫光》随机线索池 + 桌边双频道台词 + .exe",
-      summary: "将已锁版的 Wave 3B 落地：可串联长战役的首章模组、开局随机3大变量与自动线索本(含休闲开关)、Flag条件隐藏节点与3~4结局、桌边席位1+1漫画气泡，并打包 Windows .exe 进门禁2盲测。",
-      deliverable: "R4 完整第一章可分发试玩包 (.exe)",
+      title: "Sprint R4 工程落地：首章 7–8 节点模组 + 《巫光》随机线索池 + 桌边双频道台词",
+      summary: "将已锁版的 Wave 3B 落地：可串联长战役的首章模组、开局随机3大变量与自动线索本(含休闲开关)、Flag条件隐藏节点与3~4结局、桌边席位1+1漫画气泡（暂不导出 .exe，待你深度体验并按意见打磨满意后再打包给朋友）。",
+      deliverable: "R4 完整第一章可玩闭环（合龙后进入你的深度体验打磨）",
       updated: "2026-12-06",
-      nextStep: "待 Sprint R3 审计通过后启动。"
+      nextStep: "待 Sprint R3 审计通过后启动；导出 .exe 留待你实机打磨定版后执行。"
     },
     {
       id: "PLAN-W2",
