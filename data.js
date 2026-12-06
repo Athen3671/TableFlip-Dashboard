@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "7a33627",
-    lastUpdated: "2026-12-06 15:25",
+    lastUpdated: "2026-12-06 15:28",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,26 +91,37 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
+      id: "SPRINT-R2A",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint R2A 插队换脸：大刀阔斧精简 <15% 极简 HUD + 折叠战报 + 死亡豁免条 + 中央掷骰仪式",
+      summary: "已下发施工指令：彻底删掉旧版 51% 占屏不透明厚板与冗余 D&D 行动按钮条；改 44px 顶部悬浮微胶囊 + 右上 3 图标(设置收拢6杂项) + 底部中央悬浮 Dock(保底卡/4手牌/3腰带/结束回合) + 默认收起战报抽屉(L) + 头顶死亡豁免3绿3红圆点条 + 分级中央检定掷骰仪式台。",
+      deliverable: "全新极简 <15% 桌面 HUD + dice_ritual_ui.gd + 头顶死亡豁免条 + 实机前后对比图",
+      updated: "2026-12-06",
+      nextStep: "施工指令已就绪，直接发给 Godot 工程执行 AI 立刻彻底换脸。"
+    },
+    {
       id: "SPRINT-R1B",
       session: "godot_core",
       priority: "P0",
       status: "todo",
       title: "Sprint R1B 工程落地：每幕可变尺寸立体方格核心（3 级高低差 / 掩体 / 击退碰撞 / 常规怪意图）",
-      summary: "将现有 4 节点抽象棋盘升级为数据驱动的可变尺寸方格沙盘核心（宽×高、0/1/2 高低差、高地优势、武器击退撞墙/坠落伤、普通怪明牌意图），为 Sprint R2 双色范围与指向预览打好空间底座。",
+      summary: "在极简清爽的新界面之上，将 4 节点升级为可变尺寸方格沙盘核心（宽×高、0/1/2 高低差、高地优势、武器击退撞墙/坠落伤、普通怪明牌意图）。",
       deliverable: "grid_board_state.gd + 立体方格核心与全套压测",
       updated: "2026-12-06",
-      nextStep: "与用户确认：先推 R1B 立体方格再一口气大改 R2 极简 HUD，还是先立刻做 HUD 大瘦身。"
+      nextStep: "待 Sprint R2A UI 换脸验收通过后紧接启动。"
     },
     {
-      id: "SPRINT-R2",
+      id: "SPRINT-R2B",
       session: "godot_core",
       priority: "P0",
       status: "todo",
-      title: "Sprint R2 工程落地：极简 <15% HUD（彻底砍旧行动条）+ 双色范围/命中预览 + 分级 3D 掷骰仪式",
-      summary: "彻底删除旧版冗余 D&D 行动按钮条，落实 <15% 极简桌面 HUD；点/拖牌动态双色射程与击退轨迹预测(设置切拖拽/点击)、分级中央 3D D20 检定仪式台、头顶死亡豁免圆点条、折叠战报抽屉与按 T 嵌套词条。",
-      deliverable: "R2 博德级交互与彻底换脸的极简 HUD",
+      title: "Sprint R2B 交互收口：点/拖牌动态双色格范围 + 指向选怪命中率/期望伤/击退轨迹预览",
+      summary: "结合 R1B 立体方格，实现常态仅显移动格、点/拖牌才显按牌射程双色范围(无移动力不画外圈)、指向怪物实时浮现命中率%与期望扣血/击退虚线轨迹，以及设置中切拖拽/点击模式。",
+      deliverable: "网格双色范围高亮 + 拖拽/点击双模式瞄准预测",
       updated: "2026-12-06",
-      nextStep: "待确认排在 R1B 之前还是之后。"
+      nextStep: "待 Sprint R1B 立体方格落地后启动。"
     },
     {
       id: "SPRINT-R1A",
