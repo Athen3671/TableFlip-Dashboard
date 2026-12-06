@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "ea44502",
-    lastUpdated: "2026-12-06 16:36",
+    latestCommit: "d019872",
+    lastUpdated: "2026-12-06 17:45",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 74/74",
+      value: "6/6 · 76/76",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "65 个 .gd 全部守线（tabletop 327 行）",
+      sub: "71 个 .gd 全部守线（tabletop 340 行）",
       tone: "slate"
     },
     {
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-R3",
+      id: "SPRINT-R4",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "Sprint R3 工程落地：三面纸雕微缩舞台 + 4 套灯光运镜伪动画 + 桌边全景席位锚点",
-      summary: "已下发施工指令：落地三面纸雕/半墙隔断与换景升降、双焦段智能构图(锁边界微缩放平移)、4套JSON驱动灯光运镜模板(埋伏暗场英雄细聚光/登场推镜+底部带头像字幕框/DM红温染边/精简开关)及桌边小物件+Seat_DM/Seat_P1~P3都市立牌过渡锚点。",
-      deliverable: "R3 舞台化 3D 桌板、灯光运镜导演系统与桌边全景席位",
+      title: "Sprint R4 合龙收官：首章 7 节点可串联模组 + 《巫光》随机线索池 + 桌边席位 1+1 双频道台词",
+      summary: "已下发施工指令：落地7节点可串联第一章模组、开局随机3变量(信物藏点/Boss弱点/NPC隐形说服偏好)与默认不剧透线索本(N键+设置可开休闲高亮)、Flag条件隐藏密室与4种结局、桌边席位Seat_DM/P1~P3 1+1漫画气泡双频道分离（暂不导出 .exe）。",
+      deliverable: "R4 完整第一章闭环 + 随机推理线索本 + 桌边席位气泡（合龙后进入你全面体检）",
       updated: "2026-12-06",
-      nextStep: "施工指令已就绪，直接发给 Godot 工程执行 AI 开工。"
+      nextStep: "施工指令已就绪，发给 Godot 执行 AI 跑完本轮即全部 /grill-me 设计合龙！"
+    },
+    {
+      id: "SPRINT-R3",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint R3 工程落地：三面纸雕微缩舞台 + 4 套灯光运镜伪动画 + 桌边全景席位锚点",
+      summary: "已审计通过：落地三面纸雕松林/砖墙微缩舞台与升降换景、双焦段智能构图(滚轮/右键/R复位)、4套JSON灯光运镜模板(埋伏细聚光/推镜+底部头像字幕框/DM红温染边/精简开关)及Seat_DM/Seat_P1~P3小道具与都市立牌锚点；76/76全通。",
+      deliverable: "commit d019872 · 76/76 PASS · 最大 396 行",
+      updated: "2026-12-06",
+      nextStep: "总指挥已独立审计通过，进入最后一轮合龙 Sprint R4。"
     },
     {
       id: "SPRINT-R2B",
@@ -144,17 +155,6 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "commit 7a33627 · 64/64 PASS · 最大 395 行",
       updated: "2026-12-06",
       nextStep: "底层引擎已稳，下一步解决旧战斗 UI 冗余与立体方格。"
-    },
-    {
-      id: "SPRINT-R4",
-      session: "godot_core",
-      priority: "P1",
-      status: "todo",
-      title: "Sprint R4 工程落地：首章 7–8 节点模组 + 《巫光》随机线索池 + 桌边双频道台词",
-      summary: "将已锁版的 Wave 3B 落地：可串联长战役的首章模组、开局随机3大变量与自动线索本(含休闲开关)、Flag条件隐藏节点与3~4结局、桌边席位1+1漫画气泡（暂不导出 .exe，待你深度体验并按意见打磨满意后再打包给朋友）。",
-      deliverable: "R4 完整第一章可玩闭环（合龙后进入你的深度体验打磨）",
-      updated: "2026-12-06",
-      nextStep: "待 Sprint R3 审计通过后启动；导出 .exe 留待你实机打磨定版后执行。"
     },
     {
       id: "PLAN-W2",
@@ -488,6 +488,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 17:45",
+      session: "godot_core",
+      commit: "d019872",
+      title: "Sprint R3 独立审计 PASS（三面纸雕微缩舞台 + 4 套灯光运镜模板 + 桌边 4 席位锚点）",
+      detail: "新增 stage_diorama_builder / tabletop_seats_builder / stage_camera_director / stage_lighting_director / story_subtitle_ui（全部 ≤228 行）并修正 Toon Shader 聚光响应；check_repo 6/6 PASS，Godot 76/76 PASS，71 个 .gd 最大 396 行。"
+    },
     {
       date: "2026-12-06 16:36",
       session: "godot_core",
