@@ -4,8 +4,8 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "7a33627",
-    lastUpdated: "2026-12-06 15:28",
+    latestCommit: "ee0f90a",
+    lastUpdated: "2026-12-06 15:40",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -18,8 +18,8 @@ window.TABLEFLIP_DASHBOARD = {
     },
     {
       label: "代码红线监控",
-      value: "395 / 400 行",
-      sub: "53 个 .gd 全部守线（tabletop_controller 最高）",
+      value: "396 / 400 行",
+      sub: "57 个 .gd 全部守线（tabletop_controller 最高）",
       tone: "slate"
     },
     {
@@ -91,17 +91,6 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-R2A",
-      session: "godot_core",
-      priority: "P0",
-      status: "in_progress",
-      title: "Sprint R2A 插队换脸：大刀阔斧精简 <15% 极简 HUD + 折叠战报 + 死亡豁免条 + 中央掷骰仪式",
-      summary: "已下发施工指令：彻底删掉旧版 51% 占屏不透明厚板与冗余 D&D 行动按钮条；改 44px 顶部悬浮微胶囊 + 右上 3 图标(设置收拢6杂项) + 底部中央悬浮 Dock(保底卡/4手牌/3腰带/结束回合) + 默认收起战报抽屉(L) + 头顶死亡豁免3绿3红圆点条 + 分级中央检定掷骰仪式台。",
-      deliverable: "全新极简 <15% 桌面 HUD + dice_ritual_ui.gd + 头顶死亡豁免条 + 实机前后对比图",
-      updated: "2026-12-06",
-      nextStep: "施工指令已就绪，直接发给 Godot 工程执行 AI 立刻彻底换脸。"
-    },
-    {
       id: "SPRINT-R1B",
       session: "godot_core",
       priority: "P0",
@@ -110,7 +99,7 @@ window.TABLEFLIP_DASHBOARD = {
       summary: "在极简清爽的新界面之上，将 4 节点升级为可变尺寸方格沙盘核心（宽×高、0/1/2 高低差、高地优势、武器击退撞墙/坠落伤、普通怪明牌意图）。",
       deliverable: "grid_board_state.gd + 立体方格核心与全套压测",
       updated: "2026-12-06",
-      nextStep: "待 Sprint R2A UI 换脸验收通过后紧接启动。"
+      nextStep: "R2A 已过审，请用户先实机感受新 HUD，满意后立刻发 R1B 施工指令。"
     },
     {
       id: "SPRINT-R2B",
@@ -122,6 +111,17 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "网格双色范围高亮 + 拖拽/点击双模式瞄准预测",
       updated: "2026-12-06",
       nextStep: "待 Sprint R1B 立体方格落地后启动。"
+    },
+    {
+      id: "SPRINT-R2A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint R2A 插队换脸：大刀阔斧精简 <15% 极简 HUD + 折叠战报 + 死亡豁免条 + 中央掷骰仪式",
+      summary: "已审计通过：彻底拆除旧版 51% 占屏厚板与 11 枚旧按钮；HUD 压至 ~14.4%（顶部 376×38 微胶囊 + 右上 3 图标 + 居中悬浮 Dock），新增折叠战报抽屉(L)、设置浮层、头顶 3 绿/3 红死亡豁免圆点条与分级中央 3D 检定仪式台。",
+      deliverable: "commit ee0f90a · 64/64 PASS · 最大 396 行",
+      updated: "2026-12-06",
+      nextStep: "总指挥已独立审计通过，待你实机体验验收。"
     },
     {
       id: "SPRINT-R1A",
@@ -488,6 +488,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 15:40",
+      session: "godot_core",
+      commit: "ee0f90a",
+      title: "Sprint R2A 独立审计 PASS（手术级 <15% 极简 HUD + 折叠战报 + 死亡豁免圆点条 + 中央检定台）",
+      detail: "纯视图层手术级大瘦身：action_hud_ui.gd 由 386 行砍至 181 行，常驻 UI 从 >50% 压缩至 ~14.4%；新增 combat_log_drawer.gd、settings_popover_ui.gd、dice_ritual_ui.gd 与头顶 3 绿/3 红死亡豁免发光圆点；check_repo 6/6 PASS，Godot 64/64 PASS，57 个 .gd 最大 396 行。"
+    },
     {
       date: "2026-12-06 15:25",
       session: "godot_core",
