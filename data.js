@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-06 14:02",
+    lastUpdated: "2026-12-06 14:07",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "PLAN-W1B",
+      id: "PLAN-W2",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "Wave 1B 系统底座：装备武器造牌 (#1) + 全局道具 (#2) + 博德风背包属性页 (#7)",
-      summary: "承接 Wave 1A 定案：细化 D&D 5e (2024) 武器熟练项/武器精通如何映射成“1张常驻保底卡 + 武器战技牌”，敲定全局有限消耗品/无限复用工具与博德风角色背包属性总览页。",
-      deliverable: "定稿《武器造牌、全局道具与角色面板设计案》",
+      title: "Wave 2 博德级手感与信息减负：精简UI (#6) + 指向交互/范围/命中率 (#15) + 掷骰仪式 (#3)",
+      summary: "承接 Wave 1A/1B 定案：彻底精简桌面常驻UI，细化拖拽出牌、双色移动/攻击范围、指向选怪实时命中率与期望扣血预览、头顶死亡豁免条与屏幕中央3D掷骰检定仪式。",
+      deliverable: "定稿《极简 HUD、拖拽指向手感与掷骰仪式设计案》",
       updated: "2026-12-06",
-      nextStep: "准备开启 /grill-me Wave 1B 逐项拍板。"
+      nextStep: "准备开启 /grill-me Wave 2 逐项拍板。"
+    },
+    {
+      id: "PLAN-W1B",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Wave 1B 系统底座：装备武器造牌 (#1) + 全局道具 (#2) + 博德风背包属性页 (#7)",
+      summary: "已锁版：1主+1备武器(每轮免费切1次)、允许硬拿非熟练武器(失+2命中与2024武器精通+大失败嘲讽)、法器统一造牌(戏法保底+高环消耗)、全局背包+3格快捷腰带(2消耗+1无限工具)、4维属性(体魄/灵巧/智识/魅力)与博德风总览页。",
+      deliverable: "game_evolution_master_plan.md 第五节（Wave 1B 锁版）",
+      updated: "2026-12-06",
+      nextStep: "Wave 1 底层底座已全部锁版，流转至 Wave 2。"
     },
     {
       id: "PLAN-W1A",
@@ -111,17 +122,6 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "game_evolution_master_plan.md 第四节（Wave 1A 锁版）",
       updated: "2026-12-06",
       nextStep: "设计已定锚，流转至 Wave 1B。"
-    },
-    {
-      id: "PLAN-W2",
-      session: "godot_core",
-      priority: "P1",
-      status: "todo",
-      title: "Wave 2 博德级手感与信息减负：精简UI (#6) + 指向交互/范围/命中率 (#15) + 掷骰仪式 (#3)",
-      summary: "大幅精简常驻杂乱UI；拖拽出牌、双色移动/攻击范围高亮、指向选怪实时显示命中率与期望扣血；倒地头顶死亡豁免条 + 中央检定掷骰仪式面板。",
-      deliverable: "新版极简 HUD + 拖拽/范围/命中预览 + 检定仪式UI",
-      updated: "2026-12-06",
-      nextStep: "在 Wave 1B 角色/武器结构敲定后统一实施。"
     },
     {
       id: "PLAN-W3A",
@@ -422,6 +422,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 14:07",
+      session: "commander",
+      commit: "Wave 1B 锁版",
+      title: "/grill-me Wave 1B 完结：锁定武器造牌、法器统一、全局背包腰带与 4 维博德总览页",
+      detail: "锁版 Wave 1B 全部 5 项决策：① 1主+1备武器自由切(主手注入2张2024武器精通战技)；② 非熟练可硬拿但失+2命中/特效并出嘲讽；③ 法器统一造牌(戏法保底+高环本场消耗)；④ 全局背包+个人3格腰带(2消耗+1无限工具)；⑤ 精简4维属性(体魄/灵巧/智识/魅力)与Tab/I博德风总览页。"
+    },
     {
       date: "2026-12-06 14:02",
       session: "commander",
