@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "d019872",
-    lastUpdated: "2026-12-06 17:45",
+    latestCommit: "9e9c337",
+    lastUpdated: "2026-12-06 18:15",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 76/76",
+      value: "6/6 · 81/81",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "71 个 .gd 全部守线（tabletop 340 行）",
+      sub: "75 个 .gd 全部守线（全 6 轮 Sprint 合龙）",
       tone: "slate"
     },
     {
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-R4",
+      id: "POLISH-01",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "Sprint R4 合龙收官：首章 7 节点可串联模组 + 《巫光》随机线索池 + 桌边席位 1+1 双频道台词",
-      summary: "已下发施工指令：落地7节点可串联第一章模组、开局随机3变量(信物藏点/Boss弱点/NPC隐形说服偏好)与默认不剧透线索本(N键+设置可开休闲高亮)、Flag条件隐藏密室与4种结局、桌边席位Seat_DM/P1~P3 1+1漫画气泡双频道分离（暂不导出 .exe）。",
-      deliverable: "R4 完整第一章闭环 + 随机推理线索本 + 桌边席位气泡（合龙后进入你全面体检）",
+      title: "全套 /grill-me 改造合龙后的开发者深度实机体检与集中打磨",
+      summary: "R1A→R2A→R1B→R2B→R3→R4 全部 6 个 Sprint 已 100% 审计通过合龙！现在进入由你亲自跑完整局 7 节点第一章、集中提出视觉/手感/规则/文案修改意见的打磨阶段，打磨满意后再导出 .exe 拿给朋友盲测。",
+      deliverable: "开发者实机体检清单 → 针对性精修 → 定版导出 .exe",
       updated: "2026-12-06",
-      nextStep: "施工指令已就绪，发给 Godot 执行 AI 跑完本轮即全部 /grill-me 设计合龙！"
+      nextStep: "启动 9e9c337 完整体验 1–2 局（试不同阵容、开线索本、拖牌瞄准、换装备、看桌边气泡与结局），把所有挑刺意见一次性抛给我！"
+    },
+    {
+      id: "SPRINT-R4",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint R4 合龙收官：首章 7 节点可串联模组 + 《巫光》随机线索池 + 桌边席位 1+1 双频道台词",
+      summary: "已审计通过：落地7节点第一章与N6铜印隐藏密室、开局随机3变量(藏点/Boss弱点/隐形说服偏好+5/-3)、按N打开不剧透线索本(设置可开休闲高亮)、4种喜剧结局与第2章伏笔、Seat_DM/P1~P3 桌边1+1漫画气泡；81/81 全通。",
+      deliverable: "commit 9e9c337 · 81/81 PASS · 最大 396 行",
+      updated: "2026-12-06",
+      nextStep: "全部 Wave 1A–3B 核心设计正式合龙！"
     },
     {
       id: "SPRINT-R3",
@@ -488,6 +499,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 18:15",
+      session: "godot_core",
+      commit: "9e9c337",
+      title: "🎉 Sprint R4 独立审计 PASS — 全部 /grill-me 改造（R1A~R4）100% 合龙！",
+      detail: "落地 7 节点第一章、N6 隐藏密室、《巫光》3 大随机变量与自动线索本(N键)、Boss 3 种弱点实战生效、4 结局总结页与 Seat_DM/P1~P3 桌边 1+1 漫画气泡；check_repo 6/6 PASS，Godot 无头 81/81 PASS（第1幕整幕 65.0%），75 个 .gd 最大 396 行。正式交由开发者深度实机体验体检！"
+    },
     {
       date: "2026-12-06 17:45",
       session: "godot_core",
