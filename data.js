@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-05 22:58",
+    lastUpdated: "2026-12-06 13:32",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,15 +91,81 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "TASK-4C2",
+      id: "PLAN-W1A",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Wave 1A 设计重构：卡牌×棋盘融合核心 (#12) + 解谜战损难度哲学 (#11)",
+      summary: "总阀门级专题讨论：重新审视卡牌系统存在感与边界（避免与D&D叠加臃肿），确立“纯棋盘能过但高战损、用牌减损/解谜破局”的新核心玩法定位。",
+      deliverable: "定稿《核心玩法融合与关卡解谜设计案》",
+      updated: "2026-12-06",
+      nextStep: "与开发者逐项深谈定案后再改代码，杜绝二次返工。"
+    },
+    {
+      id: "PLAN-W1B",
       session: "godot_core",
       priority: "P0",
       status: "todo",
-      title: "Task #4C-2（模块 C 包装）：手账标题页 + 完整晒图战报 + 正式 Boss 立牌 + 导出 .exe",
-      summary: "接入独立生图会话画好的 Boss/精算师/税犬立牌与商用音效，补齐望月手账风标题页、一幕结算战报（通关路线/DM最高血压/仰卧起坐统计/一键复制）与 Windows .exe 试玩包导出。",
+      title: "Wave 1B 系统底座：装备武器系统 (#1) + 全局道具 (#2) + 博德风背包属性页 (#7)",
+      summary: "借鉴 D&D 5e (2024) 武器词条/熟练项/武器精通（击退/绊倒/破势/顺劈等）让攻击跟装备走；道具改全局消耗品+无限复用工具；新增角色属性与背包总览页。",
+      deliverable: "武器/道具/背包数据Schema + 角色总览面板",
+      updated: "2026-12-06",
+      nextStep: "等 Wave 1A 定锚后立刻进入 #1/#2/#7 取舍讨论。"
+    },
+    {
+      id: "PLAN-W2",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Wave 2 博德级手感与信息减负：精简UI (#6) + 指向交互/范围/命中率 (#15) + 掷骰仪式 (#3)",
+      summary: "大幅精简常驻杂乱UI；拖拽出牌、双色移动/攻击范围高亮、指向选怪实时显示命中率与期望扣血；倒地头顶死亡豁免条 + 中央检定掷骰仪式面板。",
+      deliverable: "新版极简 HUD + 拖拽/范围/命中预览 + 检定仪式UI",
+      updated: "2026-12-06",
+      nextStep: "在 Wave 1B 角色/武器结构敲定后统一实施。"
+    },
+    {
+      id: "PLAN-W3A",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Wave 3A 舞台化桌面与演出：桌边全景席位 (#4) + 高低差舞台/隔断/打光运镜 (#5)",
+      summary: "中心棋盘+四周桌面小物件+角落玩家与上方居中DM预留席位；每幕独立舞台隔断、高低差地形、暗场聚光与运镜聚焦怪物字幕框演出。",
+      deliverable: "舞台化3D桌板场景 + 灯光/镜头脚本系统",
+      updated: "2026-12-06",
+      nextStep: "待 Wave 2 交互与棋盘尺度敲定后启动。"
+    },
+    {
+      id: "PLAN-W3B",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Wave 3B 完整模组与随机线索池：模组制条件分支 + 《巫光》式随机弱点/偏好 (#10)",
+      summary: "以完整模组为一局范围，关键道具/小Boss触发结局分支；开局随机生成关键物品位置、Boss弱点与NPC隐形说服偏好（前置剧情埋线索）。",
+      deliverable: "模组状态与随机线索池架构 + 首部完整模组剧本",
+      updated: "2026-12-06",
+      nextStep: "与台词系统 (#9) 同步专项设计。"
+    },
+    {
+      id: "PLAN-W4",
+      session: "godot_core",
+      priority: "P2",
+      status: "waiting",
+      title: "Wave 4 精装与阶段3目标：棋子动画特效 (#14A) + 关键过场 (#14B) + 3D交互小屋 (#8)",
+      summary: "补齐棋子倒地卧姿/表情/攻击施法特效与关键节点过场；待桌面核心玩法过门禁后，正式解锁可走动/摸猫罗宾/换台/组牌的3D小屋大厅。",
+      deliverable: "动效精装包 + 阶段3 3D小屋大厅",
+      updated: "2026-12-06",
+      nextStep: "严守范围红线，桌面核心定型过门禁后再启动。"
+    },
+    {
+      id: "TASK-4C2",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Task #4C-2（原 Demo 包装）：手账标题页 + 完整晒图战报 + 正式 Boss 立牌 + 导出 .exe",
+      summary: "接入 Boss 正式立牌与标题页/结算战报/Windows .exe 导出（可视 Wave 1–2 重构节奏决定先打包当前版盲测，还是重构后再打包）。",
       deliverable: "可发朋友盲测的完整 Windows .exe 试玩包",
-      updated: "2026-12-05",
-      nextStep: "待 Boss 3 枚立牌出图或直接先打包（注意 tabletop_controller/vfx_juice 已 394 行，须独立建脚本）。"
+      updated: "2026-12-06",
+      nextStep: "待决定是否先基于 3f1bd6e 出一版轻量内测包，或直接走 Wave 1 重构。"
     },
     {
       id: "TASK-4C1",
@@ -209,22 +275,22 @@ window.TABLEFLIP_DASHBOARD = {
       session: "writing_audio",
       priority: "P1",
       status: "in_progress",
-      title: "手写精修跑团吐槽词库（data/banter.json）",
-      summary: "现有 21 事件 / 159 条主台词 + 60 组互怼回复作为占位，利用 20 天排期由你逐步替换成更有记忆点的熟人跑团梗与角色互呛。",
-      deliverable: "data/banter.json 人工精修版",
-      updated: "2026-12-05",
-      nextStep: "边玩 9c6ab5c 边记下觉得生硬的台词逐条替换。"
+      title: "跑团台词系统专项设计 (#9) + 手写精修词库（data/banter.json）",
+      summary: "系统规划台词显示位置、触发方式、触发池规模与「熟人开黑」文风；同步将现有 21 事件/159 条占位台词逐步替换为真正有朋友感的鲜活对白。",
+      deliverable: "《台词系统专项设计案》+ data/banter.json 精修版",
+      updated: "2026-12-06",
+      nextStep: "归入 Wave 3 专项设计，与模组剧本 (#10) 协同打磨。"
     },
     {
       id: "TXT-03",
       session: "writing_audio",
-      priority: "P1",
-      status: "todo",
-      title: "商用合规桌面音效包 + 轻快桌游 BGM 升级",
-      summary: "替换占位音效，搜集 100% 商用合规的木棋落桌、皮盘滚骰、纸牌洗牌/翻牌、DM 拍桌喝茶、掀桌巨响与爵士/桌游轻音乐。",
-      deliverable: "商用授权音效/BGM 清单与音频文件",
-      updated: "2026-12-05",
-      nextStep: "可随时开启专项检索并接入 Godot。"
+      priority: "P2",
+      status: "waiting",
+      title: "商用合规桌面音效包 + 轻快桌游 BGM 升级 (#13 · 延后专做)",
+      summary: "按当前优先级延后至 Wave 4 专做：系统替换木棋落桌、皮盘滚骰、纸牌翻洗、DM拍桌喝茶、掀桌巨响与情绪自适应桌游 BGM。",
+      deliverable: "商用授权音效/BGM 方案与音频包",
+      updated: "2026-12-06",
+      nextStep: "优先攻克核心玩法与交互重构，音效暂延后。"
     },
     {
       id: "TXT-01",
@@ -356,6 +422,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 13:32",
+      session: "commander",
+      commit: "演进总规划",
+      title: "梳理 16 项系统级演进与重构需求，拆分为 6 大设计域与 Wave 1–4 路线图",
+      detail: "完整收纳武器装备(#1)、全局道具(#2)、掷骰仪式(#3)、桌边全景席位(#4)、舞台高低差与打光运镜(#5)、精简UI(#6)、博德风背包属性(#7)、3D小屋(#8)、台词(#9)、巫光式随机线索模组(#10)、解谜战损难度(#11)、卡牌×棋盘融合(#12)、音频(#13)、动效与过场(#14A/B)、拖拽指向交互(#15)；确立“先定锚 Wave 1 再动 UI 与表现”的零返工顺序，并完成 D&D 5e (2024) 武器系统预研。"
+    },
     {
       date: "2026-12-05 22:57",
       session: "godot_core",
