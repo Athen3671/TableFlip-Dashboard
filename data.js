@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-06 14:46",
+    latestCommit: "7a33627",
+    lastUpdated: "2026-12-06 15:25",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 56/56",
+      value: "6/6 · 64/64",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
-      value: "394 / 400 行",
-      sub: "46 个 .gd 全部守线（tabletop/vfx 最高）",
+      value: "395 / 400 行",
+      sub: "53 个 .gd 全部守线（tabletop_controller 最高）",
       tone: "slate"
     },
     {
@@ -91,17 +91,6 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-R1A",
-      session: "godot_core",
-      priority: "P0",
-      status: "in_progress",
-      title: "Sprint R1A 工程落地：装备造牌核心 + 4 维属性 + 全局背包腰带 + 博德角色总览页",
-      summary: "已下发施工指令：新增 data/weapons.json 与 data/items.json、4维属性(体魄/灵巧/智识/魅力)、1主+1备免费切武器、左侧常驻武器保底卡+右侧4张混合手牌+免费换牌、2024武器精通与熟练罚则、全局持久背包+3格快捷腰带及 Tab/I 博德风角色总览页。",
-      deliverable: "weapons/items.json + gear_deck/inventory核心 + Tab总览页 + 全绿无头测试",
-      updated: "2026-12-06",
-      nextStep: "已起草施工指令，直接发给 Godot 工程执行 AI 开工。"
-    },
-    {
       id: "SPRINT-R1B",
       session: "godot_core",
       priority: "P0",
@@ -110,18 +99,29 @@ window.TABLEFLIP_DASHBOARD = {
       summary: "将现有 4 节点抽象棋盘升级为数据驱动的可变尺寸方格沙盘核心（宽×高、0/1/2 高低差、高地优势、武器击退撞墙/坠落伤、普通怪明牌意图），为 Sprint R2 双色范围与指向预览打好空间底座。",
       deliverable: "grid_board_state.gd + 立体方格核心与全套压测",
       updated: "2026-12-06",
-      nextStep: "待 Sprint R1A 审计通过后启动。"
+      nextStep: "与用户确认：先推 R1B 立体方格再一口气大改 R2 极简 HUD，还是先立刻做 HUD 大瘦身。"
     },
     {
       id: "SPRINT-R2",
       session: "godot_core",
       priority: "P0",
       status: "todo",
-      title: "Sprint R2 工程落地：极简 <15% HUD + 点牌动态双色范围/命中预览 + 分级 3D 掷骰仪式",
-      summary: "将已锁版的 Wave 2 落地：重构极简 HUD、点牌/拖牌双色射程与击退轨迹预测(设置切拖拽/点击)、分级中央 3D D20 检定仪式台、头顶死亡豁免圆点条、折叠战报抽屉与按 T 嵌套词条浮窗。",
-      deliverable: "R2 博德级交互与极简 HUD",
+      title: "Sprint R2 工程落地：极简 <15% HUD（彻底砍旧行动条）+ 双色范围/命中预览 + 分级 3D 掷骰仪式",
+      summary: "彻底删除旧版冗余 D&D 行动按钮条，落实 <15% 极简桌面 HUD；点/拖牌动态双色射程与击退轨迹预测(设置切拖拽/点击)、分级中央 3D D20 检定仪式台、头顶死亡豁免圆点条、折叠战报抽屉与按 T 嵌套词条。",
+      deliverable: "R2 博德级交互与彻底换脸的极简 HUD",
       updated: "2026-12-06",
-      nextStep: "待 Sprint R1 审计通过后启动。"
+      nextStep: "待确认排在 R1B 之前还是之后。"
+    },
+    {
+      id: "SPRINT-R1A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint R1A 工程落地：装备造牌核心 + 4 维属性 + 全局背包腰带 + 博德角色总览页",
+      summary: "已审计通过：新增 weapons.json(16件装备/6项2024武器精通) 与 items.json、4维属性、1主+1备免费切武器、保底卡与免费换牌、全局持久背包+3格腰带、Tab/I 博德风角色总览页；64/64 无头全通（旧版战斗按钮栏待 R2 彻底精简）。",
+      deliverable: "commit 7a33627 · 64/64 PASS · 最大 395 行",
+      updated: "2026-12-06",
+      nextStep: "底层引擎已稳，下一步解决旧战斗 UI 冗余与立体方格。"
     },
     {
       id: "SPRINT-R3",
@@ -477,6 +477,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 15:25",
+      session: "godot_core",
+      commit: "7a33627",
+      title: "Sprint R1A 独立审计 PASS（装备造牌核心 + 4 维属性 + 全局持久背包 + Tab 角色总览页）",
+      detail: "新增 weapons.json(16装备/6项2024武器精通)、items.json、70张分色牌与 Tab/I 博德风角色总览页；check_repo 6/6 PASS，Godot 无头 64/64 PASS（整幕通关率 63.0%），53个 .gd 最大 395 行。注：实机反馈旧战斗行动条尚未删减，将在 R2 彻底瘦身至 <15% 极简桌面 HUD。"
+    },
     {
       date: "2026-12-06 14:42",
       session: "commander",
