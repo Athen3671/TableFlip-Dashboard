@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "ee0f90a",
-    lastUpdated: "2026-12-06 15:46",
+    latestCommit: "b99219d",
+    lastUpdated: "2026-12-06 16:02",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 64/64",
+      value: "6/6 · 70/70",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "57 个 .gd 全部守线（tabletop_controller 最高）",
+      sub: "62 个 .gd 全部守线（tabletop 已瘦至 306 行）",
       tone: "slate"
     },
     {
@@ -91,26 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-R1B",
-      session: "godot_core",
-      priority: "P0",
-      status: "in_progress",
-      title: "Sprint R1B 工程落地：每幕可变尺寸立体方格核心（3 级高低差 / 掩体 / 击退碰撞 / 常规怪意图）",
-      summary: "已下发施工指令：新增 data/boards.json（第1战 7×5 / Boss战 9×6 动态尺寸）、grid_board_state.gd（BFS移动、高地优势、武器push击退撞墙+3/坠落+4倒地）、enemy_intent_service.gd（普通怪头顶明牌意图）与 3D 物理高低差方格砖块渲染，并前置瘦身 tabletop_controller.gd。",
-      deliverable: "data/boards.json + 立体方格核心与 3D 砖块棋盘 + 头顶意图 + 全绿无头测试",
-      updated: "2026-12-06",
-      nextStep: "施工指令已就绪，直接发给 Godot 工程执行 AI 开工。"
-    },
-    {
       id: "SPRINT-R2B",
       session: "godot_core",
       priority: "P0",
-      status: "todo",
-      title: "Sprint R2B 交互收口：点/拖牌动态双色格范围 + 指向选怪命中率/期望伤/击退轨迹预览",
-      summary: "结合 R1B 立体方格，实现常态仅显移动格、点/拖牌才显按牌射程双色范围(无移动力不画外圈)、指向怪物实时浮现命中率%与期望扣血/击退虚线轨迹，以及设置中切拖拽/点击模式。",
-      deliverable: "网格双色范围高亮 + 拖拽/点击双模式瞄准预测",
+      status: "in_progress",
+      title: "Sprint R2B 交互收口：直接拖/点牌指怪（取消选目标弹窗）+ 动态双色格范围 + 命中率/期望伤/击退预览",
+      summary: "施工指令已就绪：彻底移除出牌/攻击时弹出的目标选择弹窗，改为直接在3D棋盘上按设置切换拖拽出牌或两段点击指怪/队友；仅点/拖牌时按该牌射程动态亮双色格(有移动力才画外圈)+实时瞄准曲线/击退虚线+命中率%与期望扣血浮签。",
+      deliverable: "直接指向3D目标瞄准系统 + 动态双色格范围 + 实时命中/期望伤/击退预览",
       updated: "2026-12-06",
-      nextStep: "待 Sprint R1B 立体方格落地后启动。"
+      nextStep: "直接把 Sprint R2B 施工指令发给 Godot 工程执行 AI 开工。"
+    },
+    {
+      id: "SPRINT-R1B",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint R1B 工程落地：每幕可变尺寸立体方格核心（3 级高低差 / 掩体 / 击退碰撞 / 常规怪意图）",
+      summary: "已审计通过：新增 data/boards.json（第1战7×5 / Boss战9×6）、grid_board_state.gd（BFS移动、高地优势、push撞墙+3/坠落+4倒地）、enemy_intent_service.gd（头顶明牌意图）与 3D 高低差砖块渲染；tabletop_controller.gd 成功瘦身至 306 行；70/70 全通。",
+      deliverable: "commit b99219d · 70/70 PASS · 最大 396 行",
+      updated: "2026-12-06",
+      nextStep: "总指挥已独立审计通过，无缝切入 Sprint R2B 指向交互收口。"
     },
     {
       id: "SPRINT-R2A",
@@ -488,6 +488,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 16:02",
+      session: "godot_core",
+      commit: "b99219d",
+      title: "Sprint R1B 独立审计 PASS（7×5 / 9×6 可变立体方格 + 3 级高低差 + 击退物理 + 普通怪意图）",
+      detail: "新增 data/boards.json、grid_board_state.gd、enemy_intent_service.gd、grid_tile_renderer.gd 与 controller_action_router.gd（tabletop_controller 瘦身至 306 行）；check_repo 6/6 PASS，Godot 70/70 PASS（第1幕整幕通关率 61.0%），62 个 .gd 最大 396 行。"
+    },
     {
       date: "2026-12-06 15:40",
       session: "godot_core",
