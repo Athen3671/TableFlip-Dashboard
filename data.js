@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "9e9c337",
-    lastUpdated: "2026-12-06 18:15",
+    lastUpdated: "2026-12-06 19:22",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,15 +91,70 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "POLISH-01",
+      id: "SPRINT-P1",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "全套 /grill-me 改造合龙后的开发者深度实机体检与集中打磨",
-      summary: "R1A→R2A→R1B→R2B→R3→R4 全部 6 个 Sprint 已 100% 审计通过合龙！现在进入由你亲自跑完整局 7 节点第一章、集中提出视觉/手感/规则/文案修改意见的打磨阶段，打磨满意后再导出 .exe 拿给朋友盲测。",
-      deliverable: "开发者实机体检清单 → 针对性精修 → 定版导出 .exe",
+      title: "Sprint P1 紧急修护：开发者跳转模式 (F9) + 停 BGM + 先选人后开局 + 清顶栏修情绪条",
+      summary: "基于首次深度实机体检立刻插队：① 新增 F9 开发者浮条（秒跳 N1~N7/结局、秒赢、发铜印、调情绪/濒死）；② 彻底停掉粗糙合成 BGM；③ 修复选人前弹破局界面的时序 Bug；④ 移除顶部剧透关卡进度条并修复 DM 情绪条超出边框。",
+      deliverable: "dev_tools_ui.gd + P1 四项立竿见影修复（便于立刻检验 N1–N7）",
       updated: "2026-12-06",
-      nextStep: "启动 9e9c337 完整体验 1–2 局（试不同阵容、开线索本、拖牌瞄准、换装备、看桌边气泡与结局），把所有挑刺意见一次性抛给我！"
+      nextStep: "施工指令已就绪，立刻发给 Godot 工程执行 AI！"
+    },
+    {
+      id: "SPRINT-P2",
+      session: "godot_core",
+      priority: "P0",
+      status: "todo",
+      title: "Sprint P2 交互与检定重做：卡牌严格指向分流 (#8) + 博德风紧凑检定台与静态双骰滚动 (#3/#4)",
+      summary: "按 targetType 严格区分单敌/单友/格子/无需指向直接打出；彻底重做丑且过大的判定界面，参考《博德之门 3》实现居中静态 1~2 颗(优劣势) 3D 骰子滚动出点 → 自动展示结果并关闭。",
+      deliverable: "卡牌指向分流重构 + 博德风精致检定双骰 UI",
+      updated: "2026-12-06",
+      nextStep: "待 P1 完工并收集完 N2–N7 实机问题后启动。"
+    },
+    {
+      id: "SPRINT-P3",
+      session: "godot_core",
+      priority: "P0",
+      status: "todo",
+      title: "Sprint P3 叙事与 DM 存在感：中底逐字头像字幕区 (#2) + 酒馆探索/马车过渡/DM 全程解说 (#5)",
+      summary: "DM 与角色对话实时走屏幕中偏底专属字幕区（带头像/专属字色/逐字显示），剥离判定弹窗文案；补齐前情提要 → 酒馆自由探索（关键点切回合制）→ 马车过渡与 DM 全程解说。",
+      deliverable: "实时中底逐字字幕系统 + 探索/过场剧情流 + DM 解说框架",
+      updated: "2026-12-06",
+      nextStep: "待 P2 完工后设计细节并施工。"
+    },
+    {
+      id: "SPRINT-P4",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint P4 博德风背包与纸娃娃装备槽重做 (#13)",
+      summary: "彻底重做当前无装备栏位的粗糙背包页，参考《博德之门 3》打造左侧角色纸娃娃直观装备槽 + 右侧网格背包拖拽/点击换装与悬停对比。",
+      deliverable: "新版博德之门式纸娃娃装备与网格背包 UI",
+      updated: "2026-12-06",
+      nextStep: "待 P3 完工后启动。"
+    },
+    {
+      id: "SPRINT-P5",
+      session: "writing_audio",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint P5 全量命名逐个审校 (#11) + 卡组体系重新设计 (#13b)",
+      summary: "全面整理角色名、武器名、卡牌名、道具名与怪物名交由你逐个检验拍板；同步结合实战体感重构更有跑团梗与策略深度的全套卡组。",
+      deliverable: "《全游戏命名审校表》+ 新版精修卡组数据表",
+      updated: "2026-12-06",
+      nextStep: "可与 P2–P4 并行由你我先做纸面定稿。"
+    },
+    {
+      id: "SPRINT-P6",
+      session: "art_2d",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint P6 全场景去毛坯美术精装：真比例木桌与放大立牌 (#12) + 地形道具贴图 (#7/#12b) + 定制图标 (#10)",
+      summary: "先建出比例真实的桌子并将放大后的角色立牌规范摆在桌边；全面替换无贴图粗糙几何地形/树木/道具为风格化贴图精模；用统一高颜值矢量图标替换粗糙 Emoji。",
+      deliverable: "全场景去灰盒贴图精装 + 定制手账图标集 + 桌边立牌比例校准",
+      updated: "2026-12-06",
+      nextStep: "结合商用素材包与 12.25 林知夏 3D 模型统筹推进。"
     },
     {
       id: "SPRINT-R4",
@@ -500,6 +555,13 @@ window.TABLEFLIP_DASHBOARD = {
 
   history: [
     {
+      date: "2026-12-06 19:22",
+      session: "commander",
+      commit: "首测体检立项",
+      title: "首次深度实机体检沉淀 17 项核心改进，拆分为 Sprint P1–P6 精修排期",
+      detail: "完整收纳 17 项真实体验痛点并立刻启动 Sprint P1（开发者跳转模式 F9 + 停 BGM + 先选人后开局 + 移除顶栏进度条与修 DM 情绪条溢出），同步排期 P2 博德双骰检定与精准指向、P3 DM 全程解说/中底字幕/酒馆探索、P4 博德背包、P5 命名与卡组重构、P6 全场景贴图与图标精装。"
+    },
+    {
       date: "2026-12-06 18:15",
       session: "godot_core",
       commit: "9e9c337",
@@ -663,6 +725,16 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   revisions: [
+    {
+      id: "REV-07",
+      date: "2026-12-06",
+      session: "godot_core",
+      severity: "首次实机大体检",
+      title: "9e9c337 实机体验暴露 17 项表现、流程与交互短板（启动 P1–P6 精修周期）",
+      problem: "虽然 81/81 无头引擎全通，但实机游玩发现：开局破局在选人前、粗糙 BGM 刺耳、缺开发者跳幕工具、顶栏剧透进度且情绪条溢出、全卡牌套通用指向、检定/掷骰界面丑且大、缺剧情铺垫与 DM 解说中底字幕、背包无纸娃娃装备槽、全场景无贴图且立牌与桌子比例失调、命名与卡组需重写。",
+      process: "总指挥将 17 项拆解为 6 个零返工精修批次（P1 立刻加开发者模式与修 3 项硬伤 → P2 精准指向与博德双骰检定 → P3 DM 解说中底字幕与探索过渡 → P4 博德背包 → P5 命名与卡组共创 → P6 全场景贴图/桌边立牌/定制图标），先跑 P1 解放开发者快速排查 N1–N7。",
+      outcome: "建立清晰可控的精修排期，所有问题已建档追踪并同步上线看板。"
+    },
     {
       id: "REV-06",
       date: "2026-12-05",
