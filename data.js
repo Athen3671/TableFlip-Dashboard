@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "c134b14",
-    lastUpdated: "2026-12-06 20:02",
+    latestCommit: "efee484",
+    lastUpdated: "2026-12-06 20:20",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 83/83",
+      value: "6/6 · 86/86",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "79 个 .gd 全部守线（P2 指向与双骰已通）",
+      sub: "83 个 .gd 全部守线（P3 字幕与剧情流已通）",
       tone: "slate"
     },
     {
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
+      id: "SPRINT-P4",
+      session: "godot_core",
+      priority: "P1",
+      status: "in_progress",
+      title: "Sprint P4 博德风背包与纸娃娃装备槽重做 (#13)",
+      summary: "即将下发施工指令：彻底重做 Tab/I 背包页，打造《博德之门 3》式「左侧角色纸娃娃+直观分位装备槽（主手/备用/2消耗品/1无限工具+角色全身立绘剪影）+ 右侧 4 列手账网格背包（支持拖放换装/单击高亮对比+悬浮属性差值卡）」。",
+      deliverable: "新版博德之门式纸娃娃装备槽 + 网格拖拽/点击背包 UI",
+      updated: "2026-12-06",
+      nextStep: "施工指令已起草，可直接发给 Godot 执行 AI 施工。"
+    },
+    {
       id: "SPRINT-P3",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P3 叙事与 DM 存在感：中底逐字头像字幕区 (#2) + 酒馆探索/马车过渡/DM 全程解说 (#5)",
-      summary: "即将下发施工指令：① 升级中偏底实时字幕区（头像+角色专属色+合理流速逐字显示+随时点击快进），将所有 DM 与角色对白彻底从检定弹窗剥离；② 打造「前情提要 → 橡木酒馆自由探索（酒保/暗袋/醉地精/发车马车可自由点选互动，到关键点才进检定/回合）→ 护送马车过场与 DM 全程解说 → 丝滑切入商道伏击战斗」。",
-      deliverable: "中底逐字头像字幕系统 + 轻量检定选择条 + 酒馆自由探索/过场剧情流 + DM 全程解说",
+      summary: "已审计通过：升级 story_subtitle_ui.gd（中底双模式 28字/秒 逐字头像字幕、专属色条、战斗抬升零遮挡），瘦身 campaign_event_ui.gd 剥离对白；新增前情提要+橡木酒馆 4 热点自由探索+马车伏击过场与纯核心 dm_narrator_service.gd（11 类战斗高频解说）；86/86 全通。",
+      deliverable: "commit efee484 · 86/86 PASS · 最大 396 行（tabletop_controller 降至 390 行）",
       updated: "2026-12-06",
-      nextStep: "施工指令已起草，可直接发给 Godot 执行 AI 施工。"
+      nextStep: "总指挥已独立审计通过，实机体验剧情节奏与顾哲解说！"
     },
     {
       id: "SPRINT-P2",
@@ -122,17 +133,6 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "commit a58782b · 81/81 PASS · 最大 396 行",
       updated: "2026-12-06",
       nextStep: "总指挥已独立审计通过，可直接按 F9 验 N1–N7。"
-    },
-    {
-      id: "SPRINT-P4",
-      session: "godot_core",
-      priority: "P1",
-      status: "todo",
-      title: "Sprint P4 博德风背包与纸娃娃装备槽重做 (#13)",
-      summary: "彻底重做当前无装备栏位的粗糙背包页，参考《博德之门 3》打造左侧角色纸娃娃直观装备槽 + 右侧网格背包拖拽/点击换装与悬停对比。",
-      deliverable: "新版博德之门式纸娃娃装备与网格背包 UI",
-      updated: "2026-12-06",
-      nextStep: "待 P3 完工后启动。"
     },
     {
       id: "SPRINT-P5",
@@ -438,15 +438,26 @@ window.TABLEFLIP_DASHBOARD = {
 
     // --- 3D TA 实验室与外包线 ---
     {
+      id: "3D-PROPS-02",
+      session: "lab_3d",
+      priority: "P1",
+      status: "in_progress",
+      title: "Blender 5.2 MCP 场景资产工坊 Batch 2（现实桌边席位道具 + 税务总署金库舞台套件）",
+      summary: "延续温润手绘微缩绘本风，补齐桌边席位件（3折木质DM挡板+绒布木骰盘+茶杯/饮料杯/零食碗/手机/笔记）与第 1 幕 Boss 税务总署金库件（砖石拱墙/账本档案书架/古铜吊灯拱梁），为 Sprint P6 全场景去毛坯做好资产弹药。",
+      deliverable: "桌边席位道具 7 件 + 税务总署微缩舞台 3 件（带内嵌贴图 .glb）",
+      updated: "2026-12-06",
+      nextStep: "Batch 2 指令已就绪，可直接发给 Blender 场景资产会话并行出模。"
+    },
+    {
       id: "3D-PROPS-01",
       session: "lab_3d",
       priority: "P0",
-      status: "in_progress",
-      title: "Blender 5.2 MCP 并行场景资产工坊（温润手绘微缩绘本风 .glb Batch 1）",
-      summary: "独立于主仓（输出至 D:\\AI\\TableFlip_3D_Lab\\blender_props\\）并行建模与烘焙贴图：已完成首件样件 hero_d20_die.glb（陶釉绘本红+羊皮纸凹框+3D烫金1-20及朝向表），独立 Blender 会话正同步推进胡桃木长桌+绒布垫与林地松树/岩石/栅栏/马车套件，待 Sprint P6 统一接入。",
-      deliverable: "hero_d20_die.glb（已完成）+ table_walnut_dining.glb + 林地微缩套件",
+      status: "done",
+      title: "Blender 5.2 MCP 并行场景资产工坊 Batch 1（胡桃木长桌 + 绒布垫 + 林地套件 + D20）",
+      summary: "已核验 7 件 .glb + 7 件 .blend + hero_d20_faces.json 全部落盘至 D:\\AI\\TableFlip_3D_Lab\\blender_props\\（内嵌 512/1024px 手绘 PBR 贴图，原点与高度严丝合缝匹配桌垫 Y=0.036）。",
+      deliverable: "7 件带贴图 .glb（桌/双松树/苔藓岩/木栅栏/翻倾马车/陶釉D20）",
       updated: "2026-12-06",
-      nextStep: "Blender 场景资产会话并行出模与 look 验收，完成后入库 P6。"
+      nextStep: "已入库待 Sprint P6 统一接入 Godot。"
     },
     {
       id: "3D-04",
@@ -565,6 +576,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 20:20",
+      session: "godot_core",
+      commit: "efee484",
+      title: "Sprint P3 独立审计 PASS + Blender 场景资产工坊 Batch 1（7 件套 .glb）双线交付",
+      detail: "Godot 主仓：story_subtitle_ui 升级中偏底 28字/秒 逐字头像字幕与非阻塞实时解说，campaign_event_ui 剥离对白瘦身，新增前情提要+橡木酒馆 4 热点自由探索+护送马车过场+纯核心 dm_narrator_service(11 类战斗触发)，check_repo 6/6 PASS，Godot 86/86 PASS，tabletop_controller 反而缩至 390 行。同步验收 Blender Batch 1：胡桃木长桌+缝边绒布桌垫、双色松树、苔藓岩、木栅栏、翻倾马车、陶釉D20 共 7 件带贴图 .glb 全部落盘并目检过关。"
+    },
     {
       date: "2026-12-06 20:02",
       session: "godot_core",
