@@ -102,6 +102,17 @@ window.TABLEFLIP_DASHBOARD = {
       nextStep: "17 件资产已全部就位，施工指令已就绪可直接发给 Godot 执行 AI！"
     },
     {
+      id: "SPRINT-P6B",
+      session: "godot_core",
+      priority: "P0",
+      status: "todo",
+      title: "Sprint P6B 全道中 3D 微缩实景舞台：酒馆 / 护送马车过场 / 驿站 / 卡口 / 篝火营地 / 暗账密室",
+      summary: "接入 Blender Batch 3（11 件道中微缩套件），让每一处非战斗节点都在同一张胡桃木桌的立体书上真实弹出专属 3D 场景与氛围光（酒馆吧台热点击活、完好马车护送动画、营地篝火夜光、密室铁箱账桌），彻底告别纯文字判定弹窗。",
+      deliverable: "6 大道中节点真实 3D 立体书微缩实景 + 3D 热点气泡交互",
+      updated: "2026-12-06",
+      nextStep: "待 P6 与 Blender Batch 3 双双交卷后立即启动。"
+    },
+    {
       id: "SPRINT-P4",
       session: "godot_core",
       priority: "P1",
@@ -437,6 +448,17 @@ window.TABLEFLIP_DASHBOARD = {
     },
 
     // --- 3D TA 实验室与外包线 ---
+    {
+      id: "3D-PROPS-03",
+      session: "lab_3d",
+      priority: "P0",
+      status: "in_progress",
+      title: "Blender 5.2 MCP 场景资产工坊 Batch 3（全道中 3D 微缩场景 11 件套）",
+      summary: "为道中每个非战斗节点打造专属 3D 微缩立体书道具：酒馆(吧台/酒桌/橡木桶)、护送过场与机关(完好香料篷车/滚木堆)、林间驿站木亭、稽查卡口木栏岗亭、营地(篝火汤锅/帆布帐篷)、暗账密室铁箱账桌与雕花木立牌底座。",
+      deliverable: "11 件带内嵌贴图 .glb（累计 28 件全章微缩资产）",
+      updated: "2026-12-06",
+      nextStep: "Batch 3 指令已下发给 Blender 场景资产会话趁热建模。"
+    },
     {
       id: "3D-PROPS-02",
       session: "lab_3d",
