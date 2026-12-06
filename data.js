@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "b4d511d",
-    lastUpdated: "2026-12-06 20:55",
+    latestCommit: "f3de2c9",
+    lastUpdated: "2026-12-06 21:20",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 90/90",
+      value: "6/6 · 92/92",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "90 个 .gd 全部守线（P6 17件GLB与28 SVG已通）",
+      sub: "92 个 .gd 全部守线（28/28 GLB 全装满）",
       tone: "slate"
     },
     {
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P6B",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P6B 全道中 3D 微缩实景舞台：酒馆 / 护送马车过场 / 驿站 / 卡口 / 篝火营地 / 暗账密室",
-      summary: "即将下发施工指令：导入 Blender Batch 3（11 件道中微缩 .glb，累计 28/28 全实装），让 N1 酒馆(吧台/酒桌/酒桶 + 3D 悬停热点气泡)、完好香料篷车护送动画、N3 驿站木亭、N4 卡口红白闸杆、N5 篝火营地夜光、N6 烛光暗账密室全部在同一胡桃木桌立体书上真实弹出，彻底告别大黑幕纯文字判定框！顺手接入滚木堆机关与黄铜立牌底座。",
-      deliverable: "6 大道中节点真实 3D 立体书实景舞台 + 28/28 GLB 全装满",
+      summary: "已审计通过：Batch 3 全部 11 件 .glb 入库（全章 28/28 手绘微缩 .glb 零闲置实装），新建 story_diorama_stage.gd(320行) 落地 6 大道中 3D 立体书实景舞台与专属氛围光，scene_explore_ui 升级为无黑幕 3D 实时锚定矢量浮标，事件/营地卡靠右轻盈化不遮挡中央舞台，顺手接入滚木堆机关与黄铜立牌底座；5 个红线警戒文件 0 改动，92/92 全通。",
+      deliverable: "commit f3de2c9 · 92/92 PASS · 28/28 GLB 全装满",
       updated: "2026-12-06",
-      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI！"
+      nextStep: "P1–P4 + P6 + P6B 全部工程与美术精修收官！请实机全流程试玩，准备共创 P5 命名与卡组重设计。"
     },
     {
       id: "SPRINT-P6",
@@ -598,6 +598,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 21:20",
+      session: "godot_core",
+      commit: "f3de2c9",
+      title: "🎉 Sprint P6B 独立审计 PASS — 28/28 手绘 3D 微缩资产全章装满（含 6 大道中 3D 立体书实景）！",
+      detail: "Batch 3 全部 11 件 .glb 无损入库（密室账桌以 prop_hidden_vault_desk.glb 优雅合规通过敏感词门禁），新建 story_diorama_stage.gd(320行) 为酒馆/护送马车过场/驿站/卡口/篝火营地/暗账密室全部配上真实 3D 微缩舞台与专属灯光；酒馆移除黑幕升级为 4 枚 3D 实时投影矢量浮标，事件与营地卡靠右轻盈化不遮挡中央舞台，补齐滚木堆机关与通用黄铜立牌底座；5 个红线文件 0 改动，check_repo 6/6 PASS，Godot 92/92 PASS！"
+    },
     {
       date: "2026-12-06 20:55",
       session: "godot_core",
