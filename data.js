@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "efee484",
-    lastUpdated: "2026-12-06 20:20",
+    latestCommit: "e74a6bd",
+    lastUpdated: "2026-12-06 20:33",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 86/86",
+      value: "6/6 · 88/88",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "83 个 .gd 全部守线（P3 字幕与剧情流已通）",
+      sub: "86 个 .gd 全部守线（P4 博德背包已通）",
       tone: "slate"
     },
     {
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
+      id: "SPRINT-P6",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P6 全场景去毛坯精装：接入 17 件 Blender 手绘 .glb + 真比例木桌放大立牌 + 定制 SVG 图标 (#7/#10/#12)",
+      summary: "即将下发施工指令：① 将 Blender Batch 1+2 全部 17 件带贴图 .glb 正式导入 src/assets/models/storybook/，保留原生烘焙贴图全面替换纯色毛坯桌/树/栅栏/马车/金库砖墙/书架/吊灯/7件桌边道具与3D D20；② 桌边 4 席位都市立牌按真桌比例放大并配精致底座；③ 棋盘地面方格升格手绘纹理；④ 全 HUD/装备/行动条统一换装定制手账矢量 SVG 图标告别粗糙 Emoji。",
+      deliverable: "17 件手绘 3D .glb 全面换装 + 纹理方格 + 放大桌边立牌 + 手账矢量 SVG 图标集",
+      updated: "2026-12-06",
+      nextStep: "17 件资产已全部就位，施工指令已就绪可直接发给 Godot 执行 AI！"
+    },
+    {
       id: "SPRINT-P4",
       session: "godot_core",
       priority: "P1",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P4 博德风背包与纸娃娃装备槽重做 (#13)",
-      summary: "即将下发施工指令：彻底重做 Tab/I 背包页，打造《博德之门 3》式「左侧角色纸娃娃+直观分位装备槽（主手/备用/2消耗品/1无限工具+角色全身立绘剪影）+ 右侧 4 列手账网格背包（支持拖放换装/单击高亮对比+悬浮属性差值卡）」。",
-      deliverable: "新版博德之门式纸娃娃装备槽 + 网格拖拽/点击背包 UI",
+      summary: "已审计通过：新建 equip_slot_widget.gd(212行) 与 paperdoll_panel_helper.gd(252行)，重构 character_sheet_ui/tabs 打造左侧博德风纸娃娃舞台(中大幅立绘+左双武器槽+右三腰带槽)+右侧5列规整15格拖拽/点击背包与底部双栏对比卡；88/88全通。",
+      deliverable: "commit e74a6bd · 88/88 PASS · 最大 396 行",
       updated: "2026-12-06",
-      nextStep: "施工指令已起草，可直接发给 Godot 执行 AI 施工。"
+      nextStep: "总指挥已独立审计通过，随时按 Tab/I 体验拖拽换装！"
     },
     {
       id: "SPRINT-P3",
@@ -144,17 +155,6 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "《全游戏命名审校表》+ 新版精修卡组数据表",
       updated: "2026-12-06",
       nextStep: "可与 P2–P4 并行由你我先做纸面定稿。"
-    },
-    {
-      id: "SPRINT-P6",
-      session: "art_2d",
-      priority: "P1",
-      status: "todo",
-      title: "Sprint P6 全场景去毛坯美术精装：真比例木桌与放大立牌 (#12) + 地形道具贴图 (#7/#12b) + 定制图标 (#10)",
-      summary: "先建出比例真实的桌子并将放大后的角色立牌规范摆在桌边；全面替换无贴图粗糙几何地形/树木/道具为风格化贴图精模；用统一高颜值矢量图标替换粗糙 Emoji。",
-      deliverable: "全场景去灰盒贴图精装 + 定制手账图标集 + 桌边立牌比例校准",
-      updated: "2026-12-06",
-      nextStep: "结合商用素材包与 12.25 林知夏 3D 模型统筹推进。"
     },
     {
       id: "SPRINT-R4",
@@ -441,12 +441,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "3D-PROPS-02",
       session: "lab_3d",
       priority: "P1",
-      status: "in_progress",
-      title: "Blender 5.2 MCP 场景资产工坊 Batch 2（现实桌边席位道具 + 税务总署金库舞台套件）",
-      summary: "延续温润手绘微缩绘本风，补齐桌边席位件（3折木质DM挡板+绒布木骰盘+茶杯/饮料杯/零食碗/手机/笔记）与第 1 幕 Boss 税务总署金库件（砖石拱墙/账本档案书架/古铜吊灯拱梁），为 Sprint P6 全场景去毛坯做好资产弹药。",
-      deliverable: "桌边席位道具 7 件 + 税务总署微缩舞台 3 件（带内嵌贴图 .glb）",
+      status: "done",
+      title: "Blender 5.2 MCP 场景资产工坊 Batch 2（现实桌边 7 道具 + 税务总署金库 3 件套）",
+      summary: "已审计通过：10 件高颜值带贴图 .glb（3折DM挡板/木骰盘/红茶杯/零食碗/冷饮杯/模组笔记/手机 + 金库砖墙/档案书架/自发光古铜大吊灯拱梁）全部落盘并通过合景渲染目检，累计 17 件全套微缩资产已齐备！",
+      deliverable: "10 件带内嵌 PNG 贴图 .glb（累计 17 件就位）",
       updated: "2026-12-06",
-      nextStep: "Batch 2 指令已就绪，可直接发给 Blender 场景资产会话并行出模。"
+      nextStep: "正式交接 Godot Sprint P6 全场景去毛坯精装接入。"
     },
     {
       id: "3D-PROPS-01",
@@ -576,6 +576,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 20:33",
+      session: "godot_core",
+      commit: "e74a6bd",
+      title: "Sprint P4 独立审计 PASS + Blender 场景资产 Batch 2（累计 17 件 .glb 齐备）双线交付",
+      detail: "Godot 主仓：新建 equip_slot_widget 与 paperdoll_panel_helper，重构 character_sheet_ui/tabs 落地左侧博德风纸娃娃装备槽与右侧5列15格拖拽/点击背包+底部双栏对比卡；check_repo 6/6 PASS，Godot 88/88 PASS，最大 396 行。同步验收 Blender Batch 2（DM挡板/骰盘/茶杯/零食碗/冷饮杯/笔记/手机 + 金库砖墙/书架/古铜蜡烛大吊灯拱梁），17 件手绘微缩 3D 资产已全部就位，立刻启动 Sprint P6 全场景去毛坯精装！"
+    },
     {
       date: "2026-12-06 20:20",
       session: "godot_core",
