@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-06 14:42",
+    lastUpdated: "2026-12-06 14:46",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-R1",
+      id: "SPRINT-R1A",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint R1A 工程落地：装备造牌核心 + 4 维属性 + 全局背包腰带 + 博德角色总览页",
+      summary: "已下发施工指令：新增 data/weapons.json 与 data/items.json、4维属性(体魄/灵巧/智识/魅力)、1主+1备免费切武器、左侧常驻武器保底卡+右侧4张混合手牌+免费换牌、2024武器精通与熟练罚则、全局持久背包+3格快捷腰带及 Tab/I 博德风角色总览页。",
+      deliverable: "weapons/items.json + gear_deck/inventory核心 + Tab总览页 + 全绿无头测试",
+      updated: "2026-12-06",
+      nextStep: "已起草施工指令，直接发给 Godot 工程执行 AI 开工。"
+    },
+    {
+      id: "SPRINT-R1B",
       session: "godot_core",
       priority: "P0",
       status: "todo",
-      title: "Sprint R1 工程落地：装备造牌核心 + 可变立体方格 + 全局背包腰带与 4 维博德总览页",
-      summary: "将已锁版的 Wave 1A + 1B 正式落地进 Godot 4.7.2：新增武器/道具数据表、可变尺寸高低差方格、1主+1备切换与左侧保底卡/混合牌库/换牌、2024武器精通与熟练规则、全局背包+3格腰带、Tab/I角色总览页及无头压测。",
-      deliverable: "R1 纯核心 + 博德角色总览页 + 全绿无头测试",
+      title: "Sprint R1B 工程落地：每幕可变尺寸立体方格核心（3 级高低差 / 掩体 / 击退碰撞 / 常规怪意图）",
+      summary: "将现有 4 节点抽象棋盘升级为数据驱动的可变尺寸方格沙盘核心（宽×高、0/1/2 高低差、高地优势、武器击退撞墙/坠落伤、普通怪明牌意图），为 Sprint R2 双色范围与指向预览打好空间底座。",
+      deliverable: "grid_board_state.gd + 立体方格核心与全套压测",
       updated: "2026-12-06",
-      nextStep: "准备随时起草 Sprint R1 施工指令发给 Godot 工程执行 AI。"
+      nextStep: "待 Sprint R1A 审计通过后启动。"
     },
     {
       id: "SPRINT-R2",
