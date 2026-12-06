@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "3f1bd6e",
-    lastUpdated: "2026-12-06 14:24",
+    lastUpdated: "2026-12-06 14:30",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -124,26 +124,26 @@ window.TABLEFLIP_DASHBOARD = {
       nextStep: "设计已定锚，流转至 Wave 1B。"
     },
     {
-      id: "PLAN-W3A",
+      id: "PLAN-W3B",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "Wave 3A 舞台化桌面与演出：桌边全景席位 (#4) + 高低差舞台/隔断/打光运镜 (#5)",
-      summary: "中心棋盘+四周桌面小物件+角落玩家与上方居中DM预留席位；每幕独立舞台隔断、高低差地形、暗场聚光与运镜聚焦怪物字幕框演出。",
-      deliverable: "定稿《桌边全景视角、舞台隔断与灯光运镜设计案》",
+      title: "Wave 3B 模组剧本与灵魂台词：条件分支 + 《巫光》式随机线索/弱点池 (#10) + 跑团台词系统 (#9)",
+      summary: "设计完整模组结构、关键道具/小Boss条件结局分支、开局随机生成的物品位置/Boss弱点/NPC隐形说服偏好(前置线索)，以及朋友感台词显示位置、触发池与规模。",
+      deliverable: "定稿《模组随机线索架构与跑团台词系统设计案》",
       updated: "2026-12-06",
-      nextStep: "准备开启 /grill-me Wave 3（含 3A 舞台演出 + 3B 巫光式模组与台词）。"
+      nextStep: "准备开启 /grill-me Wave 3B 逐项拍板。"
     },
     {
-      id: "PLAN-W3B",
+      id: "PLAN-W3A",
       session: "godot_core",
-      priority: "P1",
-      status: "todo",
-      title: "Wave 3B 完整模组与随机线索池：模组制条件分支 + 《巫光》式随机弱点/偏好 (#10)",
-      summary: "以完整模组为一局范围，关键道具/小Boss触发结局分支；开局随机生成关键物品位置、Boss弱点与NPC隐形说服偏好（前置剧情埋线索）。",
-      deliverable: "模组状态与随机线索池架构 + 首部完整模组剧本",
+      priority: "P0",
+      status: "done",
+      title: "Wave 3A 舞台化桌面与演出：桌边全景席位 (#4) + 高低差舞台/隔断/打光运镜 (#5)",
+      summary: "已锁版：双焦段智能构图；微缩沙盘底座+3级物理高低差+三面纸雕半墙隔断；4套数据驱动灯光运镜伪动画模板(埋伏细聚光/登场推镜+底部头像字幕/阶段变光)；桌面小物件+Seat_DM/P1~P3锚点配都市2D立牌过渡。",
+      deliverable: "game_evolution_master_plan.md 第七节（Wave 3A 锁版）",
       updated: "2026-12-06",
-      nextStep: "与台词系统 (#9) 同步专项设计。"
+      nextStep: "已锁版，流转至 Wave 3B 模组与台词设计。"
     },
     {
       id: "PLAN-W4",
@@ -422,6 +422,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-06 14:30",
+      session: "commander",
+      commit: "Wave 3A 锁版",
+      title: "/grill-me Wave 3A 完结：锁定双焦段桌边全景、三面纸雕微缩舞台与 4 套灯光运镜模板",
+      detail: "锁版 Wave 3A 全部 4 项决策：① 双焦段智能构图(常态战术俯瞰+桌边小物件与席位入画+演出拉远摇镜)；② 微缩沙盘底座+3级物理高低差+三面纸雕半墙隔断+立体书换景；③ 4套数据驱动灯光运镜伪动画模板(含埋伏聚光/推镜头像字幕/红温染边/精简开关)；④ Seat_DM与Seat_P1~P3锚点+都市2D立牌无缝过渡3D。"
+    },
     {
       date: "2026-12-06 14:24",
       session: "commander",
