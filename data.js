@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "8804889",
-    lastUpdated: "2026-12-07 17:11",
+    lastUpdated: "2026-12-07 18:10",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 ---
+    {
+      id: "SPRINT-P10A",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P10A 正式怪物立牌换装：接入 ART-04 全部 4 枚配方 V 关底与副官模切立牌",
+      summary: "已下发轻量施工指令：将已验收封版的 4 枚 1024px 透明白边模切立牌 PNG（铁爪克拉格 / 地精精算师 / 凶暴税犬 / N4 暗银裁判官）入库 src/assets/dev_standees/，替换税务总署 Boss 战 3 处与 N4 卡口 1 处程序占位立牌，彻底消灭全章最后 4 块视觉占位。",
+      deliverable: "4 枚正式配方 V 怪物模切立牌全章实装（零占位残留）",
+      updated: "2026-12-07",
+      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI 5 分钟秒接！"
+    },
     {
       id: "SPRINT-P9",
       session: "godot_core",
@@ -415,12 +426,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "ART-04",
       session: "art_2d",
       priority: "P1",
-      status: "in_progress",
+      status: "done",
       title: "第 1 幕 Boss 战 3 枚 + N4 副官共 4 枚正式怪物立牌（Krea2 配方 V）",
-      summary: "使用已封版 Krea2-Anime V3 配方 V（望月けい低饱和暖莫兰迪平涂）并行绘制：暴躁监工「铁爪」克拉格（Boss）、地精精算师、凶暴税犬、N4 稽查副官「黑算盘」4 枚白边透明底纸片立牌 PNG，彻底消灭全章最后 4 块占位立牌。",
-      deliverable: "4 枚正式白边纸片立牌 PNG（输出至 TableFlip_3D_Lab/art_standees/ 待验收）",
+      summary: "已审计通过并目检 4 格验收合图：暴躁监工「铁爪」克拉格、地精精算师「算盘精」、凶暴税犬「大黑牙」、N4 稽查副官「暗银裁判官」4 枚 1024px 透明暖米白模切立牌 PNG 全部落盘至 D:\\AI\\TableFlip_3D_Lab\\art_standees\\，品质拉满！",
+      deliverable: "4 枚 1024px RGBA 配方 V 模切立牌 PNG + 4 格合图",
       updated: "2026-12-07",
-      nextStep: "已下发生图指令给独立 Krea2 美术会话并行出图。"
+      nextStep: "已正式交接 Godot Sprint P10A 秒速换装。"
     },
     {
       id: "ART-03",
@@ -664,6 +675,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 18:10",
+      session: "art_2d",
+      commit: "ART-04 PASS",
+      title: "🎨 ART-04 关底与副官 4 枚正式配方 V 模切立牌验收封版！（零占位残留）",
+      detail: "Krea2 配方 V 产出并目检通过：铁爪克拉格(777×1024)、发条女地精精算师「算盘精」(680×1024)、凶暴税犬「大黑牙」(838×1024)、N4 苍老公会裁判官「暗银裁判官」(582×1024) 4 枚透明暖米白模切立牌 PNG，品质极佳；已立刻下发 Godot Sprint P10A 秒速换装。"
+    },
     {
       date: "2026-12-07 17:11",
       session: "godot_core",
