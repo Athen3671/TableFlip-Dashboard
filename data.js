@@ -482,6 +482,17 @@ window.TABLEFLIP_DASHBOARD = {
 
     // --- 3D TA 实验室与外包线 ---
     {
+      id: "3D-PROPS-05",
+      session: "lab_3d",
+      priority: "P1",
+      status: "in_progress",
+      title: "Blender 5.2 MCP 场景资产工坊 Batch 5（扩容版温馨社团小屋 + 6 大软装与生活设施）",
+      summary: "响应实机体感扩容升级：将社团房间扩至 58×44×26m 宽敞挑高（带外露原木屋梁与双大窗夕阳暖光），并补齐 6 大温馨软装与社团彩蛋设施：布艺沙发茶几角、看板猫「罗宾」猫爬架猫窝、茶水零食柜与迷你冰箱、暖光彩灯串社团软木布告板、角落大绿植与复古落地暖光台灯。",
+      deliverable: "扩容版宽敞房间壳（2 件升级）+ 6 件高温馨度社团生活设施 .glb",
+      updated: "2026-12-07",
+      nextStep: "已下发 Batch 5 指令给 Blender 资产会话并行出模，完成后连同 ART-04 4 枚怪物立牌统一接入。"
+    },
+    {
       id: "3D-PROPS-04",
       session: "lab_3d",
       priority: "P1",
