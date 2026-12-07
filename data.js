@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "5ebf22e",
-    lastUpdated: "2026-12-07 22:22",
+    lastUpdated: "2026-12-07 22:32",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -155,6 +155,17 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "待验收（D:\\AI\\TableFlip_3D_Lab\\art_icons_cards\\）",
       updated: "2026-12-07",
       nextStep: "指令已签发，产出后分批接入 Sprint P11 / P12 / P14。"
+    },
+    {
+      id: "VOICE-01",
+      session: "writing_audio",
+      priority: "P1",
+      status: "in_progress",
+      title: "语音实验室 VOICE-01：多路径商用合规情绪 TTS 盲测（Qwen3-TTS / CosyVoice 3 / MiniMax）+ 8 人声线选角表",
+      summary: "独立并行轨道（D:\\AI\\TableFlip_3D_Lab\\voice_lab\\）：严守 100% 商用合规（仅 Apache 2.0/MIT 开源权重或付费商用 API，零 NC 权重、零克隆真人声优），先拿林知夏 + DM 顾哲双角色各 4 组跑团高情绪台词与短反应 Barks 跑多路径盲测，对比干声 vs 沙龙房间微混响后期，产出离线一键试听网页 audition_player.html。",
+      deliverable: "待试听（D:\\AI\\TableFlip_3D_Lab\\voice_lab\\audition_v1\\）",
+      updated: "2026-12-07",
+      nextStep: "已签发独立语音实验室启动指令，试听拍板主引擎后再定型 8 人母音锚点与批产管线。"
     },
     // --- Godot 工程会话（历史已完成） ---
     {
