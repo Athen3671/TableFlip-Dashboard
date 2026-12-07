@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "f3de2c9",
-    lastUpdated: "2026-12-07 09:28",
+    latestCommit: "dde0fee",
+    lastUpdated: "2026-12-07 09:46",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 92/92",
+      value: "6/6 · 94/94",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "92 个 .gd 全部守线（28/28 GLB 全装满）",
+      sub: "95 个 .gd 全部守线（P7 动效与封面已通）",
       tone: "slate"
     },
     {
@@ -91,15 +91,26 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
-      id: "SPRINT-P7",
+      id: "SPRINT-P7B",
       session: "godot_core",
       priority: "P0",
       status: "in_progress",
-      title: "Sprint P7 商业感精装：战斗与机关 3D 动效 (#14A) + 望月手账主菜单封面页 (#4C-2 前半)",
-      summary: "已下发施工指令：① 新建 combat_animation_director.gd 落地立牌攻击冲锋弹跳、受击闪白震颤、倒地真卧姿/复活立起、击退滑行尘烟、法术光环粒子与高地滚木滚落/金库古铜吊灯坠毁 3D 实体机关动画；② 新建 title_screen_ui.gd 打造望月手账风主菜单封面页（配 3D 胡桃木桌慢速电影感环绕镜头 + 开始周末跑团/设置/退出），告别冷启动直弹选人页。",
-      deliverable: "战斗/机关 3D 动态演出 + 手账主菜单封面页",
+      title: "Sprint P7B 温馨社团小屋远景实装（接入 Batch 4 全部 5 件 .glb → 33/33 满编 + 夕阳窗光与暖吊灯光效）",
+      summary: "即将下发施工指令：导入 Blender Batch 4 全部 5 件社团房间远景壳与实木餐椅 .glb（严守红线纯静态环境背景，零交互小屋逻辑），彻底消灭胡桃木桌四周灰底虚空；联动主菜单慢速环绕镜头与夕阳/吊灯柔和补光，使封面与全章对战直接具备商业级治愈绘本氛围。",
+      deliverable: "33/33 全套绘本 3D 资产满编实装 + 温馨社团小屋静景背景",
       updated: "2026-12-07",
-      nextStep: "已发给 Godot 执行 AI 自主推进。"
+      nextStep: "施工指令已就绪，发给 Godot 执行 AI 一键装进场景！"
+    },
+    {
+      id: "SPRINT-P7",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P7 商业感精装：战斗与机关 3D 动效 (#14A) + 望月手账主菜单封面页 (#4C-2 前半)",
+      summary: "已审计通过：新增 combat_animation_director.gd(289行) 与 title_screen_ui.gd(145行)，实装走格跳步/攻防前扑/受击震颤/prone与濒死78°真卧姿/施法双环光效/击退爆点/实体滚木翻滚与古铜吊灯坠落 3D 机关动画，及无黑幕直透 3D 实景的望月杂志风主菜单封面页与环绕镜头；5 个红线文件 0 改动，94/94 全通。",
+      deliverable: "commit dde0fee · 94/94 PASS · 3 图实机终审通过",
+      updated: "2026-12-07",
+      nextStep: "总指挥已独立审计通过，立刻接入 Batch 4 社团小屋远景壳！"
     },
     {
       id: "SPRINT-P6B",
@@ -463,12 +474,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "3D-PROPS-04",
       session: "lab_3d",
       priority: "P1",
-      status: "in_progress",
+      status: "done",
       title: "Blender 5.2 MCP 场景资产工坊 Batch 4（温馨桌游社团房间静态远景壳 + 4 实木椅）",
-      summary: "消灭胡桃木长桌四周的灰底虚空（纯静态氛围背景，严守红线不涉阶段 3 交互小屋）：制作暖木地板+编织地毯、三面带落地窗暖木护墙板背景壳、满载桌游盒/规则书/绿植的远景大书柜、配套实木靠背软垫餐椅与高悬复古黄铜吊灯（共 5 件 .glb）。",
-      deliverable: "5 件带贴图社团房间远景与餐椅 .glb（累计 33 件）",
+      summary: "已审计通过：5 件社团房间静景远景与实木餐椅 .glb（暖木地板+编织地毯、三面夕阳格窗护墙板+地图挂画、桌游盒满载大书柜、配套软垫餐椅、高悬三头黄铜吊灯）全部落盘并通过合景渲染目检，累计 33/33 件统一绘本风 3D 资产收官！",
+      deliverable: "5 件带贴图社团房间远景与餐椅 .glb（总计 33/33 收官）",
       updated: "2026-12-07",
-      nextStep: "已下发给 Blender 场景资产会话并行出模，待 P7 后一键接进背景。"
+      nextStep: "正式交接 Godot Sprint P7B 一键接入背景，Blender 工坊可安心休整。"
     },
     {
       id: "3D-PROPS-03",
@@ -620,6 +631,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 09:46",
+      session: "godot_core",
+      commit: "dde0fee",
+      title: "🎉 Sprint P7 独立审计 PASS + Blender Batch 4（温馨社团房间静景壳，累计 33/33 .glb）双线交付！",
+      detail: "Godot 主仓：新建 combat_animation_director(289行) 与 title_screen_ui(145行)，补齐立牌跳步/冲锋/受击震颤/78°真卧姿、3D光环与滚木/古铜吊灯实体物理机关动画，以及无黑幕直透3D桌板的望月手账主菜单封面页与环绕镜头；5个红线文件0改动，check_repo 6/6 PASS，Godot 94/94 PASS。同步验收 Blender Batch 4 全部 5 件社团房间静景与餐椅 .glb（夕阳窗/地毯木地板/桌游大书柜/三头黄铜吊灯/4餐椅），即刻启动 Sprint P7B 接入场景！"
+    },
     {
       date: "2026-12-06 21:20",
       session: "godot_core",
