@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "ba7450e",
-    lastUpdated: "2026-12-07 19:14",
+    latestCommit: "5534d6c",
+    lastUpdated: "2026-12-07 19:30",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 101/101",
-      sub: "check_repo 全绿 · 全章零占位 0 失败！",
+      value: "6/6 · 102/102",
+      sub: "check_repo 全绿 · 40/40 GLB 满编 0 失败！",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "105 个 .gd 全部守线（8 警戒文件 0 膨胀）",
+      sub: "106 个 .gd 全部守线（8 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P10B",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P10B 豪华摩登沙龙终装：接入 Batch 5C 全部 12 件 CC0/CC-BY 高精度实景软装 + 傍晚三层暖光与 3D 鸣谢署名",
-      summary: "已下发施工指令：将经双视角实拍封神通过的 Batch 5C 全部 12 件高精度沙龙 .glb（自然垂坠窗帘夕阳窗、巨型陷入感豆袋沙发+5只毛绒娃娃、茂盛龟背竹、黑胶咖啡吧、多球黄铜吊灯、弧线落地灯、Poly Haven 真皮/拉扣餐椅等）无损入库，按精确 Y-up 坐标装入 clubroom_backdrop_builder.gd，复刻西窗夕阳斜射+吊灯桌心聚光+沙发暖橘三层灯光，并在 credits_dialog_ui.gd 完整追加 3D CC-BY 4.0 鸣谢署名。",
-      deliverable: "40/40 高精度绘本与沙龙 3D 资产满编 + 三层傍晚暖光 + 完整合规 Credits",
+      summary: "已审计通过：Batch 5C 全部 12 件高精度沙龙 .glb 无损入库（全仓 40/40 满编），clubroom_backdrop_builder(163行) 精确装配 3 层傍晚暖光（暗场自动压暗 55%）并实装主菜单展示/对局自动隐藏吊灯避让，credits_dialog_ui(153行) 升级为音乐+16条 3D CC-BY 4.0 双栏可滚动合规鸣谢页；8 个警戒文件 0 触碰，102/102 全通！",
+      deliverable: "commit 5534d6c · 102/102 PASS · 40/40 GLB 满编终装",
       updated: "2026-12-07",
-      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI 接入！"
+      nextStep: "阶段 2 所有视觉、音频、剧情、交互与盲测收口全部绿灯！可随时实机畅玩 5534d6c。"
     },
     {
       id: "SPRINT-P10A",
@@ -687,6 +687,13 @@ window.TABLEFLIP_DASHBOARD = {
 
   history: [
     {
+      date: "2026-12-07 19:30",
+      session: "godot_core",
+      commit: "5534d6c",
+      title: "🏆 Sprint P10B 独立审计 PASS — 40/40 高精度 3D 资产满编 + 摩登夕阳沙龙 + 102/102 全绿收官！",
+      detail: "无损接入 Batch 5C 全部 12 件高精度 CC0/CC-BY 沙龙 .glb（夕阳深凹窗+垂坠亚麻帘、47°俯视清晰入画的巨型豆袋+5毛绒娃娃、茂盛龟背竹、黑胶咖啡吧、多球黄铜吊灯与混搭皮椅），落地三层傍晚暖光(暗场联动压暗55%)、对局吊灯自动避让与音乐+16条3D CC-BY 4.0 双栏鸣谢弹窗；8 个警戒文件 0 触碰，check_repo 6/6 PASS，Godot 102/102 PASSED！"
+    },
+    {
       date: "2026-12-07 19:14",
       session: "lab_3d",
       commit: "BATCH-5C PASS",
@@ -963,7 +970,7 @@ window.TABLEFLIP_DASHBOARD = {
       title: "Batch 5 初版装潢偏刻板老气 → 暂缓入库并升级为「摩登设计师沙龙风 + 超大懒人沙发与毛绒娃娃群」(Batch 5B)",
       problem: "初版 Batch 5 扩容社团房虽然面积够大，但黑木横梁、竖条纹壁纸、对称百褶灯、4 把同款直背餐椅与方块沙发显得老气普通，与望月けい时尚都市立绘气场不搭。",
       process: "在入库前果断叫停拦截（零污染主仓），立即锁定更年轻时尚的「摩登设计师沙龙风」重做方向：去掉老气木梁条纹墙，改为挑高细钢框大窗与简洁暖色墙面，沙发区改为超大陷入感懒人沙发并堆放大量可爱毛绒娃娃，已交由 Blender 会话返工建模。",
-      outcome: "保持主仓 8804889 100% 干净，待 Batch 5B 视觉定稿后再连同新怪物立牌一次性优雅接入。"
+      outcome: "果断转入方案 1（Poly Haven CC0 + Sketchfab CC-BY 4.0 高精度实景软装统一调色，Batch 5C）实现质感跃迁，现已通过 Sprint P10B (5534d6c, 102/102 PASS) 满编入库，视觉直达杂志级独立游戏水准！"
     },
     {
       id: "REV-07",
