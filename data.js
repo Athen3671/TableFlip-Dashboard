@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "c60d36e",
-    lastUpdated: "2026-12-07 10:04",
+    lastUpdated: "2026-12-07 10:09",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -394,11 +394,11 @@ window.TABLEFLIP_DASHBOARD = {
       session: "art_2d",
       priority: "P1",
       status: "in_progress",
-      title: "第 1 幕 Boss 战 3 枚新怪物立牌（配方 V）+ 核心卡牌插画",
-      summary: "使用已封版 Krea2-Anime V3 配方 V（望月けい低饱和暖莫兰迪平涂）并行绘制：暴躁监工“铁爪”克拉格（Boss）、地精精算师、凶暴税犬 3 枚立牌，供 #4C-2 直接换装。",
-      deliverable: "3 枚 Boss 战正式白边纸片立牌 PNG",
-      updated: "2026-12-05",
-      nextStep: "生图指令已就绪，直接发给独立生图会话并行出图。"
+      title: "第 1 幕 Boss 战 3 枚 + N4 副官共 4 枚正式怪物立牌（Krea2 配方 V）",
+      summary: "使用已封版 Krea2-Anime V3 配方 V（望月けい低饱和暖莫兰迪平涂）并行绘制：暴躁监工「铁爪」克拉格（Boss）、地精精算师、凶暴税犬、N4 稽查副官「黑算盘」4 枚白边透明底纸片立牌 PNG，彻底消灭全章最后 4 块占位立牌。",
+      deliverable: "4 枚正式白边纸片立牌 PNG（输出至 TableFlip_3D_Lab/art_standees/ 待验收）",
+      updated: "2026-12-07",
+      nextStep: "已下发生图指令给独立 Krea2 美术会话并行出图。"
     },
     {
       id: "ART-03",
@@ -449,13 +449,13 @@ window.TABLEFLIP_DASHBOARD = {
     {
       id: "TXT-03",
       session: "writing_audio",
-      priority: "P2",
-      status: "waiting",
-      title: "商用合规桌面音效包 + 轻快桌游 BGM 升级 (#13 · 延后专做)",
-      summary: "按当前优先级延后至 Wave 4 专做：系统替换木棋落桌、皮盘滚骰、纸牌翻洗、DM拍桌喝茶、掀桌巨响与情绪自适应桌游 BGM。",
-      deliverable: "商用授权音效/BGM 方案与音频包",
-      updated: "2026-12-06",
-      nextStep: "优先攻克核心玩法与交互重构，音效暂延后。"
+      priority: "P1",
+      status: "in_progress",
+      title: "商用合规桌面实录音效 + 暖调酒馆/桌游 BGM 升级（独立音频总监会话）",
+      summary: "启动独立音频监督会话，负责搜源核验 100% 商用合规（CC0/免版税许可留证）的桌游实录音效（木盘滚骰、纸牌抽打、木棋落桌、篝火噼啪、滚木/吊灯巨响、掀桌拍桌）与 3–4 首暖调桌游/酒馆/Boss 轻音乐，经开发者试听定版后再交 Godot 接入。",
+      deliverable: "100% 商用合规音频包 + 授权台账 + Godot 接入清单",
+      updated: "2026-12-07",
+      nextStep: "已下发独立音频总监会话启动指令。"
     },
     {
       id: "TXT-01",
@@ -610,12 +610,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "CMD-01",
       session: "commander",
       priority: "P2",
-      status: "todo",
+      status: "done",
       title: "清理仓库内未跟踪的 Booth 调研目录",
-      summary: "docs/research/20261205_Booth服装调研/ 目前缺少 summary.md 且为未跟踪状态，建议移出仓库到 TableFlip_3D_Lab 或补齐 summary.md 保持 git status 绝对干净。",
-      deliverable: "git status 零杂项未跟踪文件",
-      updated: "2026-12-05",
-      nextStep: "下次执行会话提交前顺手清理。"
+      summary: "已将 docs/research/20261205_Booth服装调研/（含 6.86MB booth服装调研.docx）完整无损迁移至 D:\\AI\\TableFlip_3D_Lab\\20261205_Booth服装调研\\，主仓库 git status 现已 100% 干净零未跟踪文件，check_repo 6/6 全绿。",
+      deliverable: "git status 零杂项未跟踪文件（原文件完整归档至 3D Lab）",
+      updated: "2026-12-07",
+      nextStep: "已完成。"
     },
     {
       id: "CMD-02",
