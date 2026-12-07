@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "ba7450e",
-    lastUpdated: "2026-12-07 18:30",
+    lastUpdated: "2026-12-07 19:14",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 ---
+    {
+      id: "SPRINT-P10B",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P10B 豪华摩登沙龙终装：接入 Batch 5C 全部 12 件 CC0/CC-BY 高精度实景软装 + 傍晚三层暖光与 3D 鸣谢署名",
+      summary: "已下发施工指令：将经双视角实拍封神通过的 Batch 5C 全部 12 件高精度沙龙 .glb（自然垂坠窗帘夕阳窗、巨型陷入感豆袋沙发+5只毛绒娃娃、茂盛龟背竹、黑胶咖啡吧、多球黄铜吊灯、弧线落地灯、Poly Haven 真皮/拉扣餐椅等）无损入库，按精确 Y-up 坐标装入 clubroom_backdrop_builder.gd，复刻西窗夕阳斜射+吊灯桌心聚光+沙发暖橘三层灯光，并在 credits_dialog_ui.gd 完整追加 3D CC-BY 4.0 鸣谢署名。",
+      deliverable: "40/40 高精度绘本与沙龙 3D 资产满编 + 三层傍晚暖光 + 完整合规 Credits",
+      updated: "2026-12-07",
+      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI 接入！"
+    },
     {
       id: "SPRINT-P10A",
       session: "godot_core",
@@ -506,13 +517,13 @@ window.TABLEFLIP_DASHBOARD = {
     {
       id: "3D-PROPS-05",
       session: "lab_3d",
-      priority: "P1",
-      status: "in_progress",
-      title: "Blender 5.2 MCP 场景工坊 Batch 5B（摩登设计师沙龙风返工 + 超大陷入感懒人沙发与毛绒娃娃群）",
-      summary: "按开发者实拍反馈暂缓初版 Batch 5 入库并推倒升级：去掉老气黑木梁/竖条纹壁纸/刻板方块沙发，全面转向更配望月けい都市立绘的「摩登设计师沙龙风」（挑高细钢框大窗、简洁暖色墙面、错落设计师椅、超大陷入感懒人沙发堆满可爱毛绒娃娃），Blender 建模会话正按新版方案重做中。",
-      deliverable: "摩登设计师沙龙风全套远景与软装 .glb（待定稿后交 Godot 接入）",
+      priority: "P0",
+      status: "done",
+      title: "Blender 5.2 MCP 场景工坊 Batch 5C（方案 1 · Poly Haven + Sketchfab CC0/CC-BY 高精度摩登沙龙 12 件套）",
+      summary: "🎉 双视角实拍惊艳封神 PASS！采用 100% 商用合规 CC0/CC-BY 4.0 高精度实景模型统一莫兰迪调色：38×33×22m 黄金紧凑尺度、自然垂坠亚麻窗帘+深凹夕阳大窗、47°俯视清晰入画的巨型陷入感绒面豆袋+5只毛绒娃娃、茂盛龟背竹、黑胶意式咖啡吧、多球黄铜吊灯与 Poly Haven 真皮/拉扣餐椅，附完整 CLUBROOM_LICENSE_LEDGER.md！",
+      deliverable: "12 件高精度沙龙 .glb + 双视角实拍图 + CLUBROOM_LICENSE_LEDGER.md",
       updated: "2026-12-07",
-      nextStep: "等待 Blender 会话完成 Batch 5B 渲染验收，通过后再派 Godot 接入。"
+      nextStep: "已正式交接 Godot Sprint P10B 一键实装进主工程！"
     },
     {
       id: "3D-PROPS-04",
@@ -675,6 +686,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 19:14",
+      session: "lab_3d",
+      commit: "BATCH-5C PASS",
+      title: "🏆 Blender Batch 5C（方案 1 · CC0/CC-BY 高精度摩登沙龙 12 件套）双视角实拍惊艳 PASS！",
+      detail: "彻底告别纯代码塑料感！结合 Poly Haven CC0 与 Sketchfab CC-BY 4.0 高精度实景模型统一调色，产出黄金紧凑尺度 38×33×22m 傍晚暖光沙龙：深凹夕阳窗+自然垂坠窗帘、47°俯视清晰入画的巨型陷入感绒面豆袋+5只毛绒娃娃、茂盛龟背竹、意式咖啡机与黑胶唱机边柜、多球黄铜吊灯与 Poly Haven 真皮/拉扣餐椅；100% 合规台账 CLUBROOM_LICENSE_LEDGER.md 核验 PASS，立刻派发 Godot Sprint P10B 实装！"
+    },
     {
       date: "2026-12-07 18:30",
       session: "godot_core",
