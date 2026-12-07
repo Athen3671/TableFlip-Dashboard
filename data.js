@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "f3de2c9",
-    lastUpdated: "2026-12-06 21:20",
+    lastUpdated: "2026-12-07 09:28",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -91,6 +91,17 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
+      id: "SPRINT-P7",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P7 商业感精装：战斗与机关 3D 动效 (#14A) + 望月手账主菜单封面页 (#4C-2 前半)",
+      summary: "已下发施工指令：① 新建 combat_animation_director.gd 落地立牌攻击冲锋弹跳、受击闪白震颤、倒地真卧姿/复活立起、击退滑行尘烟、法术光环粒子与高地滚木滚落/金库古铜吊灯坠毁 3D 实体机关动画；② 新建 title_screen_ui.gd 打造望月手账风主菜单封面页（配 3D 胡桃木桌慢速电影感环绕镜头 + 开始周末跑团/设置/退出），告别冷启动直弹选人页。",
+      deliverable: "战斗/机关 3D 动态演出 + 手账主菜单封面页",
+      updated: "2026-12-07",
+      nextStep: "已发给 Godot 执行 AI 自主推进。"
+    },
+    {
       id: "SPRINT-P6B",
       session: "godot_core",
       priority: "P0",
@@ -160,12 +171,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P5",
       session: "writing_audio",
       priority: "P1",
-      status: "todo",
-      title: "Sprint P5 全量命名逐个审校 (#11) + 卡组体系重新设计 (#13b)",
-      summary: "全面整理角色名、武器名、卡牌名、道具名与怪物名交由你逐个检验拍板；同步结合实战体感重构更有跑团梗与策略深度的全套卡组。",
+      status: "waiting",
+      title: "Sprint P5 全量命名逐个审校 (#11) + 卡组体系重新设计 (#13b) [按需暂缓]",
+      summary: "需要开发者深度参与拍板，按 2026-12-07 安排暂缓至充裕时段共创；当前先由 AI 并行推进战斗动效、封面页与社团房间柔和远景。",
       deliverable: "《全游戏命名审校表》+ 新版精修卡组数据表",
-      updated: "2026-12-06",
-      nextStep: "可与 P2–P4 并行由你我先做纸面定稿。"
+      updated: "2026-12-07",
+      nextStep: "待开发者有整块时间时重启共创。"
     },
     {
       id: "SPRINT-R4",
@@ -448,6 +459,17 @@ window.TABLEFLIP_DASHBOARD = {
     },
 
     // --- 3D TA 实验室与外包线 ---
+    {
+      id: "3D-PROPS-04",
+      session: "lab_3d",
+      priority: "P1",
+      status: "in_progress",
+      title: "Blender 5.2 MCP 场景资产工坊 Batch 4（温馨桌游社团房间静态远景壳 + 4 实木椅）",
+      summary: "消灭胡桃木长桌四周的灰底虚空（纯静态氛围背景，严守红线不涉阶段 3 交互小屋）：制作暖木地板+编织地毯、三面带落地窗暖木护墙板背景壳、满载桌游盒/规则书/绿植的远景大书柜、配套实木靠背软垫餐椅与高悬复古黄铜吊灯（共 5 件 .glb）。",
+      deliverable: "5 件带贴图社团房间远景与餐椅 .glb（累计 33 件）",
+      updated: "2026-12-07",
+      nextStep: "已下发给 Blender 场景资产会话并行出模，待 P7 后一键接进背景。"
+    },
     {
       id: "3D-PROPS-03",
       session: "lab_3d",
