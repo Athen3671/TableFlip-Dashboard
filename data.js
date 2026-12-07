@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "8804889",
-    lastUpdated: "2026-12-07 18:10",
+    latestCommit: "ba7450e",
+    lastUpdated: "2026-12-07 18:30",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 100/100",
-      sub: "check_repo 全绿 · 无头测试破百 0 失败！",
+      value: "6/6 · 101/101",
+      sub: "check_repo 全绿 · 全章零占位 0 失败！",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "104 个 .gd 全部守线（8 警戒文件 0 膨胀）",
+      sub: "105 个 .gd 全部守线（8 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P10A",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P10A 正式怪物立牌换装：接入 ART-04 全部 4 枚配方 V 关底与副官模切立牌",
-      summary: "已下发轻量施工指令：将已验收封版的 4 枚 1024px 透明白边模切立牌 PNG（铁爪克拉格 / 地精精算师 / 凶暴税犬 / N4 暗银裁判官）入库 src/assets/dev_standees/，替换税务总署 Boss 战 3 处与 N4 卡口 1 处程序占位立牌，彻底消灭全章最后 4 块视觉占位。",
-      deliverable: "4 枚正式配方 V 怪物模切立牌全章实装（零占位残留）",
+      summary: "已审计通过：4 枚 1024px 配方 V 正式模切立牌无损入库，实现按 standee_key→id→role 优先解析，全章 Boss 战与 N4 卡口彻底告别色块占位，N4 副官全量文案同步避重更名为「暗银裁判官」并联动克拉格登场头像；8 个警戒文件 0 触碰，101/101 全通！",
+      deliverable: "commit ba7450e · 101/101 PASS · 全章零占位立牌",
       updated: "2026-12-07",
-      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI 5 分钟秒接！"
+      nextStep: "已完结！静候 Blender Batch 5C 方案 1 沙龙软装定稿与 Claude 角色建模极限实验结果。"
     },
     {
       id: "SPRINT-P9",
@@ -675,6 +675,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 18:30",
+      session: "godot_core",
+      commit: "ba7450e",
+      title: "🎉 Sprint P10A 独立审计 PASS — 101/101 全通，全章第 1 幕正式告别全部程序占位立牌！",
+      detail: "无损接入铁爪克拉格/发条女地精精算师/凶暴税犬/暗银裁判官 4 枚 1024px 配方 V 模切立牌，全章关闭 usePlaceholderStandee，N4 展示名统一避重为「暗银裁判官」并联动克拉格登场头像；8 个红线警戒文件 0 触碰，check_repo 6/6 PASS，Godot 101/101 PASSED！"
+    },
     {
       date: "2026-12-07 18:10",
       session: "art_2d",
