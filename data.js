@@ -91,6 +91,17 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- Godot 工程会话 ---
     {
+      id: "SPRINT-P9",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint P9 盲测商业化收口：节点自动存档续玩 + 终局手账晒图战报 PNG + 极简 3 步新手贴士",
+      summary: "已起草施工指令：① 纯核心 campaign_save_service.gd 落地节点间自动存盘与主菜单「继续周末跑团」续玩；② 终局升级为可一键导出纪念 PNG 的「望月手账晒图战报卡」（汇总 3 人头像、结局徽章、Nat20/Nat1、顾哲红温/掀桌、回合数与破局路线）；③ 首战轻量 3 步手账气泡引导（可随时一键跳过并记忆已读），全面备战门禁 2 朋友盲测。",
+      deliverable: "自动存档续玩 + 一键保存战报 PNG + 极简 3 步盲测引导",
+      updated: "2026-12-07",
+      nextStep: "待 P8 交卷后直接接棒执行（不与 3D 小屋/怪物立牌冲突）。"
+    },
+    {
       id: "SPRINT-P8",
       session: "godot_core",
       priority: "P0",
