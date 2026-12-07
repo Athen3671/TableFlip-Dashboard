@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
     latestCommit: "c60d36e",
-    lastUpdated: "2026-12-07 10:09",
+    lastUpdated: "2026-12-07 14:52",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 ---
+    {
+      id: "SPRINT-P8",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P8 商业级音频实装：6 首场景自适应交叉淡化 BGM + 10 条实录音效 + 双轨音量滑条与 Credits 署名页",
+      summary: "已下发施工指令：无损导入经开发者终审的 6 首 -16 LUFS 循环 .ogg BGM 与 10 条零爆音实录 .wav 音效，建立 Master→BGM/SFX 独立总线与 A/B 双通道平滑切歌、设置页独立音量滑条、Kevin MacLeod CC-BY 4.0 合规鸣谢弹窗，并按开发者意见预留 play_weapon_hit(type) / play_spell_sfx(id) 扩展接口。",
+      deliverable: "6 场景自适应 BGM + 10 实录 SFX + 双轨音量滑条 + 鸣谢弹窗",
+      updated: "2026-12-07",
+      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI 接入！"
+    },
     {
       id: "SPRINT-P7B",
       session: "godot_core",
@@ -450,12 +461,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "TXT-03",
       session: "writing_audio",
       priority: "P1",
-      status: "in_progress",
+      status: "done",
       title: "商用合规桌面实录音效 + 暖调酒馆/桌游 BGM 升级（独立音频总监会话）",
-      summary: "启动独立音频监督会话，负责搜源核验 100% 商用合规（CC0/免版税许可留证）的桌游实录音效（木盘滚骰、纸牌抽打、木棋落桌、篝火噼啪、滚木/吊灯巨响、掀桌拍桌）与 3–4 首暖调桌游/酒馆/Boss 轻音乐，经开发者试听定版后再交 Godot 接入。",
-      deliverable: "100% 商用合规音频包 + 授权台账 + Godot 接入清单",
+      summary: "已审计通过：16/16 项商用许可核验 ALL PASS（CC0 1.0 / CC-BY 4.0 / Mixkit Free，零 AI 版权风险），交付 6 首 -16.00 LUFS 循环 .ogg BGM 与 10 条 44.1kHz 零爆音实录 .wav 音效至 D:\\AI\\TableFlip_3D_Lab\\audio_pack\\，附完整 LICENSE_LEDGER.md 与 Credits 署名文本。",
+      deliverable: "6 首 BGM + 10 条 SFX + LICENSE_LEDGER.md（16/16 ALL PASS）",
       updated: "2026-12-07",
-      nextStep: "已下发独立音频总监会话启动指令。"
+      nextStep: "正式交接 Godot Sprint P8 接入游戏。"
     },
     {
       id: "TXT-01",
@@ -631,6 +642,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 14:52",
+      session: "writing_audio",
+      commit: "AUDIO-PACK",
+      title: "🎵 独立音频总监会话交付 PASS：6 首场景自适应 BGM + 10 条桌游实录 SFX（16/16 商用合规）",
+      detail: "全部经开发者试听定案并落盘至 D:\\AI\\TableFlip_3D_Lab\\audio_pack\\：6 首 -16.00 LUFS 循环 .ogg（主菜单/酒馆/篝火/驿站/商道战/Boss战）+ 10 条 44.1kHz 零爆音 .wav（滚骰/拍牌/落棋/翻书/Nat20/Nat1/剑击/滚木/吊灯/轻点），附完整 LICENSE_LEDGER.md 与 CC-BY 4.0 Credits 署名；已立刻派发 Godot Sprint P8 接入。"
+    },
     {
       date: "2026-12-07 10:04",
       session: "godot_core",
