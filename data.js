@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "5ebf22e",
-    lastUpdated: "2026-12-07 22:05",
+    lastUpdated: "2026-12-07 22:22",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -138,12 +138,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "BLENDER-BATCH6",
       session: "lab_3d",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Blender Batch 6A + 6B：桌面 7 件小物件高精度重构 + 两幕桌游拼图板块地块与精细建筑",
-      summary: "采用 Batch 5C 同款 Poly Haven CC0 + Sketchfab CC-BY 工业管线，彻底替换 Batch 1 粗制桌面 7 小件，并打造 7×5 林间商道与 9×6 税务金库两套实体厚包边拼图板块无缝地貌大底盘及高精度微缩建筑，输出完整商用版权台账。",
-      deliverable: "待验收（D:\\AI\\TableFlip_3D_Lab\\blender_props\\）",
+      summary: "已独立审计通过：17/17 .glb 全检绿灯（meshes=1/lights=0/cams=0/贴图≤1024px/底面原点 Z=0），100% 商用合规（Poly Haven CC0 + 11 条 Sketchfab CC-BY 4.0，零 NC/ND/SA，台账 TABLETOP_BATCH6_LICENSE_LEDGER.md 齐备）；桌面 7 件精修质感封神，双拼图板块底盘与 8 件微缩地形/建筑可直接装入 Godot。",
+      deliverable: "17/17 GLB PASS · 版权台账与 2 张 EEVEE 验收图全过",
       updated: "2026-12-07",
-      nextStep: "指令已签发，交付后接入 Sprint P13。"
+      nextStep: "可立即派发 Godot 主程将 Batch 6A+6B 17 件高精度资产无损装入主仓（Sprint P11B），并追加 11 条 3D CC-BY 鸣谢！"
     },
     {
       id: "ART-05A",
