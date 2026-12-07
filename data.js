@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "5534d6c",
-    lastUpdated: "2026-12-07 21:35",
+    latestCommit: "5ebf22e",
+    lastUpdated: "2026-12-07 22:05",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 102/102",
-      sub: "check_repo 全绿 · 40/40 GLB 满编 0 失败！",
+      value: "6/6 · 106/106",
+      sub: "check_repo 全绿 · Sprint P11 实机三图验过！",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "106 个 .gd 全部守线（8 警戒文件 0 膨胀）",
+      sub: "113 个 .gd 全部守线（8 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P11",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P11 核心手感革命：字幕防穿透 + 移动二次确认 + 高对比移动/攻击圈 + 炉石级真牌与左右武器/道具牌区",
-      summary: "v2.0 第一波主程冲刺：落地字幕层 STOP 防穿透与 0.2s 防误触锁、移动「路径预览+确认按钮/双击同格」双轨确认、青蓝移动圈/红琥珀攻击圈/落点射程预览、暗调轻奢炉石级真牌框、瞬发牌拖出阻滞/缩回、目标牌全局压暗高亮、组合/消耗牌屏中悬停选配、以及左武器牌区+右道具牌区。",
-      deliverable: "待验收（V2-01 / V2-02 / V2-05 / V2-06）",
+      summary: "已独立审计通过：暗调轻奢三翼真牌布局（左武器牌/中手牌/右道具牌）+ 3 类炉石拖拽手感（瞬发阻滞/指向压暗贝塞尔箭/联动屏中悬停）+ 青蓝/红橙高对比范围外框与落点射程弧 + BFS 路径二次确认 + 字幕 STOP 防穿透 0.20s 锁；8 警戒文件 0 净增，113 个 .gd 均 ≤400 行，106/106 全绿，3 张 Vulkan 实机图目检 PASS！",
+      deliverable: "commit 5ebf22e · 106/106 PASS · 3 张 Vulkan 实机目检通过",
       updated: "2026-12-07",
-      nextStep: "指令已签发，启动 Godot 主程执行，严守 8 个警戒红线文件 0 净增。"
+      nextStep: "可随时实机爽玩 5ebf22e！等 Blender Batch 6A/6B 与 Colab Krea2 ART-05A 交付后顺滑接入，或继续推进 P12/P13。"
     },
     {
       id: "SPRINT-P12",
