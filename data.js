@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "efd79c4",
-    lastUpdated: "2026-12-07 16:10",
+    latestCommit: "8804889",
+    lastUpdated: "2026-12-07 17:11",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 97/97",
-      sub: "check_repo 全绿 · Godot 无头 0 失败",
+      value: "6/6 · 100/100",
+      sub: "check_repo 全绿 · 无头测试破百 0 失败！",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "99 个 .gd 全部守线（P8 音频已全通）",
+      sub: "104 个 .gd 全部守线（8 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P9",
       session: "godot_core",
       priority: "P1",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P9 盲测商业化收口：节点自动存档续玩 + 终局手账晒图战报 PNG + 极简 3 步新手贴士",
-      summary: "已下发施工指令：① 纯核心 campaign_save_service.gd 落地节点间自动存盘与主菜单「继续周末跑团」续玩；② 终局升级为可一键导出纪念 PNG 的「望月手账晒图战报卡」（汇总 3 人头像、结局徽章、Nat20/Nat1、顾哲红温/掀桌、回合数与破局路线）；③ 首战轻量 3 步手账气泡引导（可随时一键跳过并记忆已读），全面备战门禁 2 朋友盲测。",
-      deliverable: "自动存档续玩 + 一键保存战报 PNG + 极简 3 步盲测引导",
+      summary: "已审计通过：新建纯核心 campaign_save_service.gd(215行) 落地自动存盘与主菜单「继续上次跑团」续玩，升级终局为可一键导出纪念 PNG 的望月手账晒图战报卡（含 3 人肖像与 Nat20/Nat1/顾哲掀桌统计），新建 onboarding_tips_ui.gd(160行) 落地首战 3 步轻量贴士与设置重置；8 个红线警戒文件 0 膨胀，100/100 破百全通！",
+      deliverable: "commit 8804889 · 100/100 PASS · 工作区 100% 干净",
       updated: "2026-12-07",
-      nextStep: "施工指令已发给 Godot 执行 AI（基于 efd79c4 开工）。"
+      nextStep: "待 Blender Batch 5B（摩登沙龙风）与 ART-04（4 枚怪物立牌）定版后统一装入。"
     },
     {
       id: "SPRINT-P8",
@@ -497,11 +497,11 @@ window.TABLEFLIP_DASHBOARD = {
       session: "lab_3d",
       priority: "P1",
       status: "in_progress",
-      title: "Blender 5.2 MCP 场景资产工坊 Batch 5（扩容版温馨社团小屋 + 6 大软装与生活设施）",
-      summary: "响应实机体感扩容升级：将社团房间扩至 58×44×26m 宽敞挑高（带外露原木屋梁与双大窗夕阳暖光），并补齐 6 大温馨软装与社团彩蛋设施：布艺沙发茶几角、看板猫「罗宾」猫爬架猫窝、茶水零食柜与迷你冰箱、暖光彩灯串社团软木布告板、角落大绿植与复古落地暖光台灯。",
-      deliverable: "扩容版宽敞房间壳（2 件升级）+ 6 件高温馨度社团生活设施 .glb",
+      title: "Blender 5.2 MCP 场景工坊 Batch 5B（摩登设计师沙龙风返工 + 超大陷入感懒人沙发与毛绒娃娃群）",
+      summary: "按开发者实拍反馈暂缓初版 Batch 5 入库并推倒升级：去掉老气黑木梁/竖条纹壁纸/刻板方块沙发，全面转向更配望月けい都市立绘的「摩登设计师沙龙风」（挑高细钢框大窗、简洁暖色墙面、错落设计师椅、超大陷入感懒人沙发堆满可爱毛绒娃娃），Blender 建模会话正按新版方案重做中。",
+      deliverable: "摩登设计师沙龙风全套远景与软装 .glb（待定稿后交 Godot 接入）",
       updated: "2026-12-07",
-      nextStep: "已下发 Batch 5 指令给 Blender 资产会话并行出模，完成后连同 ART-04 4 枚怪物立牌统一接入。"
+      nextStep: "等待 Blender 会话完成 Batch 5B 渲染验收，通过后再派 Godot 接入。"
     },
     {
       id: "3D-PROPS-04",
@@ -664,6 +664,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 17:11",
+      session: "godot_core",
+      commit: "8804889",
+      title: "🎉 Sprint P9 独立审计 PASS — 无头测试正式破百（100/100）+ Batch 5B 摩登沙龙风审美升级启动",
+      detail: "Godot 主仓：新建 campaign_save_service(215行)、playtest_polish_director(213行)、onboarding_tips_ui(160行) 与 report_card_exporter(68行)，落地节点自动存档与主菜单续玩、可一键存 PNG 的望月手账纪念战报卡及首战 3 步极简引导；8 个红线警戒文件 0 膨胀，check_repo 6/6 PASS，Godot 100/100 PASSED！同步登记 Batch 5 暂缓入库并转向「摩登设计师沙龙风 + 超大陷入感懒人沙发与毛绒娃娃群」(Batch 5B)。"
+    },
     {
       date: "2026-12-07 16:10",
       session: "godot_core",
@@ -905,6 +912,16 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   revisions: [
+    {
+      id: "REV-08",
+      date: "2026-12-07",
+      session: "lab_3d",
+      severity: "审美品质把关",
+      title: "Batch 5 初版装潢偏刻板老气 → 暂缓入库并升级为「摩登设计师沙龙风 + 超大懒人沙发与毛绒娃娃群」(Batch 5B)",
+      problem: "初版 Batch 5 扩容社团房虽然面积够大，但黑木横梁、竖条纹壁纸、对称百褶灯、4 把同款直背餐椅与方块沙发显得老气普通，与望月けい时尚都市立绘气场不搭。",
+      process: "在入库前果断叫停拦截（零污染主仓），立即锁定更年轻时尚的「摩登设计师沙龙风」重做方向：去掉老气木梁条纹墙，改为挑高细钢框大窗与简洁暖色墙面，沙发区改为超大陷入感懒人沙发并堆放大量可爱毛绒娃娃，已交由 Blender 会话返工建模。",
+      outcome: "保持主仓 8804889 100% 干净，待 Batch 5B 视觉定稿后再连同新怪物立牌一次性优雅接入。"
+    },
     {
       id: "REV-07",
       date: "2026-12-06",
