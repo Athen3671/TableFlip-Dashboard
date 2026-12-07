@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "c60d36e",
-    lastUpdated: "2026-12-07 14:52",
+    latestCommit: "efd79c4",
+    lastUpdated: "2026-12-07 16:10",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 95/95",
+      value: "6/6 · 97/97",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "97 个 .gd 全部守线（33/33 GLB 满编）",
+      sub: "99 个 .gd 全部守线（P8 音频已全通）",
       tone: "slate"
     },
     {
@@ -94,23 +94,23 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P9",
       session: "godot_core",
       priority: "P1",
-      status: "todo",
+      status: "in_progress",
       title: "Sprint P9 盲测商业化收口：节点自动存档续玩 + 终局手账晒图战报 PNG + 极简 3 步新手贴士",
-      summary: "已起草施工指令：① 纯核心 campaign_save_service.gd 落地节点间自动存盘与主菜单「继续周末跑团」续玩；② 终局升级为可一键导出纪念 PNG 的「望月手账晒图战报卡」（汇总 3 人头像、结局徽章、Nat20/Nat1、顾哲红温/掀桌、回合数与破局路线）；③ 首战轻量 3 步手账气泡引导（可随时一键跳过并记忆已读），全面备战门禁 2 朋友盲测。",
+      summary: "已下发施工指令：① 纯核心 campaign_save_service.gd 落地节点间自动存盘与主菜单「继续周末跑团」续玩；② 终局升级为可一键导出纪念 PNG 的「望月手账晒图战报卡」（汇总 3 人头像、结局徽章、Nat20/Nat1、顾哲红温/掀桌、回合数与破局路线）；③ 首战轻量 3 步手账气泡引导（可随时一键跳过并记忆已读），全面备战门禁 2 朋友盲测。",
       deliverable: "自动存档续玩 + 一键保存战报 PNG + 极简 3 步盲测引导",
       updated: "2026-12-07",
-      nextStep: "待 P8 交卷后直接接棒执行（不与 3D 小屋/怪物立牌冲突）。"
+      nextStep: "施工指令已发给 Godot 执行 AI（基于 efd79c4 开工）。"
     },
     {
       id: "SPRINT-P8",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P8 商业级音频实装：6 首场景自适应交叉淡化 BGM + 10 条实录音效 + 双轨音量滑条与 Credits 署名页",
-      summary: "已下发施工指令：无损导入经开发者终审的 6 首 -16 LUFS 循环 .ogg BGM 与 10 条零爆音实录 .wav 音效，建立 Master→BGM/SFX 独立总线与 A/B 双通道平滑切歌、设置页独立音量滑条、Kevin MacLeod CC-BY 4.0 合规鸣谢弹窗，并按开发者意见预留 play_weapon_hit(type) / play_spell_sfx(id) 扩展接口。",
-      deliverable: "6 场景自适应 BGM + 10 实录 SFX + 双轨音量滑条 + 鸣谢弹窗",
+      summary: "已审计通过：清理旧合成音频并无损导入 6 首 -16 LUFS 循环 .ogg BGM 与 10 条零爆音实录 .wav 音效，落地 Master→BGM/SFX 双总线、A/B 交叉淡化切歌、双轨音量滑条、Kevin MacLeod CC-BY 4.0 合规鸣谢弹窗及 play_weapon_hit/play_spell_sfx 扩展钩子；check_repo 6/6 PASS，Godot 97/97 PASS。",
+      deliverable: "commit efd79c4 · 97/97 PASS · 16/16 商用音频实装",
       updated: "2026-12-07",
-      nextStep: "施工指令已就绪，可直接发给 Godot 执行 AI 接入！"
+      nextStep: "总指挥已独立审计通过，顺滑接棒 Sprint P9！"
     },
     {
       id: "SPRINT-P7B",
@@ -664,6 +664,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 16:10",
+      session: "godot_core",
+      commit: "efd79c4",
+      title: "🎉 Sprint P8 独立审计 PASS — 6 首自适应原声 BGM + 10 条桌游实录 SFX + 双轨滑条与鸣谢页全通！",
+      detail: "清理全部旧合成音，落地 Master→BGM/SFX 双总线、A/B 交叉淡化切歌、设置页独立音量滑条、Kevin MacLeod CC-BY 4.0 合规鸣谢窗及武器/法术扩展钩子；check_repo 6/6 PASS，Godot 97/97 PASS，立即接棒 Sprint P9（存档+晒图战报+3步引导）！"
+    },
     {
       date: "2026-12-07 14:52",
       session: "writing_audio",
