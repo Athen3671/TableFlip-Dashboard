@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
     branch: "reboot/v1-clean-start",
-    latestCommit: "dde0fee",
-    lastUpdated: "2026-12-07 09:46",
+    latestCommit: "c60d36e",
+    lastUpdated: "2026-12-07 10:04",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 94/94",
+      value: "6/6 · 95/95",
       sub: "check_repo 全绿 · Godot 无头 0 失败",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "95 个 .gd 全部守线（P7 动效与封面已通）",
+      sub: "97 个 .gd 全部守线（33/33 GLB 满编）",
       tone: "slate"
     },
     {
@@ -94,12 +94,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P7B",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
-      title: "Sprint P7B 温馨社团小屋远景实装（接入 Batch 4 全部 5 件 .glb → 33/33 满编 + 夕阳窗光与暖吊灯光效）",
-      summary: "即将下发施工指令：导入 Blender Batch 4 全部 5 件社团房间远景壳与实木餐椅 .glb（严守红线纯静态环境背景，零交互小屋逻辑），彻底消灭胡桃木桌四周灰底虚空；联动主菜单慢速环绕镜头与夕阳/吊灯柔和补光，使封面与全章对战直接具备商业级治愈绘本氛围。",
-      deliverable: "33/33 全套绘本 3D 资产满编实装 + 温馨社团小屋静景背景",
+      status: "done",
+      title: "Sprint P7B 温馨社团小屋远景实装（33/33 .glb 满编）+ 全场景真实物理比例校准",
+      summary: "已审计通过：Batch 4 全部 5 件社团房间远景壳与 4 把实木餐椅 .glb 入库（全仓 33/33 满编），新建 clubroom_backdrop_builder.gd(91行) 挂载夕阳窗光与暖吊灯柔光（暗场自动压暗不抢戏）；全套桌边 7 件道具按真实比例 1.65×–2.50× 校准稳坐木沿零越界，桌边 4 立牌与金库吊灯/松树/马车全部比例拉齐；7 个红线文件 0 改动，95/95 全通。",
+      deliverable: "commit c60d36e · 95/95 PASS · 33/33 GLB 满编实装",
       updated: "2026-12-07",
-      nextStep: "施工指令已就绪，发给 Godot 执行 AI 一键装进场景！"
+      nextStep: "P1–P4 + P6/P6B + P7/P7B 全部收官！可随时实机畅玩 c60d36e。"
     },
     {
       id: "SPRINT-P7",
@@ -631,6 +631,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-07 10:04",
+      session: "godot_core",
+      commit: "c60d36e",
+      title: "🎉 Sprint P7B 独立审计 PASS — 33/33 绘本 3D 资产满编 + 社团小屋静景壳 + 全场景真实尺度校准！",
+      detail: "新建 clubroom_backdrop_builder(91行) 接入 Batch 4 暖木地板地毯/三面夕阳格窗/桌游大书柜/高悬吊灯/4把实木餐椅与2盏暗场联动柔光，彻底告别灰底虚空；按 1 Godot 单位 = 10cm 真实物理尺校准全部 7 件桌边道具(1.65×–2.50×)、4 张桌边立牌与金库吊灯(1.28×)/松树/马车；7 个红线警戒文件 0 行改动，check_repo 6/6 PASS，Godot 95/95 PASS！"
+    },
     {
       date: "2026-12-07 09:46",
       session: "godot_core",
