@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "5ebf22e",
-    lastUpdated: "2026-12-07 22:32",
+    latestCommit: "11cddb1",
+    lastUpdated: "2026-12-07 23:10",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 106/106",
-      sub: "check_repo 全绿 · Sprint P11 实机三图验过！",
+      value: "6/6 · 109/109",
+      sub: "check_repo 全绿 · 42/42 高精 PBR GLB 满编！",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "113 个 .gd 全部守线（8 警戒文件 0 膨胀）",
+      sub: "115 个 .gd 全部守线（9 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P11B",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P11B Batch 6A+6B 17 件高精度 PBR 无损入库（42/42 满编）+ 无缝拼图大底盘与 11 条 CC-BY 鸣谢",
+      summary: "已独立审计通过：无损装入 Batch 6A 桌面 7 精修小件与 Batch 6B 双幕拼图大底盘 + 8 件微缩建筑（全仓 42/42 GLB 满编），新建 board_plate_stage_helper.gd(118行) 彻底淘汰碎拼单格方块，桌面 7 小件回调真实比例稳坐桌沿，credits_dialog_ui 追加 11 条 Sketchfab CC-BY 4.0 署名；9 警戒文件 0 净增，115 .gd 均 ≤400 行，109/109 PASS，2 张 Vulkan 实机图目检封神！",
+      deliverable: "commit 11cddb1 · 109/109 PASS · 42/42 GLB 满编实装",
+      updated: "2026-12-07",
+      nextStep: "可随时实机爽玩 11cddb1！静候 Colab Krea2 ART-05A 与语音实验室 VOICE-01 交卷。"
+    },
     {
       id: "SPRINT-P11",
       session: "godot_core",
