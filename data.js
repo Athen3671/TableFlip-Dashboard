@@ -2,10 +2,10 @@ window.TABLEFLIP_DASHBOARD = {
   meta: {
     projectName: "《周末跑团大作战》Project: TableFlip",
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
-    stage: "阶段 2：Godot 4.7.2 一平米商业样板间",
+    stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "5534d6c",
-    lastUpdated: "2026-12-07 19:30",
+    lastUpdated: "2026-12-07 21:35",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -89,7 +89,74 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   tasks: [
-    // --- Godot 工程会话 ---
+    // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P11",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P11 核心手感革命：字幕防穿透 + 移动二次确认 + 高对比移动/攻击圈 + 炉石级真牌与左右武器/道具牌区",
+      summary: "v2.0 第一波主程冲刺：落地字幕层 STOP 防穿透与 0.2s 防误触锁、移动「路径预览+确认按钮/双击同格」双轨确认、青蓝移动圈/红琥珀攻击圈/落点射程预览、暗调轻奢炉石级真牌框、瞬发牌拖出阻滞/缩回、目标牌全局压暗高亮、组合/消耗牌屏中悬停选配、以及左武器牌区+右道具牌区。",
+      deliverable: "待验收（V2-01 / V2-02 / V2-05 / V2-06）",
+      updated: "2026-12-07",
+      nextStep: "指令已签发，启动 Godot 主程执行，严守 8 个警戒红线文件 0 净增。"
+    },
+    {
+      id: "SPRINT-P12",
+      session: "godot_core",
+      priority: "P0",
+      status: "todo",
+      title: "Sprint P12 深度玩法重构（含原 P5）：博德3式 8 部位装备 + 劝降机制牌与外交流派 + F11命名/F12卡组重设计",
+      summary: "升级为头/胸/腿/鞋/主手/副手/饰品1/饰品2 共 8 部位装备系统（主副手定左武器牌、稀有件/饰品附被动或专属牌）；移除通用劝降，实装 Boss 每回合随机塞角色性格衍生机制牌（留手受罚）与可选外交话术卡组流派，并完成全游戏命名审校。",
+      deliverable: "待排期（V2-03 / V2-15 / F11 / F12）",
+      updated: "2026-12-07",
+      nextStep: "紧随 Sprint P11 之后启动。"
+    },
+    {
+      id: "SPRINT-P13",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint P13 3D 微缩棋子换装 + 拼图板块地块接入 + 3 人小队自由探索与 NPC 棋子",
+      summary: "接入 Blender Batch 6A/6B 高精度桌面小物件与拼图板块大底盘；局内全员由 2D 立牌升级为全彩手涂 3D 微缩棋子（miniature_actor.gd）；调查节点升级为 3 人小队点击/WASD 自由漫步，靠近微高亮、徘徊 1.5s 强高亮浮标，补齐场内 NPC 棋子。",
+      deliverable: "待排期（V2-04 / V2-07 / V2-08 / V2-09）",
+      updated: "2026-12-07",
+      nextStep: "等 Blender Batch 6A/6B 与 3D 微缩棋子工坊出货后装入。"
+    },
+    {
+      id: "SPRINT-P14",
+      session: "godot_core",
+      priority: "P1",
+      status: "todo",
+      title: "Sprint P14 商业发行级终装：苍翼级聚光灯选人舞台 + 暗调沙龙全套 UI + VFX 特效与音效二期",
+      summary: "落地多舞台聚光灯选人页（预览都市立绘+3D棋子入场，二次点击切奇幻立绘+打勾，预留联机 Steam 席位）；全套背包/线索/战报/设置升维暗调轻奢沙龙风并补按 T 锁定嵌套词条；接入战斗 3D VFX、Boss/结局过场动画与拖牌悬停/分类打击音效二期。",
+      deliverable: "待排期（V2-10 / V2-11 / V2-12 / V2-13 / #6 / #14B）",
+      updated: "2026-12-07",
+      nextStep: "完成后导出正式卖相 Demo .exe 启动门禁 2 朋友盲测。"
+    },
+    {
+      id: "BLENDER-BATCH6",
+      session: "lab_3d",
+      priority: "P0",
+      status: "in_progress",
+      title: "Blender Batch 6A + 6B：桌面 7 件小物件高精度重构 + 两幕桌游拼图板块地块与精细建筑",
+      summary: "采用 Batch 5C 同款 Poly Haven CC0 + Sketchfab CC-BY 工业管线，彻底替换 Batch 1 粗制桌面 7 小件，并打造 7×5 林间商道与 9×6 税务金库两套实体厚包边拼图板块无缝地貌大底盘及高精度微缩建筑，输出完整商用版权台账。",
+      deliverable: "待验收（D:\\AI\\TableFlip_3D_Lab\\blender_props\\）",
+      updated: "2026-12-07",
+      nextStep: "指令已签发，交付后接入 Sprint P13。"
+    },
+    {
+      id: "ART-05A",
+      session: "art_2d",
+      priority: "P0",
+      status: "in_progress",
+      title: "Colab Krea2 ART-05A 零 Emoji 首批 49 枚图标与卡面插画（16 武器 + 9 道具 + 12 公共卡 + 12 烫金徽章）",
+      summary: "彻底清退系统 Emoji 与简陋占位图标：37 张大中图（武器/道具/公共手牌）走 Krea2 配方 V 望月全彩平涂；12 枚 16–32px 小图标（AP/移动/护甲/状态/背包/线索/设置）走 Krea2 深底烫金浮雕徽章，输出标准化 JSON 清单。",
+      deliverable: "待验收（D:\\AI\\TableFlip_3D_Lab\\art_icons_cards\\）",
+      updated: "2026-12-07",
+      nextStep: "指令已签发，产出后分批接入 Sprint P11 / P12 / P14。"
+    },
+    // --- Godot 工程会话（历史已完成） ---
     {
       id: "SPRINT-P10B",
       session: "godot_core",
