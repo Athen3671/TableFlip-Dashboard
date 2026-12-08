@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "77f9d37",
-    lastUpdated: "2026-12-08 17:25",
+    lastUpdated: "2026-12-08 19:50",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -116,12 +116,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "ART-05B",
       session: "art_2d",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Colab Krea2 ART-05B 补齐剩余 10 张专属/稀有手牌卡面 + 18 件 8 部位防具饰品图标 + 6 枚空槽烫金底纹（共 34 枚）",
-      summary: "复用 ART-05A 已封版望月二分赛璐璐基线与矢量烫金规范：补全全牌库最后 10 张卡面（HER_L1~Q2、RARE_01~04）实现全牌库 100% 满图零占位；提前产齐头/胸/腿/鞋/饰品 18 件装备图与 6 枚装备空槽烫金徽标，供 Sprint P12 8 部位装备系统直接调用。",
-      deliverable: "待验收（D:\\AI\\TableFlip_3D_Lab\\art_icons_cards_b\\）",
+      summary: "已独立审计全项封神 PASS：34/34 精确文件名与分辨率校验 0 错误，主仓 0 触碰；B1 最后 10 张专属/稀有卡面幽默叙事与主角客串极度惊艳（全牌库 100% 满图达成！），B2 18 枚头/胸/腿/鞋/饰品与 ART-05A 兵器库 100% 同笔触槽底，B3 6 枚空槽烫金底纹锐利清晰（累计 49+34=83 枚商业 2D 图标/卡面全员满编！）。",
+      deliverable: "34/34 PNG PASS · 3 张总览拼图 + manifest_art05b.json（累计 83/83 满编）",
       updated: "2026-12-08",
-      nextStep: "指令已签发，直接发给 ART-05A 同款 Krea2 会话无缝续跑。"
+      nextStep: "可立即派发 Godot 主程执行 Sprint P12A（全 34 枚入库实现 100% 满图 + 博德3式 8 部位装备纸娃娃实装）！"
     },
     {
       id: "SPRINT-P11C",
