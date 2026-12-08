@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "77f9d37",
-    lastUpdated: "2026-12-08 20:02",
+    lastUpdated: "2026-12-08 20:25",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -105,12 +105,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "REV-09",
       session: "art_2d",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "返修单 REV-09：1:1 深查抓出 4 张 AI 瑕疵卡面定点重出（HER_L1 / HER_C2 / PUB_01 / PUB_02）",
-      summary: "总指挥 1:1 复核抓出真实瑕疵打回重出：HER_L1（顾哲黑手套畸形+迷你屏风）、PUB_01（D20 印出 21/反S/00 乱码）、PUB_02（4 指畸形+三面重复 2）、HER_C2（左手叉指+蜘蛛网屏风世界观串台）；其余 79 枚不动，交付 1:1 原尺寸 2×2 复检拼图。",
-      deliverable: "待复检（4 张原尺寸重出 + preview_rework_4cards.png）",
+      summary: "已逐张 1:1 放大核验 PASS：PUB_01 消除 21/00 乱码；PUB_02 补齐陈默 5 指并清理重复 2；HER_C2 替换为深胡桃木烫金 D20 三折屏风、5 指正常且红骰零乱码；HER_L1 修复顾哲手套畸形与屏风比例（轻观察：背景改为纯米灰略素，无硬伤）。主仓 0 触碰。",
+      deliverable: "4/4 1:1 原图复检 PASS · preview_rework_4cards.png",
       updated: "2026-12-08",
-      nextStep: "指令已签发，1:1 逐指/逐面验过后再装入主仓。"
+      nextStep: "83 枚 2D 图标/卡面全部完成 1:1 核验，待 REV-10 完成后随 P12A 一起装入主仓。"
     },
     {
       id: "REV-10",
