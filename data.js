@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "9464d73",
-    lastUpdated: "2026-12-08 22:32",
+    latestCommit: "5ec6214",
+    lastUpdated: "2026-12-08 23:00",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 120/120",
-      sub: "check_repo 全绿 · REV-11 高清对齐立绘与暗调营地通过",
+      value: "6/6 · 124/124",
+      sub: "check_repo 全绿 · Sprint P12A 全 83 图与 8 部位装备通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "126 个 .gd 全部守线（9 警戒文件 0 膨胀）",
+      sub: "129 个 .gd 全部守线（9 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P12A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P12A：全量 83 枚 2D 美术满图入库 + 博德 3 式 8 部位装备系统（V2-15）+ 营地/纸娃娃微瑕收口",
+      summary: "独立复核 PASS（5ec6214，check_repo 6/6，Godot 124/124，129 个 .gd 全 ≤400，9 警戒文件 0 净增）：4 张 REV-09 v2 卡面 MD5 一致覆写/入库，全牌库 70/70 卡 100% 满图；新增 data/armor_gear.json（18 件防具/饰品 + 3 件注卡稀有饰品）与纯核心 armor_gear_service.gd(281行)，完整接入 AC/HP/四维/棋盘移动力、注卡与存档往返；纸娃娃升级 8 部位 + 空槽烫金底纹 + 无白边高清立绘；营地顶栏透明头像与中文化删牌按钮生效。非阻挡观察：纸娃娃选中已穿戴槽时底部左右对比卡内容重复；战斗左下角当前行动英雄小头像仍沿用旧白底小图。",
+      deliverable: "commit 5ec6214 · 124/124 PASS · 83/83 2D 资产 + 8 部位装备 + 3 张实机图验过",
+      updated: "2026-12-08",
+      nextStep: "可随时实机体验 8 部位换装与满图三翼牌桌；后续可按节奏推进 V2-08（3 人小队自由探索）或 V2-12/14B（3D 战斗 VFX 与过场）。"
+    },
     {
       id: "SPRINT-P14A",
       session: "godot_core",
@@ -190,15 +201,15 @@ window.TABLEFLIP_DASHBOARD = {
       nextStep: "可随时实机爽玩 5ebf22e！等 Blender Batch 6A/6B 与 Colab Krea2 ART-05A 交付后顺滑接入，或继续推进 P12/P13。"
     },
     {
-      id: "SPRINT-P12",
+      id: "SPRINT-P12B",
       session: "godot_core",
       priority: "P0",
       status: "todo",
-      title: "Sprint P12 深度玩法重构（含原 P5）：博德3式 8 部位装备 + 劝降机制牌与外交流派 + F11命名/F12卡组重设计",
-      summary: "升级为头/胸/腿/鞋/主手/副手/饰品1/饰品2 共 8 部位装备系统（主副手定左武器牌、稀有件/饰品附被动或专属牌）；移除通用劝降，实装 Boss 每回合随机塞角色性格衍生机制牌（留手受罚）与可选外交话术卡组流派，并完成全游戏命名审校。",
-      deliverable: "待排期（V2-03 / V2-15 / F11 / F12）",
-      updated: "2026-12-07",
-      nextStep: "紧随 Sprint P11 之后启动。"
+      title: "Sprint P12B（节假日整块时间共创，原 P5）：劝降机制牌与外交流派（V2-03）+ F11命名/F12卡组重设计",
+      summary: "8 部位装备已由 Sprint P12A 独立落地；本单聚焦需开发者深度拍板的玩法机制：移除通用劝降，实装 Boss 每回合塞入角色性格衍生机制牌（留手受罚）与可选外交话术流派，并完成全游戏命名审校与卡组重设计。",
+      deliverable: "待节假日共创（V2-03 / F11 / F12）",
+      updated: "2026-12-08",
+      nextStep: "预留给开发者整块空闲时间拍板共创。"
     },
     {
       id: "SPRINT-P13",
@@ -853,6 +864,13 @@ window.TABLEFLIP_DASHBOARD = {
 
   history: [
     {
+      date: "2026-12-08 23:00",
+      session: "godot_core",
+      commit: "5ec6214",
+      title: "Sprint P12A 独立审计 PASS — 83/83 枚 2D 美术满图入库 + 博德 3 式 8 部位装备系统 + 营地微瑕收口（124/124）",
+      detail: "覆写 REV-09 v2 卡面 PUB_01/PUB_02 并导入全套 ART-05B 34 枚（全牌库 70/70 卡 100% 满图）；新增 data/armor_gear.json 与纯核心 armor_gear_service.gd(281行) 落地 8 部位穿脱、AC/HP/四维/棋盘移动力联动、3 件稀有饰品自动注卡与存档往返；升级暗调 8 部位纸娃娃与 3 张 Vulkan 实机图验过；check_repo 6/6 PASS，Godot 124/124 PASS，129 个 .gd 全 ≤400，9 警戒文件 0 净增。"
+    },
+    {
       date: "2026-12-08 22:32",
       session: "godot_core",
       commit: "9464d73",
@@ -1266,19 +1284,19 @@ window.TABLEFLIP_DASHBOARD = {
       name: "无头核心断言与 500 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "120/120 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
+      note: "124/124 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
     },
     {
-      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 选人）",
+      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 8 部位）",
       status: "pass",
-      progress: 82,
-      note: "P11/P11B/P11C/P14A/REV-10/REV-11 与 83 枚 2D 资产已验；待 P12A(8部位+满图)、V2-09/08、P12B"
+      progress: 88,
+      note: "全 83 枚 2D 资产、8 部位装备、暗调沙龙 UI 与聚光灯选人已完成；待 V2-08 自由探索 / V2-12 VFX / P12B 玩法共创"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "126 个 .gd 最大 396 行，9 警戒文件 0 膨胀，严格守线"
+      note: "129 个 .gd 最大 396 行，9 警戒文件 0 膨胀，严格守线"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
