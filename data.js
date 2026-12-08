@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "9807578",
-    lastUpdated: "2026-12-08 20:32",
+    latestCommit: "9464d73",
+    lastUpdated: "2026-12-08 22:32",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 118/118",
-      sub: "check_repo 全绿 · REV-10 补拍四图与 Emoji 清扫通过",
+      value: "6/6 · 120/120",
+      sub: "check_repo 全绿 · REV-11 高清对齐立绘与暗调营地通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "125 个 .gd 全部守线（9 警戒文件 0 膨胀）",
+      sub: "126 个 .gd 全部守线（9 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -102,15 +102,26 @@ window.TABLEFLIP_DASHBOARD = {
       nextStep: "立即派发 Sprint P14A-2 专项将选人舞台升级为无框剧场聚光灯 + 明亮都市/奇幻变身大立绘 + 紧凑肖像切片角色池！"
     },
     {
+      id: "REV-11",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "返修单 REV-11：14 张 680×1024 高清归一化透明立绘 + 选人高度零漂移 + 营地/事件暗调统一",
+      summary: "独立复核 PASS（9464d73，check_repo 6/6，Godot 120/120，126 个 .gd 全 ≤400，9 警戒文件 0 净增）：14 张 680×1024 RGBA 立绘实测脚底齐平 95.6%–95.8%、身高 86.8%–87.0%；stage_spotlight_fx 瘦身 381→260 行；stage_slot_card 清理重叠 Tween 并锁脚心轴心，选人都市清晰度与奇幻齐平度显著改善；营地/事件转暗调沙龙风，终局改用无白边奇幻图。遗留微瑕（非阻挡）：营地页顶部 3 人切页仍沿用白底小方头像、删基础牌按钮仍显示原始 ID（BAS_01/BAS_02），留待 Sprint P12A 顺手清理。",
+      deliverable: "commit 9464d73 · 120/120 PASS · 14 张 HD RGBA 立绘 + 3 张实机图验过",
+      updated: "2026-12-08",
+      nextStep: "可立即启动 Sprint P12A（导入 ART-05B 34 枚 + 覆盖 REV-09 v2 4 卡实现 100% 满图 + 8 部位装备系统）。"
+    },
+    {
       id: "REV-09",
       session: "art_2d",
       priority: "P0",
-      status: "in_progress",
-      title: "返修单 REV-09（已打回重开）：4 张卡面人设偏离、反手解剖错误与叙事构图重构",
-      summary: "用户复核一针见血打回：PUB_02 左臂接右手彻底画反且骰子变无字星芒球；HER_L1 林知夏/顾哲人设严重偏离官设且毫无递薯片互动；PUB_01 周围面全抹白板像半成品；HER_C2 姜炽偏人设且构图生硬。待用户拍板是否改走「桌面道具/喜剧隐喻构图（彻底避开无角色 LoRA 导致的 OOC 与手部翻车）」。",
-      deliverable: "已打回重做（待拍板构图策略）",
+      status: "done",
+      title: "返修单 REV-09 v2（方案 A 静物喜剧构图）：4 张重绘卡面 1:1 复核通过",
+      summary: "独立 1:1 逐张复核 PASS：PUB_01（桌角滚落红 1 配 7/13/19）、PUB_02（黄铜镊子撬金 20 配 2/8/14）、HER_L1（暖光木碗薯片小猫便利贴与白瓷茶杯）、HER_C2（反叛涂鸦王冠贴纸 DM 屏风配红金 20）均零人脸零人手、无 OOC 与解剖穿帮，主骰二十面体拓扑正确。非阻挡微瑕：HER_C2 最右侧远景配角小骰侧面数字略模糊，实机缩略卡面尺寸下基本不可见。全套 83/83 2D 资产现已全部验完。",
+      deliverable: "4/4 768×512 PNG 1:1 PASS · 主仓 0 触碰（累计 83/83 验毕）",
       updated: "2026-12-08",
-      nextStep: "待用户确认走方案 A（道具/静物叙事，零 OOC）或方案 B（锁官设参考图生图重绘）。"
+      nextStep: "随 Sprint P12A 一并覆写装入主仓（替换旧版 PUB_01/PUB_02 并导入全套 ART-05B）。"
     },
     {
       id: "REV-10",
@@ -842,6 +853,27 @@ window.TABLEFLIP_DASHBOARD = {
 
   history: [
     {
+      date: "2026-12-08 22:32",
+      session: "godot_core",
+      commit: "9464d73",
+      title: "REV-11 独立审计 PASS — 14 张 680×1024 高清归一化透明立绘 + 选人零漂移 + 暗调营地/事件（120/120）",
+      detail: "离线生成全部 14 张 680×1024 RGBA 归一化立绘（脚底齐平 95.6%–95.8%，身高 86.8%–87.0%），stage_spotlight_fx 从 381 行瘦身至 260 行，stage_slot_card 根治连点切人高度漂移，底栏切片改用高清头肩裁切，营地/事件切换暗调沙龙风，终局改用无白边奇幻图；check_repo 6/6 PASS，Godot 120/120 PASS，9 警戒文件 0 净增。非阻挡微瑕：营地顶栏 3 人小方头像仍带白底、删基础牌按钮仍显原始 ID。"
+    },
+    {
+      date: "2026-12-08 22:25",
+      session: "art_2d",
+      commit: "REV-09 v2 PASS",
+      title: "REV-09 v2（方案 A 静物/道具喜剧构图）4 张返工卡面 1:1 独立复核 PASS（83/83 2D 资产全检毕）",
+      detail: "PUB_01、PUB_02、HER_L1、HER_C2 改走全静物桌面道具叙事（零人脸零人手，根除 OOC 与手部解剖错误），主 D20 面片数字与相邻拓扑 1:1 核验通过（仅 HER_C2 远景右小骰侧面字迹略糊，卡面尺寸下无影响）；主仓零触碰，已就绪随 Sprint P12A 统一导入。"
+    },
+    {
+      date: "2026-12-08 20:32",
+      session: "godot_core",
+      commit: "9807578",
+      title: "REV-10 独立审计 PASS — 十大高频脚本清零系统 Emoji + 浅色衣物防破洞 + 补拍 4 面板实机图（118/118）",
+      detail: "清扫 10 份高频玩家面板脚本的高危 Emoji，重构选人抠底防止林知夏/周凛/陈默白衣穿洞并支持分帧预热，补齐线索本/终局卡/设置鸣谢与三浅衣选人 4 张实机图核验；check_repo 6/6 PASS，Godot 118/118 PASS。"
+    },
+    {
       date: "2026-12-07 19:30",
       session: "godot_core",
       commit: "5534d6c",
@@ -1118,6 +1150,36 @@ window.TABLEFLIP_DASHBOARD = {
 
   revisions: [
     {
+      id: "REV-11",
+      date: "2026-12-08",
+      session: "godot_core",
+      severity: "实机体验治本修复",
+      title: "选人都市立绘发糊 + 奇幻态高度不齐/飘出屏外 + 营地/事件旧米白底色统一",
+      problem: "实机点选发现选人页都市态立绘来自 256×256 头像放大发糊，切奇幻态时因未清理重叠 Tween、未归零像素偏移与源图高宽未归一化导致角色上下漂移甚至贴顶出屏；且营地/事件面板仍保留旧米白风格。",
+      process: "离线将 14 张角色立绘统一重处理为 680×1024 无白边透明 PNG（身高 86.8%–87.0%、脚底 95.6%–95.8% 齐平）；stage_spotlight_fx 删去逐像素运行期 BFS 瘦身至 260 行；stage_slot_card 每次刷新 kill 旧 Tween 并归零布局偏移、锁定脚心缩放轴；同步把营地/事件转暗调沙龙风、终局切无白边奇幻图。",
+      outcome: "commit 9464d73 独立复核 PASS（120/120，3 张实机图确认清晰度、脚底齐平与暗调营地均达标）；遗留 2 处小细节（营地 3 切页白底小头像、删基础牌显示 BAS_01/02 ID）记入后续顺手清理。"
+    },
+    {
+      id: "REV-10",
+      date: "2026-12-08",
+      session: "godot_core",
+      severity: "质量复核补缺",
+      title: "清零 10 份高频界面脚本残留 Emoji + 选人白衣防穿洞 + 补齐 P14A 未拍面板验图",
+      problem: "冷静复查发现 P14A 仍有 3 个暗调面板未截实机图、多份高频视图脚本残留高危系统 Emoji、选人运行期抠底在浅色衣物角色上存在破洞与首帧卡顿风险。",
+      process: "清扫 10 份高频视图脚本替换 Emoji 为简洁中文标签，补拍 4 张 Vulkan 实机图并新增 2 条回归断言。",
+      outcome: "commit 9807578 复核 PASS（118/118），并如实暴露出营地/事件旧底色与立绘轮廓问题，顺滑流转至 REV-11 治本。"
+    },
+    {
+      id: "REV-09",
+      date: "2026-12-08",
+      session: "art_2d",
+      severity: "2 轮美术返修",
+      title: "4 张卡牌插画（PUB_01/PUB_02/HER_L1/HER_C2）人设偏离与反手翻车 → 改走方案 A 静物道具构图",
+      problem: "原图存在畸形手套/骰子错数字；v1 返修仍因无角色 LoRA 导致林知夏/顾哲/姜炽严重 OOC 且 PUB_02 左臂接右手画反，被用户直接打回。",
+      process: "果断放弃硬画 OC 正脸与人手特写，切换方案 A（纯桌游静物/道具喜剧构图）+ 1152×768 原图透视单应映射校准标准 D20 相邻面拓扑，1:1 逐张复核原图。",
+      outcome: "v2 全部 4 张 1:1 独立复核 PASS（零人脸零人手零 OOC，D20 拓扑正确；仅 HER_C2 远景右小骰侧字略糊无碍展示），83/83 2D 资产全量验毕。"
+    },
+    {
       id: "REV-08",
       date: "2026-12-07",
       session: "lab_3d",
@@ -1204,19 +1266,19 @@ window.TABLEFLIP_DASHBOARD = {
       name: "无头核心断言与 500 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "56/56 PASSED（含 100 局完整第 1 幕压测 62% 通关），check_repo.py 6/6 PASS"
+      note: "120/120 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
     },
     {
-      name: "一平米样板间与完整一幕闭环（4 节点 / 奇遇 / 营地 / Boss）",
+      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 选人）",
       status: "pass",
-      progress: 96,
-      note: "4 节点完整闭环已通关验收，仅余 #4C-2 标题页、正式 Boss 立牌与 .exe 导出"
+      progress: 82,
+      note: "P11/P11B/P11C/P14A/REV-10/REV-11 与 83 枚 2D 资产已验；待 P12A(8部位+满图)、V2-09/08、P12B"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "46 个 .gd 最大 394 行，严格守线"
+      note: "126 个 .gd 最大 396 行，9 警戒文件 0 膨胀，严格守线"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
@@ -1228,17 +1290,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   balance: {
     groups: [
-      { label: "A 组（禁牌纯棋盘）", rate: 7.0, target: "3–15%", color: "#8E847C" },
-      { label: "B 组（普通玩家）", rate: 34.0, target: "30–55%", color: "#3E5C76" },
-      { label: "C 组（老手单场策略）", rate: 79.0, target: "55–80%", color: "#3E6B4F" },
-      { label: "7 选 3 随机混搭（100 局）", rate: 36.0, target: "稳健无崩溃", color: "#B8862D" },
-      { label: "完整第 1 幕 4 节点（100 局老手）", rate: 62.0, target: "45–75%", color: "#644A7E" }
+      { label: "A 组（禁牌纯棋盘）", rate: 13.0, target: "3–15%", color: "#8E847C" },
+      { label: "B 组（普通玩家）", rate: 53.0, target: "30–55%", color: "#3E5C76" },
+      { label: "C 组（老手单场策略）", rate: 71.0, target: "55–80%", color: "#3E6B4F" },
+      { label: "7 选 3 随机混搭（100 局）", rate: 40.0, target: "稳健无崩溃", color: "#B8862D" },
+      { label: "完整第 1 幕 4 节点（100 局老手）", rate: 65.0, target: "45–75%", color: "#644A7E" }
     ],
     cRoutes: [
-      { label: "硬打清场", count: 22, color: "#A44A3F" },
-      { label: "滚木机关", count: 30, color: "#B8862D" },
-      { label: "嘴炮劝降", count: 27, color: "#3E6B4F" },
-      { label: "团灭翻车", count: 21, color: "#6E6560" }
+      { label: "硬打清场", count: 18, color: "#A44A3F" },
+      { label: "滚木机关", count: 29, color: "#B8862D" },
+      { label: "嘴炮劝降", count: 24, color: "#3E6B4F" },
+      { label: "团灭翻车", count: 29, color: "#6E6560" }
     ]
   },
 
