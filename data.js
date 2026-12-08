@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "11cddb1",
-    lastUpdated: "2026-12-08 11:25",
+    latestCommit: "c51cab9",
+    lastUpdated: "2026-12-08 11:38",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 109/109",
-      sub: "check_repo 全绿 · 42/42 高精 PBR GLB 满编！",
+      value: "6/6 · 113/113",
+      sub: "check_repo 全绿 · 42 GLB + 49 真卡图零 Emoji！",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "115 个 .gd 全部守线（9 警戒文件 0 膨胀）",
+      sub: "117 个 .gd 全部守线（9 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P11C",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P11C ART-05A 全 49 枚正式卡面/武器/道具/烫金徽章装入 + 战斗界面零 Emoji + 长标题防截字",
+      summary: "已独立审计全项 PASS：49 枚 ART-05A 正式 PNG 无损入库（12 卡面 + 37 武器/道具/B组烫金徽章），新建 art_icon_registry.gd(157行) 统一缓存映射并让全部 32 张武器战技牌自动继承父武器高精图；三翼真牌、右上角深底烫金栏、拖拽预测浮签、移动确认与纸娃娃背包全面清退 Emoji 并修复长标题截字；9 警戒文件 0 净增，117 .gd 均 ≤400 行，113/113 PASS，2 张 Vulkan 实机图已达 Steam 商业卖相！",
+      deliverable: "commit c51cab9 · 113/113 PASS · 49 枚正式卡图与徽章满编",
+      updated: "2026-12-08",
+      nextStep: "P11A/B/C 三连冲刺全部绿灯！下一棒可开「苍翼聚光灯选人 + 暗调沙龙商业 UI」或「3D 微缩棋子工坊」。"
+    },
     {
       id: "SPRINT-P11B",
       session: "godot_core",
