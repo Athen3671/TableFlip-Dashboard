@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "c51cab9",
-    lastUpdated: "2026-12-08 11:38",
+    lastUpdated: "2026-12-08 14:55",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -90,6 +90,28 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P14A",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P14A 商业发行级 UI 重塑：苍翼级聚光灯选人舞台（V2-10）+ 暗调沙龙核心面板（V2-13）+ 按 T 锁定嵌套词条（#6）",
+      summary: "并行视觉冲刺：重塑 3 舞台聚光灯选人页（底部全角色池 + 顶部流动倒计时细条 + 预留联机 Steam 头像/名槽位 + 单击预览都市立绘与舞台入场形象 + 双击锁定华丽切奇幻态并打勾）；将背包角色页、线索本、终局战报与设置页全面升维暗调轻奢沙龙风（深墨磨砂+烫金细线+零 Emoji）；落地博德 3 式按 T 钉住嵌套词条浮窗。",
+      deliverable: "待验收（V2-10 / V2-13 / #6）",
+      updated: "2026-12-08",
+      nextStep: "指令已签发，启动 Godot 主程施工，严守 9 个警戒文件 0 净增。"
+    },
+    {
+      id: "ART-05B",
+      session: "art_2d",
+      priority: "P0",
+      status: "in_progress",
+      title: "Colab Krea2 ART-05B 补齐剩余 10 张专属/稀有手牌卡面 + 18 件 8 部位防具饰品图标 + 6 枚空槽烫金底纹（共 34 枚）",
+      summary: "复用 ART-05A 已封版望月二分赛璐璐基线与矢量烫金规范：补全全牌库最后 10 张卡面（HER_L1~Q2、RARE_01~04）实现全牌库 100% 满图零占位；提前产齐头/胸/腿/鞋/饰品 18 件装备图与 6 枚装备空槽烫金徽标，供 Sprint P12 8 部位装备系统直接调用。",
+      deliverable: "待验收（D:\\AI\\TableFlip_3D_Lab\\art_icons_cards_b\\）",
+      updated: "2026-12-08",
+      nextStep: "指令已签发，直接发给 ART-05A 同款 Krea2 会话无缝续跑。"
+    },
     {
       id: "SPRINT-P11C",
       session: "godot_core",
