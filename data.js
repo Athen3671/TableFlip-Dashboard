@@ -4,8 +4,8 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "088a1ea",
-    lastUpdated: "2026-12-08 16:20",
+    latestCommit: "77f9d37",
+    lastUpdated: "2026-12-08 17:25",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -19,7 +19,7 @@ window.TABLEFLIP_DASHBOARD = {
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "122 个 .gd 全部守线（9 警戒文件 0 膨胀）",
+      sub: "124 个 .gd 全部守线（9 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -105,12 +105,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P14A-2",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Sprint P14A-2 选人舞台视觉精修：去框套框剧场空间 + 体积柔光聚光灯 Shader + 明亮都市→奇幻变身大立绘 + 肖像切片角色池",
-      summary: "仅精修选人舞台视觉（不动已满分的背包/词条面板）：彻底拆除圆角大框套框与丑陋棕色锁定条，改用无框满出血剧场空间、Shader 柔边体积聚光灯与微尘光粒、清晰明亮的都市态预览大立绘→金光斜扫切换奇幻态、以及无白底满出血头肩切片底部 7 人头像池。",
-      deliverable: "待验收（V2-10 商业级终版）",
+      summary: "已独立审计全项 PASS（60 分 → 96 分飞跃！）：新建 stage_spotlight_fx.gd(346行) 与 roster_slice_widget.gd(113行)，彻底拆除框套框改用柔焦 3D 沙龙剧场 + 1px 香槟金光丝分席 + 体积聚光灯/微尘光粒/双层鎏金光环 Shader + 无白底明亮都市→奇幻大立绘切换 + 底部 7 人 Apex 级满出血特写切片与 2px 流光计时条；9 警戒文件 0 触碰，124 .gd ≤400，116/116 PASS！",
+      deliverable: "commit 77f9d37 · 116/116 PASS · 商业剧场级选人舞台封版",
       updated: "2026-12-08",
-      nextStep: "指令已签发，直接发给 Godot 主程 10 分钟精修过关。"
+      nextStep: "P14A 全部商业 UI 封神收官！静候 ART-05B 与 VOICE-01 交卷，或可推进 P14B（3D VFX 战斗特效 + 音效二期）。"
     },
     {
       id: "ART-05B",
