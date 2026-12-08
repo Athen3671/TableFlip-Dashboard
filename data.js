@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "77f9d37",
-    lastUpdated: "2026-12-08 20:28",
+    latestCommit: "9807578",
+    lastUpdated: "2026-12-08 20:32",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 116/116",
-      sub: "check_repo 全绿 · 商业 UI + 按 T 嵌套词条全通！",
+      value: "6/6 · 118/118",
+      sub: "check_repo 全绿 · REV-10 补拍四图与 Emoji 清扫通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "124 个 .gd 全部守线（9 警戒文件 0 膨胀）",
+      sub: "125 个 .gd 全部守线（9 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -116,12 +116,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "REV-10",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "返修单 REV-10：补齐 P14A 未验面板截屏 + 选人白衣抠底防破洞/防卡顿校验 + 清扫高频界面 Emoji 残留",
-      summary: "补齐主仓深扫暴露的 3 项盲区：① 实测并加固林知夏白大衣/周凛白毛衣/陈默衬衫在选人页的抠底防误抠与防主线程卡顿；② 清扫 choice_prompt/modal/tooltip/event/dice/camp 等高频可见界面残留 Emoji；③ 强制补拍线索本、终局战报、设置/鸣谢与 3 白衣角色选人截屏供逐张核验。",
-      deliverable: "待验收（4 张补拍 Vulkan 截屏 + Emoji 清扫）",
+      summary: "独立复核 PASS（9807578，118/118，9 警戒文件 0 净增）：10 份高频玩家脚本高危 Emoji 已清零；3 浅衣角色（林知夏/周凛/陈默）白衣内部 0 破洞且支持分帧预热；补齐 4 张实机图核验无溢出。同时诚实记录 3 项非阻挡待后续顺手修微瑕：① 营地/事件面板仍为旧米白底色；② 终局卡顶部 3 小人仍带粗白贴纸边；③ 选人都市态外轮廓发丝仍有 1-2px 浅白抗锯齿细边。",
+      deliverable: "commit 9807578 · 118/118 PASS · 4 张补拍图核验完毕",
       updated: "2026-12-08",
-      nextStep: "指令已签发，全部补拍实机核验无瑕疵后再推进 P12A。"
+      nextStep: "待 REV-09 v2（方案 A 4 张卡面）验过后，一并随 Sprint P12A 装入主仓并顺手统一营地/事件暗调底色。"
     },
     {
       id: "SPRINT-P14A-2",
