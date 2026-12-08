@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "11cddb1",
-    lastUpdated: "2026-12-07 23:10",
+    lastUpdated: "2026-12-08 11:25",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -160,12 +160,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "ART-05A",
       session: "art_2d",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Colab Krea2 ART-05A 零 Emoji 首批 49 枚图标与卡面插画（16 武器 + 9 道具 + 12 公共卡 + 12 烫金徽章）",
-      summary: "彻底清退系统 Emoji 与简陋占位图标：37 张大中图（武器/道具/公共手牌）走 Krea2 配方 V 望月全彩平涂；12 枚 16–32px 小图标（AP/移动/护甲/状态/背包/线索/设置）走 Krea2 深底烫金浮雕徽章，输出标准化 JSON 清单。",
-      deliverable: "待验收（D:\\AI\\TableFlip_3D_Lab\\art_icons_cards\\）",
-      updated: "2026-12-07",
-      nextStep: "指令已签发，产出后分批接入 Sprint P11 / P12 / P14。"
+      summary: "已独立审计全项 PASS：49/49 精确文件名与尺寸校验 0 错误，主仓 0 触碰；A1 16 武器与 A2 9 道具望月强轮廓二分赛璐璐极度统一，A3 12 卡面更惊喜客串 1:1 官方主角团与罗宾猫，B 组 12 枚深底烫金徽章 24px 实尺寸极清晰；已具备无损装入主仓条件！",
+      deliverable: "49/49 PNG PASS · 4 张总览拼图 + manifest_art05a.json",
+      updated: "2026-12-08",
+      nextStep: "立即派发 Godot 主程 Sprint P11C 无损接入全 49 枚正式图并全面清退界面 Emoji！"
     },
     {
       id: "VOICE-01",
