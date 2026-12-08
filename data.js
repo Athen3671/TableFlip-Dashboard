@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "77f9d37",
-    lastUpdated: "2026-12-08 20:25",
+    lastUpdated: "2026-12-08 20:28",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -105,12 +105,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "REV-09",
       session: "art_2d",
       priority: "P0",
-      status: "done",
-      title: "返修单 REV-09：1:1 深查抓出 4 张 AI 瑕疵卡面定点重出（HER_L1 / HER_C2 / PUB_01 / PUB_02）",
-      summary: "已逐张 1:1 放大核验 PASS：PUB_01 消除 21/00 乱码；PUB_02 补齐陈默 5 指并清理重复 2；HER_C2 替换为深胡桃木烫金 D20 三折屏风、5 指正常且红骰零乱码；HER_L1 修复顾哲手套畸形与屏风比例（轻观察：背景改为纯米灰略素，无硬伤）。主仓 0 触碰。",
-      deliverable: "4/4 1:1 原图复检 PASS · preview_rework_4cards.png",
+      status: "in_progress",
+      title: "返修单 REV-09（已打回重开）：4 张卡面人设偏离、反手解剖错误与叙事构图重构",
+      summary: "用户复核一针见血打回：PUB_02 左臂接右手彻底画反且骰子变无字星芒球；HER_L1 林知夏/顾哲人设严重偏离官设且毫无递薯片互动；PUB_01 周围面全抹白板像半成品；HER_C2 姜炽偏人设且构图生硬。待用户拍板是否改走「桌面道具/喜剧隐喻构图（彻底避开无角色 LoRA 导致的 OOC 与手部翻车）」。",
+      deliverable: "已打回重做（待拍板构图策略）",
       updated: "2026-12-08",
-      nextStep: "83 枚 2D 图标/卡面全部完成 1:1 核验，待 REV-10 完成后随 P12A 一起装入主仓。"
+      nextStep: "待用户确认走方案 A（道具/静物叙事，零 OOC）或方案 B（锁官设参考图生图重绘）。"
     },
     {
       id: "REV-10",
