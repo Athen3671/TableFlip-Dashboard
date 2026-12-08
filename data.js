@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
     latestCommit: "77f9d37",
-    lastUpdated: "2026-12-08 19:50",
+    lastUpdated: "2026-12-08 20:02",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -100,6 +100,28 @@ window.TABLEFLIP_DASHBOARD = {
       deliverable: "commit 088a1ea · 116/116 PASS · 背包/词条 9.5 分 / 选人转 P14A-2 精修",
       updated: "2026-12-08",
       nextStep: "立即派发 Sprint P14A-2 专项将选人舞台升级为无框剧场聚光灯 + 明亮都市/奇幻变身大立绘 + 紧凑肖像切片角色池！"
+    },
+    {
+      id: "REV-09",
+      session: "art_2d",
+      priority: "P0",
+      status: "in_progress",
+      title: "返修单 REV-09：1:1 深查抓出 4 张 AI 瑕疵卡面定点重出（HER_L1 / HER_C2 / PUB_01 / PUB_02）",
+      summary: "总指挥 1:1 复核抓出真实瑕疵打回重出：HER_L1（顾哲黑手套畸形+迷你屏风）、PUB_01（D20 印出 21/反S/00 乱码）、PUB_02（4 指畸形+三面重复 2）、HER_C2（左手叉指+蜘蛛网屏风世界观串台）；其余 79 枚不动，交付 1:1 原尺寸 2×2 复检拼图。",
+      deliverable: "待复检（4 张原尺寸重出 + preview_rework_4cards.png）",
+      updated: "2026-12-08",
+      nextStep: "指令已签发，1:1 逐指/逐面验过后再装入主仓。"
+    },
+    {
+      id: "REV-10",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "返修单 REV-10：补齐 P14A 未验面板截屏 + 选人白衣抠底防破洞/防卡顿校验 + 清扫高频界面 Emoji 残留",
+      summary: "补齐主仓深扫暴露的 3 项盲区：① 实测并加固林知夏白大衣/周凛白毛衣/陈默衬衫在选人页的抠底防误抠与防主线程卡顿；② 清扫 choice_prompt/modal/tooltip/event/dice/camp 等高频可见界面残留 Emoji；③ 强制补拍线索本、终局战报、设置/鸣谢与 3 白衣角色选人截屏供逐张核验。",
+      deliverable: "待验收（4 张补拍 Vulkan 截屏 + Emoji 清扫）",
+      updated: "2026-12-08",
+      nextStep: "指令已签发，全部补拍实机核验无瑕疵后再推进 P12A。"
     },
     {
       id: "SPRINT-P14A-2",
