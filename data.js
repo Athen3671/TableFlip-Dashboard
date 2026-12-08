@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "c51cab9",
-    lastUpdated: "2026-12-08 14:55",
+    latestCommit: "088a1ea",
+    lastUpdated: "2026-12-08 16:20",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 113/113",
-      sub: "check_repo 全绿 · 42 GLB + 49 真卡图零 Emoji！",
+      value: "6/6 · 116/116",
+      sub: "check_repo 全绿 · 商业 UI + 按 T 嵌套词条全通！",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "117 个 .gd 全部守线（9 警戒文件 0 膨胀）",
+      sub: "122 个 .gd 全部守线（9 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -94,12 +94,23 @@ window.TABLEFLIP_DASHBOARD = {
       id: "SPRINT-P14A",
       session: "godot_core",
       priority: "P0",
-      status: "in_progress",
-      title: "Sprint P14A 商业发行级 UI 重塑：苍翼级聚光灯选人舞台（V2-10）+ 暗调沙龙核心面板（V2-13）+ 按 T 锁定嵌套词条（#6）",
-      summary: "并行视觉冲刺：重塑 3 舞台聚光灯选人页（底部全角色池 + 顶部流动倒计时细条 + 预留联机 Steam 头像/名槽位 + 单击预览都市立绘与舞台入场形象 + 双击锁定华丽切奇幻态并打勾）；将背包角色页、线索本、终局战报与设置页全面升维暗调轻奢沙龙风（深墨磨砂+烫金细线+零 Emoji）；落地博德 3 式按 T 钉住嵌套词条浮窗。",
-      deliverable: "待验收（V2-10 / V2-13 / #6）",
+      status: "done",
+      title: "Sprint P14A 商业发行级 UI 重塑：暗调沙龙 4 大面板（V2-13）+ 按 T 锁定嵌套词条（#6）+ 选人舞台首版",
+      summary: "工程硬门禁全项 PASS（116/116、9 警戒文件 0 净增、122 .gd ≤400）；暗调沙龙角色纸娃娃背包、线索、终局、设置与 L1→L2→L3 博德 3 式按 T 锁定嵌套词条视觉均达 9.5/10 商业大作级！唯选人页首版存在框套框表格感与都市预览态立绘压黑问题，已拆出 Sprint P14A-2 专项美术升级。",
+      deliverable: "commit 088a1ea · 116/116 PASS · 背包/词条 9.5 分 / 选人转 P14A-2 精修",
       updated: "2026-12-08",
-      nextStep: "指令已签发，启动 Godot 主程施工，严守 9 个警戒文件 0 净增。"
+      nextStep: "立即派发 Sprint P14A-2 专项将选人舞台升级为无框剧场聚光灯 + 明亮都市/奇幻变身大立绘 + 紧凑肖像切片角色池！"
+    },
+    {
+      id: "SPRINT-P14A-2",
+      session: "godot_core",
+      priority: "P0",
+      status: "in_progress",
+      title: "Sprint P14A-2 选人舞台视觉精修：去框套框剧场空间 + 体积柔光聚光灯 Shader + 明亮都市→奇幻变身大立绘 + 肖像切片角色池",
+      summary: "仅精修选人舞台视觉（不动已满分的背包/词条面板）：彻底拆除圆角大框套框与丑陋棕色锁定条，改用无框满出血剧场空间、Shader 柔边体积聚光灯与微尘光粒、清晰明亮的都市态预览大立绘→金光斜扫切换奇幻态、以及无白底满出血头肩切片底部 7 人头像池。",
+      deliverable: "待验收（V2-10 商业级终版）",
+      updated: "2026-12-08",
+      nextStep: "指令已签发，直接发给 Godot 主程 10 分钟精修过关。"
     },
     {
       id: "ART-05B",
