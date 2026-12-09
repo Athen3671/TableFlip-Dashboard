@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "d63ee51",
-    lastUpdated: "2026-12-09 11:25",
+    latestCommit: "10bd5b3",
+    lastUpdated: "2026-12-09 14:07",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 128/128",
-      sub: "check_repo 全绿 · Sprint P12C 手感/战术指示/交互语法通过",
+      value: "6/6 · 130/130",
+      sub: "check_repo 全绿 · Sprint P12D 46/46 GLB 哑光沙盘通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "131 个 .gd 全部守线（原 9 警戒文件 0 膨胀，hand_bar_ui 升至 392）",
+      sub: "132 个 .gd 全部守线（10 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P12D",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P12D：无损装入 Blender Batch 7B 全 9 件莫兰迪哑光微缩沙盘（46/46 GLB）+ 棋盘暖顶柔光",
+      summary: "独立复核 PASS（10bd5b3，check_repo 6/6，Godot 130/130，132 个 .gd 全 ≤400，10 警戒文件 0 净增）：无损替换双幕底盘/松树/苔岩并新增岩崖高台、繁花灌木 A/B 与三层丘陵（全仓 46/46 GLB）；森林高台彻底淘汰裸 BoxMesh 换真岩崖、灌木格改刷真花丛、三面布置微缩丘陵围景；stage_lighting_director 新增无阴影暖顶补光（常态明亮通透、暗场预设自动压暗）。2 张 Vulkan 实机图验过（微瑕观察：金库北侧高台仍沿用石阶方台回退，功能无碍）。",
+      deliverable: "commit 10bd5b3 · 130/130 PASS · 46/46 GLB + 2 张实机图验过",
+      updated: "2026-12-09",
+      nextStep: "至此实机试玩提出的 5 大体验与画面痛点已 100% 闭环，下一步可按需推进 Sprint P13（自由探索/3D棋子）或 P14B（3D战斗VFX与过场）。"
+    },
     {
       id: "SPRINT-P12C",
       session: "godot_core",
@@ -238,22 +249,22 @@ window.TABLEFLIP_DASHBOARD = {
       session: "godot_core",
       priority: "P1",
       status: "todo",
-      title: "Sprint P13 3D 微缩棋子换装 + 拼图板块地块接入 + 3 人小队自由探索与 NPC 棋子",
-      summary: "接入 Blender Batch 6A/6B 高精度桌面小物件与拼图板块大底盘；局内全员由 2D 立牌升级为全彩手涂 3D 微缩棋子（miniature_actor.gd）；调查节点升级为 3 人小队点击/WASD 自由漫步，靠近微高亮、徘徊 1.5s 强高亮浮标，补齐场内 NPC 棋子。",
-      deliverable: "待排期（V2-04 / V2-07 / V2-08 / V2-09）",
-      updated: "2026-12-07",
-      nextStep: "等 Blender Batch 6A/6B 与 3D 微缩棋子工坊出货后装入。"
+      title: "Sprint P13 调查节点 3 人小队自由探索与 NPC 棋子（V2-08）+ 局内 3D 微缩棋子换装（V2-09）",
+      summary: "双拼图底盘与 Batch 7B 哑光微缩植被已在 P11B/P12D 落地；本单聚焦：① 调查节点（如橡木酒馆）升级为 3 人小队点击/WASD 自由漫步，靠近微高亮、徘徊 1.5s 强化浮标并补齐 NPC 棋子（可先做 P13A）；② 待 3D 手涂微缩棋子出货后接入 miniature_actor.gd 替换局内 2D 立牌（P13B）。",
+      deliverable: "待排期（P13A: V2-08 自由探索可随时启动 / P13B: V2-09 3D微缩棋子）",
+      updated: "2026-12-09",
+      nextStep: "P13A（3人自由探索+NPC棋子）不依赖外部资产，可随时启动。"
     },
     {
-      id: "SPRINT-P14",
+      id: "SPRINT-P14B",
       session: "godot_core",
       priority: "P1",
       status: "todo",
-      title: "Sprint P14 商业发行级终装：苍翼级聚光灯选人舞台 + 暗调沙龙全套 UI + VFX 特效与音效二期",
-      summary: "落地多舞台聚光灯选人页（预览都市立绘+3D棋子入场，二次点击切奇幻立绘+打勾，预留联机 Steam 席位）；全套背包/线索/战报/设置升维暗调轻奢沙龙风并补按 T 锁定嵌套词条；接入战斗 3D VFX、Boss/结局过场动画与拖牌悬停/分类打击音效二期。",
-      deliverable: "待排期（V2-10 / V2-11 / V2-12 / V2-13 / #6 / #14B）",
-      updated: "2026-12-07",
-      nextStep: "完成后导出正式卖相 Demo .exe 启动门禁 2 朋友盲测。"
+      title: "Sprint P14B 视听演出收官：战斗 3D VFX 特效（V2-12）+ Boss/结局轻量过场（#14B）+ 音效二期（V2-11）",
+      summary: "聚光灯选人舞台、暗调轻奢全套 UI 与按 T 锁定嵌套词条已在 P14A/P14A-2/REV-11 落地；本单补齐最后三项视听演出：近战劈砍/远程投射/火球爆裂/治疗增益 3D 粒子光效、Boss 登场与终局轻量过场动画，以及拖牌悬停循环音/分类武器与法术打击音效二期。",
+      deliverable: "待排期（V2-11 / V2-12 / #14B）",
+      updated: "2026-12-09",
+      nextStep: "可与 P13A 二选一作为下一棒 Godot 工程冲刺。"
     },
     {
       id: "BLENDER-BATCH6",
@@ -422,17 +433,6 @@ window.TABLEFLIP_DASHBOARD = {
       nextStep: "总指挥已独立审计通过，可直接按 F9 验 N1–N7。"
     },
     {
-      id: "SPRINT-P5",
-      session: "writing_audio",
-      priority: "P1",
-      status: "waiting",
-      title: "Sprint P5 全量命名逐个审校 (#11) + 卡组体系重新设计 (#13b) [按需暂缓]",
-      summary: "需要开发者深度参与拍板，按 2026-12-07 安排暂缓至充裕时段共创；当前先由 AI 并行推进战斗动效、封面页与社团房间柔和远景。",
-      deliverable: "《全游戏命名审校表》+ 新版精修卡组数据表",
-      updated: "2026-12-07",
-      nextStep: "待开发者有整块时间时重启共创。"
-    },
-    {
       id: "SPRINT-R4",
       session: "godot_core",
       priority: "P0",
@@ -568,12 +568,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "TASK-4C2",
       session: "godot_core",
       priority: "P1",
-      status: "todo",
-      title: "Task #4C-2（原 Demo 包装）：手账标题页 + 完整晒图战报 + 正式 Boss 立牌 + 导出 .exe",
-      summary: "接入 Boss 正式立牌与标题页/结算战报/Windows .exe 导出（可视 Wave 1–2 重构节奏决定先打包当前版盲测，还是重构后再打包）。",
+      status: "waiting",
+      title: "Demo 打包发测：导出 Windows 试玩包 .exe（供门禁 2 朋友盲测）",
+      summary: "标题页（P7）、纪念战报 PNG（P9）、正式 Boss 立牌（P10A）均已完成；本项仅余最终导出独立 Windows .exe 试玩包，待开发者拍板进入门禁 2 朋友盲测时触发。",
       deliverable: "可发朋友盲测的完整 Windows .exe 试玩包",
-      updated: "2026-12-06",
-      nextStep: "待决定是否先基于 3f1bd6e 出一版轻量内测包，或直接走 Wave 1 重构。"
+      updated: "2026-12-09",
+      nextStep: "等 v2.0 必做视觉/玩法收口并获开发者确认后导出。"
     },
     {
       id: "TASK-4C1",
@@ -885,6 +885,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-09 14:07",
+      session: "godot_core",
+      commit: "10bd5b3",
+      title: "Sprint P12D 独立审计 PASS — 装入 Batch 7B 全 9 件哑光微缩沙盘（46/46 GLB）+ 棋盘暖顶柔光（130/130）",
+      detail: "无损覆写双幕底盘/松树/苔岩并新增岩崖高台、繁花灌木 A/B 与三层丘陵（全仓 46/46 GLB）；森林高台彻底淘汰裸 BoxMesh 换真岩崖、灌木格改刷真花丛、三面布置丘陵围景；stage_lighting_director 新增无阴影暖顶补光并联动暗场压暗；check_repo 6/6 PASS，Godot 130/130 PASS，132 个 .gd 全 ≤400，10 警戒文件 0 净增。"
+    },
     {
       date: "2026-12-09 11:52",
       session: "lab_3d",
@@ -1320,19 +1327,19 @@ window.TABLEFLIP_DASHBOARD = {
       name: "无头核心断言与 500 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "128/128 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
+      note: "130/130 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
     },
     {
-      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 8 部位）",
+      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 8 部位 / 沙盘）",
       status: "pass",
-      progress: 90,
-      note: "手感交互与克制战术指示已闭环；待 Batch 7B 沙盘贴图装入（P12D）、V2-08 自由探索、V2-12 VFX 与 P12B 玩法共创"
+      progress: 92,
+      note: "46/46 GLB、83/83 2D、8部位装备、纯拖牌手感、克制战术指示与哑光微缩沙盘均已闭环；余 P13 探索/棋子、P14B VFX/过场、P12B 玩法共创"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "131 个 .gd 最大 396 行，原 9 警戒文件 0 膨胀（hand_bar_ui 392 行已入列警戒）"
+      note: "132 个 .gd 最大 396 行，10 警戒文件 0 膨胀，严格守线"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
