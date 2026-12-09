@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "10bd5b3",
-    lastUpdated: "2026-12-09 14:07",
+    latestCommit: "7e1b793",
+    lastUpdated: "2026-12-09 14:38",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 130/130",
-      sub: "check_repo 全绿 · Sprint P12D 46/46 GLB 哑光沙盘通过",
+      value: "6/6 · 133/133",
+      sub: "check_repo 全绿 · Sprint P13A 酒馆自由探索与 NPC 棋子通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "132 个 .gd 全部守线（10 警戒文件 0 膨胀）",
+      sub: "135 个 .gd 全部守线（10 警戒文件 0 膨胀）",
       tone: "slate"
     },
     {
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P13A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P13A：调查节点 3 人小队自由漫步（点击+WASD）+ 1.5s 徘徊阶梯高亮 + NPC 棋子与暗调探索 UI",
+      summary: "独立复核 PASS（7e1b793，check_repo 6/6，Godot 133/133，135 个 .gd 全 ≤400，10 警戒文件 0 净增）：新建 explore_party_roamer.gd(259行) 与 diorama_npc_helper.gd(165行)，落地酒馆 3 人无白边高清小队编队漫步、点击涟漪+WASD操控、家具防穿模推离、远距/近距/1.5s徘徊三阶高亮与按E交互、酒馆4处NPC/线索摆件与驿站伙计棋子，scene_explore_ui 全面切换暗调沙龙风并清零Emoji。非阻挡观察：① 酒保/车夫目前为极简棋子造型（待后续 P13B 换 3D 微缩棋子）；② 底部字幕框 story_subtitle_ui 仍为旧米白纸框（因在 10 文件警戒名单未触碰，后续可拆样式模块统一暗调）。",
+      deliverable: "commit 7e1b793 · 133/133 PASS · 2 张实机图核验通过",
+      updated: "2026-12-09",
+      nextStep: "可继续派发 Sprint P14B（3D 战斗 VFX + Boss/结局过场 + 音效二期 + 顺手将底部字幕框统一暗调沙龙风）。"
+    },
     {
       id: "SPRINT-P12D",
       session: "godot_core",
@@ -245,15 +256,15 @@ window.TABLEFLIP_DASHBOARD = {
       nextStep: "预留给开发者整块空闲时间拍板共创。"
     },
     {
-      id: "SPRINT-P13",
+      id: "SPRINT-P13B",
       session: "godot_core",
       priority: "P1",
       status: "todo",
-      title: "Sprint P13 调查节点 3 人小队自由探索与 NPC 棋子（V2-08）+ 局内 3D 微缩棋子换装（V2-09）",
-      summary: "双拼图底盘与 Batch 7B 哑光微缩植被已在 P11B/P12D 落地；本单聚焦：① 调查节点（如橡木酒馆）升级为 3 人小队点击/WASD 自由漫步，靠近微高亮、徘徊 1.5s 强化浮标并补齐 NPC 棋子（可先做 P13A）；② 待 3D 手涂微缩棋子出货后接入 miniature_actor.gd 替换局内 2D 立牌（P13B）。",
-      deliverable: "待排期（P13A: V2-08 自由探索可随时启动 / P13B: V2-09 3D微缩棋子）",
+      title: "Sprint P13B 局内 3D 手涂微缩棋子换装（V2-09）",
+      summary: "V2-08 调查节点 3 人小队自由探索与 NPC 棋子已由 Sprint P13A 独立落地；本单聚焦后续待全彩手涂 3D 微缩棋子（7 主角 + Boss + 常规怪）出货后，接入 miniature_actor.gd 替换局内 2D 纸片立牌。",
+      deliverable: "待 3D 微缩棋子资产就绪后装入（V2-09）",
       updated: "2026-12-09",
-      nextStep: "P13A（3人自由探索+NPC棋子）不依赖外部资产，可随时启动。"
+      nextStep: "待 3D 微缩棋子资产成型后启动。"
     },
     {
       id: "SPRINT-P14B",
@@ -886,6 +897,13 @@ window.TABLEFLIP_DASHBOARD = {
 
   history: [
     {
+      date: "2026-12-09 14:38",
+      session: "godot_core",
+      commit: "7e1b793",
+      title: "Sprint P13A 独立审计 PASS — 酒馆 3 人小队自由漫步 + 1.5s 徘徊三阶高亮 + NPC 棋子与暗调探索 UI（133/133）",
+      detail: "新建 explore_party_roamer.gd(259行) 与 diorama_npc_helper.gd(165行)：实现酒馆 3 人无白边高清小队 WASD/点地自由漫步与编队跟随、家具碰撞推离、领队头像切换、热点远/近/1.5s徘徊三阶高亮与按E交互、酒保/暗袋/双醉地精/老车夫与驿站伙计棋子，以及全暗调零Emoji探索 UI；check_repo 6/6 PASS，Godot 133/133 PASS，135 个 .gd 全 ≤400，10 警戒文件 0 净增。"
+    },
+    {
       date: "2026-12-09 14:07",
       session: "godot_core",
       commit: "10bd5b3",
@@ -1327,19 +1345,19 @@ window.TABLEFLIP_DASHBOARD = {
       name: "无头核心断言与 500 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "130/130 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
+      note: "133/133 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
     },
     {
-      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 8 部位 / 沙盘）",
+      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 8 部位 / 探索）",
       status: "pass",
-      progress: 92,
-      note: "46/46 GLB、83/83 2D、8部位装备、纯拖牌手感、克制战术指示与哑光微缩沙盘均已闭环；余 P13 探索/棋子、P14B VFX/过场、P12B 玩法共创"
+      progress: 94,
+      note: "46/46 GLB、83/83 2D、8部位装备、纯拖牌手感、哑光微缩沙盘与酒馆自由探索均已闭环；余 P14B VFX/过场、P13B 3D棋子、P12B 玩法共创"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "132 个 .gd 最大 396 行，10 警戒文件 0 膨胀，严格守线"
+      note: "135 个 .gd 最大 396 行，10 警戒文件 0 膨胀，严格守线"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
