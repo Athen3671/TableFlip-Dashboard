@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "5ec6214",
-    lastUpdated: "2026-12-08 23:00",
+    latestCommit: "d63ee51",
+    lastUpdated: "2026-12-09 11:25",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 124/124",
-      sub: "check_repo 全绿 · Sprint P12A 全 83 图与 8 部位装备通过",
+      value: "6/6 · 128/128",
+      sub: "check_repo 全绿 · Sprint P12C 手感/战术指示/交互语法通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "396 / 400 行",
-      sub: "129 个 .gd 全部守线（9 警戒文件 0 膨胀）",
+      sub: "131 个 .gd 全部守线（原 9 警戒文件 0 膨胀，hand_bar_ui 升至 392）",
       tone: "slate"
     },
     {
@@ -90,6 +90,28 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P12C",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P12C：纯拖牌手感重做 + 克制暗调战术指示 + 装备双击/拖拽 + 战斗单击微弹详查与双击切枪",
+      summary: "独立复核 PASS（d63ee51，check_repo 6/6，Godot 128/128，131 个 .gd 全 ≤400，原 9 警戒文件 0 净增）：删除拖牌中央大圆圈与横屏线并落地先紧后松阻滞曲线；淘汰荧光蓝/亮橙高亮与浮空方块连线，改用暖象牙细金镶边、双环黄铜落点与平滑弧光带；装备栏取消单击误装，严格单击详查/双击或拖拽穿脱；战斗三翼统一单击微弹+CardInspectPopover 详查、备用武器双击切枪、点空白取消，并升级左下透明高清头像与清零残留 Emoji。警戒备注：hand_bar_ui.gd 现为 392 行，正式纳入 10 文件警戒名单。非阻挡观察：拖牌顶部提示条（top=56）轻压顾哲额头边沿。",
+      deliverable: "commit d63ee51 · 128/128 PASS · 3 张实机图核验通过",
+      updated: "2026-12-09",
+      nextStep: "待 Blender Batch 7B（实拍微粒底纹 + 莫兰迪干扫哑光贴图）验过后，立即用 Sprint P12D 装入并补棋盘暖顶光。"
+    },
+    {
+      id: "BLENDER-BATCH7B",
+      session: "lab_3d",
+      priority: "P0",
+      status: "in_progress",
+      title: "Blender Batch 7B：保留 9 件白模不变，重做「实拍微粒底纹 + 莫兰迪手涂干扫风」明亮哑光微缩材质",
+      summary: "Batch 7 全部 9 件白模（双底盘、岩崖高台、松树/灌木/苔岩/丘陵）造型与高程基准已满足预期；本轮定向重烘贴图，叠加 Poly Haven CC0 实拍微粒法线/粗糙度、锁定全哑光 Roughness 0.84–0.96 去橡胶反光、加入冷暖 AO 与曲率干扫高光，并整体提亮为明亮温润莫兰迪色板。",
+      deliverable: "制作中（D:\\AI\\TableFlip_3D_Lab\\blender_props\\）",
+      updated: "2026-12-09",
+      nextStep: "待 2 张 EEVEE 验收图回传审核通过后，立即派发 Godot Sprint P12D 装入并调亮棋盘暖顶柔光。"
+    },
     {
       id: "SPRINT-P12A",
       session: "godot_core",
@@ -864,6 +886,13 @@ window.TABLEFLIP_DASHBOARD = {
 
   history: [
     {
+      date: "2026-12-09 11:25",
+      session: "godot_core",
+      commit: "d63ee51",
+      title: "Sprint P12C 独立审计 PASS — 纯拖牌去圆圈 + 克制战术指示与平滑弧线 + 装备/战斗统一交互语法（128/128）",
+      detail: "落地实机试玩 #1/#3/#4/#5 全部改造：删除拖牌中央圆圈/横线并修正先紧后松阻滞手感；淘汰荧光蓝橙色块与浮空方块连线，改用暖象牙细金镶边+平滑渐隐弧光带+双环黄铜落点；装备栏严格单击详查/双击&拖拽穿脱；新增 card_inspect_popover.gd(178行) 落地三翼单击微弹详查、备用武器双击切枪与点空白取消，升级战斗左下透明高清头像；check_repo 6/6 PASS，Godot 128/128 PASS，131 个 .gd 全 ≤400，原 9 警戒文件 0 净增（hand_bar_ui 392 行新入警戒名单）。"
+    },
+    {
       date: "2026-12-08 23:00",
       session: "godot_core",
       commit: "5ec6214",
@@ -1284,19 +1313,19 @@ window.TABLEFLIP_DASHBOARD = {
       name: "无头核心断言与 500 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "124/124 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
+      note: "128/128 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
     },
     {
       name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 8 部位）",
       status: "pass",
-      progress: 88,
-      note: "全 83 枚 2D 资产、8 部位装备、暗调沙龙 UI 与聚光灯选人已完成；待 V2-08 自由探索 / V2-12 VFX / P12B 玩法共创"
+      progress: 90,
+      note: "手感交互与克制战术指示已闭环；待 Batch 7B 沙盘贴图装入（P12D）、V2-08 自由探索、V2-12 VFX 与 P12B 玩法共创"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "129 个 .gd 最大 396 行，9 警戒文件 0 膨胀，严格守线"
+      note: "131 个 .gd 最大 396 行，原 9 警戒文件 0 膨胀（hand_bar_ui 392 行已入列警戒）"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
