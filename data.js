@@ -105,12 +105,12 @@ window.TABLEFLIP_DASHBOARD = {
       id: "BLENDER-BATCH7B",
       session: "lab_3d",
       priority: "P0",
-      status: "in_progress",
+      status: "done",
       title: "Blender Batch 7B：保留 9 件白模不变，重做「实拍微粒底纹 + 莫兰迪手涂干扫风」明亮哑光微缩材质",
-      summary: "Batch 7 全部 9 件白模（双底盘、岩崖高台、松树/灌木/苔岩/丘陵）造型与高程基准已满足预期；本轮定向重烘贴图，叠加 Poly Haven CC0 实拍微粒法线/粗糙度、锁定全哑光 Roughness 0.84–0.96 去橡胶反光、加入冷暖 AO 与曲率干扫高光，并整体提亮为明亮温润莫兰迪色板。",
-      deliverable: "制作中（D:\\AI\\TableFlip_3D_Lab\\blender_props\\）",
+      summary: "独立复核 PASS（9/9 .glb 均 meshes=1/lights=0/cams=0，7 件道具合一为单材质 3 贴图高效率图集，主仓 0 触碰）：引入 7 组 Poly Haven CC0 1.0 实拍微粒纹理 + Cycles 3D 冷暖 AO 与曲率干扫烘焙，全场锁定哑光 Roughness 0.85–0.96 彻底去除橡胶塑料反光，两张 EEVEE 实拍图呈现温润莫兰迪微缩沙盘质感（轻微观察：7 件道具的灰绿苔色比商道棋盘草坡略浅偏冷，形成自然的景物分离层次）。",
+      deliverable: "9/9 GLB PASS · 7 组 CC0 纹理台账 + 2 张 EEVEE 验收图",
       updated: "2026-12-09",
-      nextStep: "待 2 张 EEVEE 验收图回传审核通过后，立即派发 Godot Sprint P12D 装入并调亮棋盘暖顶柔光。"
+      nextStep: "待用户确认两张新实拍图满意后，即可派发 Godot 执行 Sprint P12D 无损装入并调亮棋盘暖顶柔光。"
     },
     {
       id: "SPRINT-P12A",
@@ -885,6 +885,13 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   history: [
+    {
+      date: "2026-12-09 11:52",
+      session: "lab_3d",
+      commit: "BATCH-7B PASS",
+      title: "Blender Batch 7B 独立审计 PASS — 9 件沙盘/植被/岩崖重烘 Poly Haven CC0 实拍微粒 + 莫兰迪哑光干扫材质",
+      detail: "零几何破坏保留全部 9 件白模，引入 7 组 Poly Haven CC0 1.0 实拍微粒底纹 + Cycles 3D 冷暖 AO 与曲率干扫烘焙（7 件道具合一为单材质 3 贴图），锁定哑光 Roughness 0.85–0.96 彻底消除橡胶反光；9/9 .glb 均 meshes=1/lights=0/cams=0，版权台账 100% CC0 合规，主仓 0 触碰，就绪装入 Godot（Sprint P12D）。"
+    },
     {
       date: "2026-12-09 11:25",
       session: "godot_core",
