@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "7e1b793",
-    lastUpdated: "2026-12-09 14:38",
+    latestCommit: "e3a7006",
+    lastUpdated: "2026-12-12 15:25",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 133/133",
-      sub: "check_repo 全绿 · Sprint P13A 酒馆自由探索与 NPC 棋子通过",
+      value: "6/6 · 150/150",
+      sub: "check_repo 全绿 · Sprint P14C 暗金统一/真实双骰/音画同步与七节点仿真通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
-      value: "396 / 400 行",
-      sub: "135 个 .gd 全部守线（10 警戒文件 0 膨胀）",
+      value: "393 / 400 行",
+      sub: "150 个 .gd 全部守线（10 警戒文件全部净减或持平）",
       tone: "slate"
     },
     {
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P14C",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P14C：GPT-6.3 全流程暗金沙龙统一 + 真实双骰插嘴改判 + 无跳变连续拖牌 + 音画毫秒同步 + 七节点 100 局仿真合入主线",
+      summary: "独立复核 PASS（e3a7006，合并 c356a2d + cad30b7 并精修主菜单设置/退出亮金矢量图标，check_repo 6/6，Godot 150/150，150 个 .gd 最高 393 行，10 警戒文件全部净减或持平，RNG 0% 漂移 hash=62ff72e874c6）：全流程（主菜单/中底实时字幕/陶瓷双骰盘/弹窗/新手贴士）彻底统一暗金沙龙风格并清理开发术语；补齐核心真实双骰/当次DC/攻击者ID与插嘴改判展示；消除拖牌越阈 65px 瞬跳并接入卡面微透视与连续吸附；实现战斧/滚木/吊灯/法术 ±5.6ms 音画精准同步、局部打击停顿、DM 暴走压音与胜败音效分流；酒馆收束单一 [E] 焦点并新增换装卡组增删反馈、Boss 登场/四结局差异化揭晓及完整 7 节点 100 局仿真（68% 通关、0 崩溃）。",
+      deliverable: "commit e3a7006 · 150/150 PASS · 主菜单与全流程 Vulkan 实机目检通过",
+      updated: "2026-12-12",
+      nextStep: "阶段 2 商业样板间视听与交互已基本收官，可随时打包 .exe 推进门禁 2 真人盲测（≥5 局），或并行打磨 TXT-02 台词 / P12B 玩法共创。"
+    },
     {
       id: "SPRINT-P13A",
       session: "godot_core",
@@ -271,11 +282,11 @@ window.TABLEFLIP_DASHBOARD = {
       session: "godot_core",
       priority: "P1",
       status: "todo",
-      title: "Sprint P14B 视听演出收官：战斗 3D VFX 特效（V2-12）+ Boss/结局轻量过场（#14B）+ 音效二期（V2-11）",
-      summary: "聚光灯选人舞台、暗调轻奢全套 UI 与按 T 锁定嵌套词条已在 P14A/P14A-2/REV-11 落地；本单补齐最后三项视听演出：近战劈砍/远程投射/火球爆裂/治疗增益 3D 粒子光效、Boss 登场与终局轻量过场动画，以及拖牌悬停循环音/分类武器与法术打击音效二期。",
-      deliverable: "待排期（V2-11 / V2-12 / #14B）",
-      updated: "2026-12-09",
-      nextStep: "可与 P13A 二选一作为下一棒 Godot 工程冲刺。"
+      title: "Sprint P14B 余项精装：战斗 3D 粒子 VFX 特效（V2-12）",
+      summary: "原 P14B 的暗调字幕、音效分层与毫秒级同步、Boss 登场及四结局差异化演出已由 Sprint P14C（e3a7006）完整落地；本单仅余可选的华丽 3D 战斗粒子特效（近战劈砍剑光、远程弹道、火球爆裂、治疗上升光粒）。",
+      deliverable: "待排期（仅余 V2-12 纯 3D 粒子特效）",
+      updated: "2026-12-12",
+      nextStep: "可作为盲测后或锦上添花精装批次执行。"
     },
     {
       id: "BLENDER-BATCH6",
@@ -1342,22 +1353,22 @@ window.TABLEFLIP_DASHBOARD = {
 
   gates: [
     {
-      name: "无头核心断言与 500 局压测（0 崩溃 / 0 死循环）",
+      name: "无头核心断言与 600 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "133/133 PASSED（含 100 局完整第 1 幕压测 65% 通关），check_repo.py 6/6 PASS"
+      note: "150/150 PASSED（500 局零漂移 + 完整 7 节点 100 局仿真 68% 通关），check_repo.py 6/6 PASS"
     },
     {
-      name: "v2.0 商业化重塑进度（手感 / 资产 / 暗调 UI / 8 部位 / 探索）",
+      name: "v2.0 商业化重塑进度（暗金统一 / 真实双骰 / 连续手感 / 音画同步 / 探索）",
       status: "pass",
-      progress: 94,
-      note: "46/46 GLB、83/83 2D、8部位装备、纯拖牌手感、哑光微缩沙盘与酒馆自由探索均已闭环；余 P14B VFX/过场、P13B 3D棋子、P12B 玩法共创"
+      progress: 97,
+      note: "46/46 GLB、83/83 2D、全流程暗金沙龙、真实双骰改判、无跳变拖牌、±5.6ms 音画同步与酒馆漫步均已闭环；仅余 P14B 纯 3D 粒子、P13B 3D 棋子、P12B 玩法共创"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "135 个 .gd 最大 396 行，10 警戒文件 0 膨胀，严格守线"
+      note: "150 个 .gd 最大 393 行，10 警戒文件全部净减或持平，严格守线"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
@@ -1373,7 +1384,8 @@ window.TABLEFLIP_DASHBOARD = {
       { label: "B 组（普通玩家）", rate: 53.0, target: "30–55%", color: "#3E5C76" },
       { label: "C 组（老手单场策略）", rate: 71.0, target: "55–80%", color: "#3E6B4F" },
       { label: "7 选 3 随机混搭（100 局）", rate: 40.0, target: "稳健无崩溃", color: "#B8862D" },
-      { label: "完整第 1 幕 4 节点（100 局老手）", rate: 65.0, target: "45–75%", color: "#644A7E" }
+      { label: "原 4 节点第 1 幕（100 局）", rate: 65.0, target: "45–75%", color: "#644A7E" },
+      { label: "完整 7 节点首章（100 局）", rate: 68.0, target: "含密室双分支", color: "#A44A3F" }
     ],
     cRoutes: [
       { label: "硬打清场", count: 18, color: "#A44A3F" },
