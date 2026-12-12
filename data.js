@@ -4,22 +4,22 @@ window.TABLEFLIP_DASHBOARD = {
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
     stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "e3a7006",
-    lastUpdated: "2026-12-12 15:25",
+    latestCommit: "76688ba",
+    lastUpdated: "2026-12-12 16:16",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 150/150",
-      sub: "check_repo 全绿 · Sprint P14C 暗金统一/真实双骰/音画同步与七节点仿真通过",
+      value: "6/6 · 155/155",
+      sub: "check_repo 全绿 · Sprint P15A 骰音校准/副武直拖自动走位/桌边飘泡通过",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "393 / 400 行",
-      sub: "150 个 .gd 全部守线（10 警戒文件全部净减或持平）",
+      sub: "153 个 .gd 全部守线（10 警戒文件全部 0 膨胀且继续瘦身）",
       tone: "slate"
     },
     {
@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
+    {
+      id: "SPRINT-P15A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P15A：检定骰音/大成功大失败精准踩点 + 副武器直拖切枪自动走位 + 0AP 最大触及预览 + 战斗 DM/玩家桌边飘泡分流",
+      summary: "独立复核 PASS（76688ba，check_repo 6/6，Godot 155/155，153 个 .gd 最高 393 行，10 警戒文件 0 膨胀且 narrative_flow_director 再减 17 行，RNG 0% 漂移 hash=62ff72e874c6）：起滚触发 SFX_DiceRoll.wav、根治 nat20/nat1 提前偷跑仅在落定盖章播 1 次；主副武器均可直拖出手（拖副手自动免费切枪+可选 BFS 自动移动进射程，设置可开关）；0AP/无动作单击卡牌或武器仍清晰投射最大触及双圈；战斗内 DM 解说全面路由至北侧 Seat_DM 顾哲立牌旁飘出、玩家互怼锚定各自场外立牌，彻底还回中央棋盘与底部视野。",
+      deliverable: "commit 76688ba · 155/155 PASS · 3 张 Vulkan 实机目检通过",
+      updated: "2026-12-12",
+      nextStep: "立即推进 Sprint P15B（炉石×尖塔全卡面卡组界面 + 全可交互侦探线索本）。"
+    },
     {
       id: "SPRINT-P14C",
       session: "godot_core",
@@ -1356,19 +1367,19 @@ window.TABLEFLIP_DASHBOARD = {
       name: "无头核心断言与 600 局压测（0 崩溃 / 0 死循环）",
       status: "pass",
       progress: 100,
-      note: "150/150 PASSED（500 局零漂移 + 完整 7 节点 100 局仿真 68% 通关），check_repo.py 6/6 PASS"
+      note: "155/155 PASSED（500 局零漂移 + 完整 7 节点 100 局仿真 68% 通关），check_repo.py 6/6 PASS"
     },
     {
-      name: "v2.0 商业化重塑进度（暗金统一 / 真实双骰 / 连续手感 / 音画同步 / 探索）",
+      name: "v2.0 商业化重塑进度（暗金统一 / 真实双骰 / 自动走位拖牌 / 桌边飘泡）",
       status: "pass",
-      progress: 97,
-      note: "46/46 GLB、83/83 2D、全流程暗金沙龙、真实双骰改判、无跳变拖牌、±5.6ms 音画同步与酒馆漫步均已闭环；仅余 P14B 纯 3D 粒子、P13B 3D 棋子、P12B 玩法共创"
+      progress: 98,
+      note: "46/46 GLB、83/83 2D、副武直拖自动走位、0AP 预览、桌边飘泡与 ±5.6ms 音画同步均已闭环；正推进 P15B 卡组/线索本可交互升级"
     },
     {
       name: "工程红线（单文件 ≤ 400 行、零 3D 小屋/联机越权）",
       status: "pass",
       progress: 100,
-      note: "150 个 .gd 最大 393 行，10 警戒文件全部净减或持平，严格守线"
+      note: "153 个 .gd 最大 393 行，10 警戒文件全部净减或持平，严格守线"
     },
     {
       name: "真人盲测 ≥ 5 局并记录至 docs/PLAYTEST_LOG.md",
