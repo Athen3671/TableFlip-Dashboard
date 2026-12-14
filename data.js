@@ -2,44 +2,43 @@ window.TABLEFLIP_DASHBOARD = {
   meta: {
     projectName: "《周末跑团大作战》Project: TableFlip",
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
-    stage: "阶段 2 · v2.0 商业发售级重塑（三轨并进）",
+    stage: "阶段 2 · v2.0 已合入主线 → v3.0 玩法/卡牌/视听全面升维",
     branch: "reboot/v1-clean-start",
-    latestCommit: "410f314",
-    lastUpdated: "2026-12-12 16:32",
+    latestCommit: "9157443",
+    lastUpdated: "2026-12-14 10:15",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 158/158",
-      sub: "check_repo 全绿 · Sprint P15B 炉石×尖塔全卡面卡组画廊与可交互线索本通过",
+      value: "6/6 · 195/195",
+      sub: "2.0 全量 B1–B8 已快进合入主线 (9157443) · check_repo 全绿",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "393 / 400 行",
-      sub: "156 个 .gd 全部守线（10 警戒文件 0 触碰）",
+      sub: "全仓 GDScript 严格守线（≤ 400 行红线 0 突破）",
       tone: "slate"
+    },
+    {
+      label: "Live2D Pro 封版进度",
+      value: "5/7 A+ · +2待微修",
+      sub: "陈默/周凛(双态)/苏茸/姜炽/沈鸦 A+ 过审；林/陆待 P1 清理；新版顾哲待定稿",
+      tone: "plum"
+    },
+    {
+      label: "卡牌系统 3.0 进度",
+      value: "架构+原型包完稿",
+      sub: "1A–5A 拍板 · Schema 3.0 / VPU 预算 / 7 主角卡包已入调研区待落地",
+      tone: "ochre"
     },
     {
       label: "门禁 2 真人盲测",
       value: "0 / 5 局",
       sub: "进入阶段 3 的唯一硬门槛（PLAYTEST_LOG）",
       tone: "terracotta"
-    },
-    {
-      label: "3D 金丝雀外包排期",
-      value: "12.25 开工",
-      sub: "nikome 已敲定（940 元 · 林知夏都市态）",
-      tone: "ochre",
-      countdownDate: "2026-12-25"
-    },
-    {
-      label: "3D 资产与改模账本",
-      value: "¥1,441",
-      sub: "已花 ¥266（2 素体）+ 待付 ¥1,175（林知夏）",
-      tone: "plum"
     }
   ],
 
@@ -89,6 +88,51 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   tasks: [
+    // --- v2.0 封版合入 & v3.0 并行升维里程碑 ---
+    {
+      id: "CARD-3.0-DESIGN",
+      session: "commander",
+      priority: "P0",
+      status: "done",
+      title: "卡牌系统 3.0 顶层架构 + Schema 3.0 + VPU 数值模型 + 7 主角原型卡包（阶段 1 & 2 完稿）",
+      summary: "独立复核 PASS（docs/research/20261214_卡牌系统3.0架构调研/ 共 4 份文档）：制作人正式解除旧“禁直伤”宪章，拍板 1A–5A（武器/法术/战技/桌边 4 大主类 + 3 AP 统一动作经济 + 塑能/防护/咒法/死灵/武勇/诡辩 6 泛学派 + 14 核心关键词 + 普通2/精良2/史诗1/传说1 稀有度 + 混合提速 D20）；完稿 Schema 3.0、108 牌迁移映射、VPU 地形杠杆预算、600 局蒙特卡洛 6 项硬门禁与 7 主角 12 张场外起手原型包 + 4 组逐 AP 连招剧本。",
+      deliverable: "docs/research/20261214_卡牌系统3.0架构调研/ (4 份核心设计文档) · check_repo 6/6 PASS",
+      updated: "2026-12-14",
+      nextStep: "修订 docs/DESIGN_CORE.md，并结合 2:3 塔罗/炉石卡面与卡背，分批派发 Godot 3.0 实施冲刺。"
+    },
+    {
+      id: "ART-08C",
+      session: "art_2d",
+      priority: "P0",
+      status: "review",
+      title: "ART-08C：DM 顾哲方案 B 成熟升级（B1/B2/B3）+ 3 款炉石传说风实体卡背（HS1/HS2/HS3）",
+      summary: "总指挥双拼图逐像素目检 PASS：顾哲 B1/B2/B3 均彻底摆脱富人撞脸与披肩冲突（100% 实穿双袖、睁眼裸手、索引模组本+D20），总指挥首选 B2（桌游馆主理人背心叠穿+腰间皮骰袋，辨识度与神态最佳），B3 备选；3 款炉石风实体卡背（HS1 胡桃木红宝 D20 / HS2 午夜蓝丝绒星盘 / HS3 暗红皮革琥珀 D20）在 136×204 手牌实寸与叠牌堆均质感极佳，建议 HS1 或 HS3 为默认卡背、其余作可解锁卡背。",
+      deliverable: "D:\\AI\\TableFlip_3D_Lab\\art_concepts\\art08c_guzhe_hs_cardback\\ (6 原图 + 2 拼图)",
+      updated: "2026-12-14",
+      nextStep: "待制作人敲定顾哲最终款（B2/B3）与默认卡背（HS1/HS3）后，顾哲发 Live2D 会话 2 建新版 Pro PSD，卡背进入 Godot 2:3 牌桌升级。"
+    },
+    {
+      id: "LIVE2D-PRO-V1",
+      session: "art_2d",
+      priority: "P0",
+      status: "in_progress",
+      title: "全员 Live2D Cubism 5.3 Pro 分层验收（5/7 都市 + 1 奇幻已达 A+ 封版）",
+      summary: "总指挥对全 10 套 PSD 执行 psd-tools 全量结构校验 + 34 张 QA 图逐像素目检与 P0/P1 复验：陈默(03)、周凛都市(07)、周凛奇幻(07_fantasy) 一次 A+；苏茸(05)、姜炽(06) 已完成 P0 返修（FX_Expressions 压回 Hair_Front 下方 + 无臂躯干补全 + 纯黑底去白边）晋级 A+；沈鸦(08) 已完成 P1 返修（去除左额白反光弧与右肩白边 + 清除悬空碎发）晋级 A+。仅剩会话 1 的林知夏(01)/陆砚舟(02) 轻微小修待跑，以及新版顾哲定稿后新建。",
+      deliverable: "batch_prod/ 6 套 A+ 封版 PSD · 100% 2048×3072 RGB 8-bit Normal 无损回读",
+      updated: "2026-12-14",
+      nextStep: "补跑会话 1 的 01/02 P1 清理 + ART-08C 锁稿后由会话 2 生成新版顾哲 Live2D Pro PSD。"
+    },
+    {
+      id: "V2.0-MAIN-MERGE",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "2.0 全量重构（B1–B8）快进合入主线：108 牌/7 引擎/立体多机关/三现场观察解谜/围炉营地/手牌化劝降",
+      summary: "已无冲突快进合入 reboot/v1-clean-start @ 9157443（含 B1 底座修复、B2 法庭质询、B3 7 主角引擎与 108 牌、B4 双幕立体多机关与 600 局平衡、B5 三处观察解谜与 7 领队解法、B6 围炉夜话营地与氛围粒子、B7 全牌大白话+四色高亮、B8 劝降全面手牌化）；实测 check_repo 6/6 ALL CHECKS PASSED，Godot 195/195 PASSED。",
+      deliverable: "commit 9157443 · 195/195 PASS · check_repo 6/6 PASS",
+      updated: "2026-12-14",
+      nextStep: "可安全清理旧沙盒工作树 D:\\AI\\TableFlip_GPT63_Lab，并基于 9157443 推进 2:3 实体卡面/卡背与卡牌系统 3.0 实装。"
+    },
     // --- Godot 工程会话 (v2.0 商业发售级重塑) ---
     {
       id: "SPRINT-P15B",
