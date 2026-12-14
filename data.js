@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · v2.0 已合入主线 → v3.0 玩法/卡牌/视听全面升维",
     branch: "reboot/v1-clean-start",
     latestCommit: "9157443",
-    lastUpdated: "2026-12-14 10:15",
+    lastUpdated: "2026-12-14 14:48",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -13,7 +13,7 @@ window.TABLEFLIP_DASHBOARD = {
     {
       label: "工程硬门禁",
       value: "6/6 · 195/195",
-      sub: "2.0 全量 B1–B8 已快进合入主线 (9157443) · check_repo 全绿",
+      sub: "2.0 全量 B1–B8 已快进合入主线 (9157443) · P16A 卡牌 3.0 施工中",
       tone: "sage"
     },
     {
@@ -24,8 +24,8 @@ window.TABLEFLIP_DASHBOARD = {
     },
     {
       label: "Live2D Pro 封版进度",
-      value: "5/7 A+ · +2待微修",
-      sub: "陈默/周凛(双态)/苏茸/姜炽/沈鸦 A+ 过审；林/陆待 P1 清理；新版顾哲待定稿",
+      value: "8 / 8 全员 A+",
+      sub: "7 主角 + 新版 S 级 DM 顾哲 B3（51层/8表情/3手臂）100% 封版 + 周凛奇幻 A+",
       tone: "plum"
     },
     {
@@ -104,23 +104,23 @@ window.TABLEFLIP_DASHBOARD = {
       id: "ART-08C",
       session: "art_2d",
       priority: "P0",
-      status: "review",
-      title: "ART-08C：DM 顾哲方案 B 成熟升级（B1/B2/B3）+ 3 款炉石传说风实体卡背（HS1/HS2/HS3）",
-      summary: "总指挥双拼图逐像素目检 PASS：顾哲 B1/B2/B3 均彻底摆脱富人撞脸与披肩冲突（100% 实穿双袖、睁眼裸手、索引模组本+D20），总指挥首选 B2（桌游馆主理人背心叠穿+腰间皮骰袋，辨识度与神态最佳），B3 备选；3 款炉石风实体卡背（HS1 胡桃木红宝 D20 / HS2 午夜蓝丝绒星盘 / HS3 暗红皮革琥珀 D20）在 136×204 手牌实寸与叠牌堆均质感极佳，建议 HS1 或 HS3 为默认卡背、其余作可解锁卡背。",
-      deliverable: "D:\\AI\\TableFlip_3D_Lab\\art_concepts\\art08c_guzhe_hs_cardback\\ (6 原图 + 2 拼图)",
+      status: "done",
+      title: "ART-08C：DM 顾哲最终锁定 B3 + 炉石风默认卡背最终锁定 HS3（HS1/HS2 留作收藏卡背）",
+      summary: "制作人正式拍板双第三套：DM 顾哲锁定 B3（guzhe_B3_midnight_tailored.png · 午夜炭黑立领短风衣+细银方框眼镜+模组夹+D20，并已立刻完成新版 S 级 51 层 Live2D Pro PSD）；默认卡背锁定 HS3（card_back_HS3_crimson_leather.png · 复古酒红缝线皮革+锻铁黄铜框+琥珀 D20），HS1 胡桃木与 HS2 午夜蓝丝绒保留作可解锁收藏卡背。",
+      deliverable: "D:\\AI\\TableFlip_3D_Lab\\art_concepts\\art08c_guzhe_hs_cardback\\ (B3 + HS3 定稿)",
       updated: "2026-12-14",
-      nextStep: "待制作人敲定顾哲最终款（B2/B3）与默认卡背（HS1/HS3）后，顾哲发 Live2D 会话 2 建新版 Pro PSD，卡背进入 Godot 2:3 牌桌升级。"
+      nextStep: "在 Sprint P16B 将 HS3 卡背、2:3 塔罗/炉石卡框与新版顾哲 B3 头像/立牌正式接入 Godot 主仓。"
     },
     {
       id: "LIVE2D-PRO-V1",
       session: "art_2d",
       priority: "P0",
-      status: "in_progress",
-      title: "全员 Live2D Cubism 5.3 Pro 分层验收（5/7 都市 + 1 奇幻已达 A+ 封版）",
-      summary: "总指挥对全 10 套 PSD 执行 psd-tools 全量结构校验 + 34 张 QA 图逐像素目检与 P0/P1 复验：陈默(03)、周凛都市(07)、周凛奇幻(07_fantasy) 一次 A+；苏茸(05)、姜炽(06) 已完成 P0 返修（FX_Expressions 压回 Hair_Front 下方 + 无臂躯干补全 + 纯黑底去白边）晋级 A+；沈鸦(08) 已完成 P1 返修（去除左额白反光弧与右肩白边 + 清除悬空碎发）晋级 A+。仅剩会话 1 的林知夏(01)/陆砚舟(02) 轻微小修待跑，以及新版顾哲定稿后新建。",
-      deliverable: "batch_prod/ 6 套 A+ 封版 PSD · 100% 2048×3072 RGB 8-bit Normal 无损回读",
+      status: "done",
+      title: "全员 8/8 都市态 Live2D Cubism 5.3 Pro 100% A+ 封版收官（含新版 S 级 DM 顾哲 B3）",
+      summary: "总指挥从统一投递箱直读报告 + psd-tools 全量校验 + 逐像素目检终审 PASS：会话 1（01 林知夏 Arm_Pose1 零碎发 + 02 陆砚舟 Body_Torso_Clean 零残发/收束手臂/额角青筋/暗底发顶柔压）双双晋级 A+；会话 2 全新重建的新版 DM 顾哲 B3（51 层 / 11 组 / MAE=0.49 / 0 白边 / 独立细银镜框 + S 级眼镜反光 + 破防大喊 + 3 套手臂差分）一次 A+ 标杆通过！至此全员 8/8 都市态（林/陆/陈/新顾哲B3/苏/姜/周/沈）+ 周凛奇幻共 9 套 Cubism 5.3 Pro PSD 100% 封版，随时可拖入 Cubism 绑骨。",
+      deliverable: "batch_prod/ 全员 8/8 都市态 + 1 奇幻 = 9 套 A+ 封版 PSD · 0 触碰主仓",
       updated: "2026-12-14",
-      nextStep: "补跑会话 1 的 01/02 P1 清理 + ART-08C 锁稿后由会话 2 生成新版顾哲 Live2D Pro PSD。"
+      nextStep: "所有 8 套都市态 PSD 已就绪，可按节奏进 Live2D Cubism 5.3 绑骨并接入 Godot 选人台/头像框。"
     },
     {
       id: "V2.0-MAIN-MERGE",
