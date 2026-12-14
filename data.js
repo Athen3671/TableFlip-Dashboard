@@ -2,24 +2,24 @@ window.TABLEFLIP_DASHBOARD = {
   meta: {
     projectName: "《周末跑团大作战》Project: TableFlip",
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
-    stage: "阶段 2 · v2.0 已合入主线 → v3.0 玩法/卡牌/视听全面升维",
+    stage: "阶段 2 · 卡牌系统 3.0 核心实装通过（P16A）→ 推进 2:3 实体卡面与炉石组卡（P16B）",
     branch: "reboot/v1-clean-start",
-    latestCommit: "9157443",
-    lastUpdated: "2026-12-14 14:48",
+    latestCommit: "49cbf51",
+    lastUpdated: "2026-12-14 15:26",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 195/195",
-      sub: "2.0 全量 B1–B8 已快进合入主线 (9157443) · P16A 卡牌 3.0 施工中",
+      value: "6/6 · 201/201",
+      sub: "Sprint P16A 卡牌 3.0 核心引擎 + 600 局六门禁独立复验全绿 (49cbf51)",
       tone: "sage"
     },
     {
       label: "代码红线监控",
-      value: "393 / 400 行",
-      sub: "全仓 GDScript 严格守线（≤ 400 行红线 0 突破）",
+      value: "392 / 400 行",
+      sub: "全仓 GDScript 严格守线（最高 392 行，较上轮再降 1 行）",
       tone: "slate"
     },
     {
@@ -88,7 +88,18 @@ window.TABLEFLIP_DASHBOARD = {
   ],
 
   tasks: [
-    // --- v2.0 封版合入 & v3.0 并行升维里程碑 ---
+    // --- v3.0 玩法/卡牌/视听全面升维 ---
+    {
+      id: "SPRINT-P16A",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P16A：卡牌系统 3.0 核心引擎 + 3 AP 统一动作经济 + Schema 3.0 124 牌与 600 局六门禁平衡",
+      summary: "独立复核 PASS（49cbf51，check_repo 6/6，Godot 201/201 零报错零警告，全仓最高 392 行，hash=8969908255b4）：修订 docs/DESIGN_CORE.md(2,480字) 正式立宪 3.0；新建 4 个纯 RefCounted 核心服务落地 3 AP 统一经济、护盾、7 主角单槽专注、预言、消耗回收、劝降士气减益与混合提速 D20；原地升级 data/cards.json 至 Schema 3.0（124 牌 100% 满图、唯一火球、7 传说齐全）；独立跑满 600 局六门禁全绿（G1 智能 62.6% / G2 地形优势 +62.6% / G3 N2 4.18轮·N7 4.60轮 / G4 清49.5%·机30.2%·劝20.3% / G5 7英雄极差仅 7.3% / G6 救场99.5%·红蓝71.3%）；2 张 Vulkan 实机目检通过。",
+      deliverable: "commit 49cbf51 · 201/201 PASS · 600 局 6/6 门禁全绿 · 2 张实机图验过",
+      updated: "2026-12-14",
+      nextStep: "立即开跑 Sprint P16B：2:3 塔罗/炉石实体卡框 + HS3/HS1/HS2 实体卡背与翻牌动效 + 新版顾哲 B3 全流程入库 + 炉石式 12 张场外组卡器。"
+    },
     {
       id: "CARD-3.0-DESIGN",
       session: "commander",
