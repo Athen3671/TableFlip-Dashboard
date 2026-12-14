@@ -2,24 +2,24 @@ window.TABLEFLIP_DASHBOARD = {
   meta: {
     projectName: "《周末跑团大作战》Project: TableFlip",
     subtitle: "多 AI 会话协作全景看板 · 历史轨迹 · 返修档案 · 门禁与预算",
-    stage: "阶段 2 · 卡牌系统 3.0 核心实装通过（P16A）→ 推进 2:3 实体卡面与炉石组卡（P16B）",
+    stage: "阶段 2 · 卡牌系统 3.0（核心+2:3牌框+炉石组卡+顾哲B3）全绿收官 → 进入实机试玩 / 场景关卡丰度扩充",
     branch: "reboot/v1-clean-start",
-    latestCommit: "49cbf51",
-    lastUpdated: "2026-12-14 15:26",
+    latestCommit: "3d44d9a",
+    lastUpdated: "2026-12-14 16:15",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
   kpis: [
     {
       label: "工程硬门禁",
-      value: "6/6 · 201/201",
-      sub: "Sprint P16A 卡牌 3.0 核心引擎 + 600 局六门禁独立复验全绿 (49cbf51)",
+      value: "6/6 · 207/207",
+      sub: "Sprint P16B 2:3塔罗卡框+HS3卡背+炉石12/12组卡+顾哲B3 独立复验全绿 (3d44d9a)",
       tone: "sage"
     },
     {
       label: "代码红线监控",
       value: "392 / 400 行",
-      sub: "全仓 GDScript 严格守线（最高 392 行，较上轮再降 1 行）",
+      sub: "全仓 GDScript 严格守线（最高 392 行，card_visual_frame 净瘦身 -32 行）",
       tone: "slate"
     },
     {
@@ -89,6 +89,17 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- v3.0 玩法/卡牌/视听全面升维 ---
+    {
+      id: "SPRINT-P16B",
+      session: "godot_core",
+      priority: "P0",
+      status: "done",
+      title: "Sprint P16B：2:3 塔罗/炉石实体卡框 + HS3/HS1/HS2 实体卡背与翻牌 + 顾哲 B3 入库 + 炉石 12/12 组卡器",
+      summary: "独立复核 PASS（3d44d9a，check_repo 6/6，Godot 207/207 零报错零警告，全仓最高 392 行，hash=8969908255b4 0% 漂移）：导入 HS3(默认)/HS1/HS2 三款炉石风卡背并接入设置页实时切换持久化；card_visual_frame 瘦身至 311 行升级 2:3 塔罗/炉石实体比例（4 大主类框体/6 学派角标/4 稀有度宝石与传说流光/长标题零截断/16 武器伤害同步）；新增 3 层错叠牌堆与 0.24s 翻牌动效；全流程替换为新版午夜风衣顾哲 B3 透明立绘与头像；新建 deck_builder_service(291行) + deck_builder_panel(384行) 落地炉石双栏 12/12 场外自由组卡器与 14 套官方一键预设；3 张 1280×720 Vulkan 实机目检通过。",
+      deliverable: "commit 3d44d9a · 207/207 PASS · hash 0 漂移 · 3 张 Vulkan 实机目检通过",
+      updated: "2026-12-14",
+      nextStep: "强烈建议你亲自实机试玩一圈 3.0 完整体验；随后可按节奏推进【场景/NPC/装饰与关卡扩充（Blender Batch 8 + Act 1 扩容）】或【Live2D 实机接入选人台/头像】。"
+    },
     {
       id: "SPRINT-P16A",
       session: "godot_core",
