@@ -90,6 +90,17 @@ window.TABLEFLIP_DASHBOARD = {
   tasks: [
     // --- v3.0 玩法/卡牌/视听全面升维 ---
     {
+      id: "VOICE-CASTING",
+      session: "writing_audio",
+      priority: "P2",
+      status: "in_progress",
+      title: "配音工程（相对独立子线 · 制作人主导人工筛选音色与配音方案）",
+      summary: "由制作人在独立【配音】会话主导推进主角团与 DM 顾哲音色筛选及配音方案测试，作为相对独立并行工程，不阻塞主线节奏，待筛选定型后再统一接入 Godot 对白与桌边飘泡。",
+      deliverable: "独立【配音】会话持续筛选中",
+      updated: "2026-12-14",
+      nextStep: "制作人按自身节奏完成音色筛选定型后同步总指挥接入主线。"
+    },
+    {
       id: "SPRINT-P16B",
       session: "godot_core",
       priority: "P0",
