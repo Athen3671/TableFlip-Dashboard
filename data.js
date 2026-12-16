@@ -5,7 +5,7 @@ window.TABLEFLIP_DASHBOARD = {
     stage: "阶段 2 · 卡牌系统 3.0（核心+2:3牌框+炉石组卡+顾哲B3）全绿收官 → 进入实机试玩 / 场景关卡丰度扩充",
     branch: "reboot/v1-clean-start",
     latestCommit: "3d44d9a",
-    lastUpdated: "2026-12-14 16:15",
+    lastUpdated: "2026-12-16 10:12",
     repoUrl: "https://github.com/Athen3671/TableFlip"
   },
 
@@ -13,7 +13,7 @@ window.TABLEFLIP_DASHBOARD = {
     {
       label: "工程硬门禁",
       value: "6/6 · 207/207",
-      sub: "Sprint P16B 2:3塔罗卡框+HS3卡背+炉石12/12组卡+顾哲B3 独立复验全绿 (3d44d9a)",
+      sub: "Sprint P16B 2:3塔罗卡框+HS3卡背+炉石12/12组卡 独立复验全绿 (3d44d9a)",
       tone: "sage"
     },
     {
@@ -23,9 +23,9 @@ window.TABLEFLIP_DASHBOARD = {
       tone: "slate"
     },
     {
-      label: "Live2D Pro 封版进度",
-      value: "8 / 8 全员 A+",
-      sub: "7 主角 + 新版 S 级 DM 顾哲 B3（51层/8表情/3手臂）100% 封版 + 周凛奇幻 A+",
+      label: "DM 顾哲 & Live2D",
+      value: "C1 8件套封版",
+      sub: "顾哲 C1 纯单人+罗宾串门双模式 8 件套 0.6px 零跳变封版；7/7 主角 Live2D A+",
       tone: "plum"
     },
     {
@@ -89,6 +89,28 @@ window.TABLEFLIP_DASHBOARD = {
 
   tasks: [
     // --- v3.0 玩法/卡牌/视听全面升维 ---
+    {
+      id: "ART-18C-DM-LOCK",
+      session: "art_2d",
+      priority: "P0",
+      status: "done",
+      title: "DM 顾哲最终定稿 C1 全面封版（纯单人 4 件套 + 罗宾动态串门 4 件套 · 0.6px 像素级零跳变）",
+      summary: "历经多轮知性智慧迭代与 /grill-me 精准收敛，最终锁死 C1（墨黑银丝低马尾 × 极细银框 × 午夜藏青建筑感大衣白衬衫红领带 × 布偶猫罗宾）：已完成 ART-18B 人猫动态走位 4 件套（全身 + 蓝区肩头挠猫 / 常态书角监考 / 红区侧边炸毛）与 ART-18C 纯单人无猫 4 件套（全身 Live2D 母图 + 蓝/常/红坐姿），两套 3 态实测肩线误差 <=0.6px、中轴误差 <=0.8px，游戏内可实时无缝互切。",
+      deliverable: "art18_dm_c1_final_poses/ + art18c_dm_c1_solo/ (8 终版图 + 双拼图)",
+      updated: "2026-12-16",
+      nextStep: "交【live2D 2】基于 guzhe_C1_fullbody_solo.png 建终版顾哲 Live2D；同步随 Sprint P17A 并行接入 Godot 屏风双模式立绘。"
+    },
+    {
+      id: "LEVEL-SANDBOX-DESIGN",
+      session: "commander",
+      priority: "P0",
+      status: "done",
+      title: "第一章《失落税印与黑账矿道》12 节点有限沙盒 × 5 场大棋盘 × 三产线采购单（阶段 1 & 2 完稿）",
+      summary: "【关卡】会话两阶段设计全部独立复核 PASS（docs/research/20261214_模组关卡与有限沙盒设计/ 5 份 126KB 详设）：融汇 4 部经典 D&D 模组，锁定霜松镇枢纽 + 3 时段审计时钟 + 10 扁平 World Flags + 5 场 11×7/12×8/13×9 立体大棋盘（免费移动 4 格 + 3.0 射程精准校准 + 四大极端路径零软锁死），并拆出 Blender Batch 8A/8B/8C（16 件 .glb）、6 位新 NPC 立牌与 16:9 手绘羊皮卷地图采购单。",
+      deliverable: "docs/research/20261214_模组关卡与有限沙盒设计/ (5 份详设文档) · check_repo 6/6 PASS",
+      updated: "2026-12-15",
+      nextStep: "可立即五线并行开跑：Godot P17A + live2D 2 顾哲 C1 + 3d道具 Batch 8A + 图标&卡面 羊皮卷地图 + 角色设计 4 位新 NPC。"
+    },
     {
       id: "VOICE-CASTING",
       session: "writing_audio",
